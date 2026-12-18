@@ -15,6 +15,7 @@
 #define PIN_RETRO_OE      41     // 74HC595 output enable, active LOW (10k pull-up keeps it off)
 #define PIN_RETRO_RX1     18     // return channel 1 from the host (10k/20k divider)
 #define PIN_RETRO_RX2     21     // return channel 2 from the host
+// Spare pins on J8 (2x10, pins 11-19) for later add-ons: IO35 IO36 IO37 IO38 IO39 IO40 IO42 IO47 IO48
 #define BAT_DIVIDER       2.0f   // R6/R7 = 100k/100k
 #else
 #error "Define exactly one BOARD_... in config.h"

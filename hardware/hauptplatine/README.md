@@ -28,3 +28,4 @@
 - U1 = ESP32-S3-WROOM-1U-N8R2 (externe Antenne, U.FL; Stefan 18.12.). Neu geroutet, DRC 0.
 - 18.12. später: U1 = ESP32-S3-N8R2-Klon in WROOM-1-Bauform mit Platinenantenne UND U.FL (Umschaltung per 0-Ω-Brücke am Modul); Footprint WROOM-1 inkl. Antennen-Sperrfläche. Pin-Kompatibilität nur nach Bild angenommen.
 - 18.12. Lagerteile (Stefan OK): RN1+RN2 SIP-6 statt SIP-11, RESET/BOOT 6×6 SMD (PTS645), 22 µ in 1206, Ein/Aus 6×6 Winkel Stößel 12 mm (Bestellung). Neu geroutet, DRC 0.
+- 18.12. 23:15 (Stefan): Taster/Joystick-Buchsen J1–J7 JST XH 2,5 mm THT stehend (Lager: XH 5-pol. gerade #135682) statt JST GH SMD; J8 2×10 mit Reserve-IOs IO35–40/42/47/48 (Pin 11–19, 20 GND); Messpunkte TP2–TP9 (+5V, +3V3, VBAT, KEY, EN, LED, 2× GND-Bügel), Tabelle in test/README des Repos.

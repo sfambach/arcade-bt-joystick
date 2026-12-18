@@ -3,4 +3,4 @@ C1,8.300mm,4.000mm,Top,90
 C2,-8.300mm,-4.000mm,Top,90
 D1,0.000mm,8.600mm,Top,0
 D2,0.000mm,-8.600mm,Top,180
-J1,0.000mm,-5.900mm,Bottom,0
+J1,-5.000mm,-5.325mm,Bottom,0

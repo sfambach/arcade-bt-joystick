@@ -8,7 +8,7 @@ mkdir -p $T ../../zusatzplatine/layout
 python3 mkpcb_zusatz.py $T/unrouted.kicad_pcb
 python3 -c "import pcbnew;b=pcbnew.LoadBoard('$T/unrouted.kicad_pcb');pcbnew.ExportSpecctraDSN(b,'$T/route.dsn')"
 rm -f $T/route.ses
-(cd $T && timeout 1500 xvfb-run -a java -jar ${FREEROUTING:-/opt/tools/freerouting.jar} -de $T/route.dsn -do $T/route.ses -mp ${PASSES:-60} 2>&1 | grep -E "completed|unrouted|incomplete" | tail -3)
+(cd $T && timeout 1500 xvfb-run -a java -jar ${FREEROUTING:-/opt/tools/freerouting.jar} -de $T/route.dsn -do $T/route.ses -mp ${PASSES:-60} -mt ${OPT_THREADS:-0} 2>&1 | grep -E "completed|unrouted|incomplete" | tail -3)
 python3 finish.py $T/unrouted.kicad_pcb $T/route.ses ../../zusatzplatine/layout/joystick-zusatzplatine.kicad_pcb
 python3 silk.py ../../zusatzplatine/layout/joystick-zusatzplatine.kicad_pcb 2>&1 | grep -v 'memory leak'
 sh ../../generator/drc.sh ../../zusatzplatine/layout/joystick-zusatzplatine.kicad_pcb ../../zusatzplatine/layout/drc-bericht.txt

@@ -7,7 +7,7 @@ LED_Y = 9.0          # Mitte der LED-Pinreihe von der Platinenmitte (THT)
 SMD_Y = 8.6          # Mitte der SMD-LED von der Platinenmitte
 
 MX = ('Switch:SW_Push', 'MX-Schalter', 'Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB')
-GH5 = ('Connector:Conn_01x05_Pin', 'JST GH 5-pol.', 'Connector_JST:JST_GH_BM05B-GHS-TBT_1x05-1MP_P1.25mm_Vertical')
+GH5 = ('Connector:Conn_01x05_Pin', 'JST XH 5-pol.', 'Connector_JST:JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical')
 C = ('Device:C', '100n', 'Capacitor_SMD:C_0805_2012Metric')
 JP = ('Jumper:SolderJumper_2_Open', 'Bruecke', 'Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm')
 LEDS = {
@@ -38,7 +38,7 @@ def design(variant):
         'SW1': (0, 0, 0, 'F'),
         'D1': led1,
         'D2': led2,
-        'J1': (0, 5.9, 0, 'B'),
+        'J1': (0, 4.8, 0, 'B'),   # THT XH (Stefan 18.12.), opposite the MX pins
         'C1': (8.3, -4.0, 90, 'F'),
         'C2': (-8.3, 4.0, 90, 'F'),
         'JP1': (-8.3, -4.0, 90, 'F'),
@@ -62,5 +62,5 @@ def design(variant):
              'wenn D2 nicht bestueckt ist. J1: GND, 5V, DIN, DOUT, Taster (gegen GND) - DIN/DOUT in der Mitte nebeneinander - Kette wird auf der Hauptplatine geschlossen.\n'
              'Projekt: fambach.net/?p=10364',
         btexts=[('1 GND 2 5V 3 DIN', 0, -8.2, 0.8, 0), ('4 DOUT  5 SW', 0, -7.0, 0.8, 0),
-                ('SJ@JX RGB v0.3', 0, -9.4, 0.8, 0)],
+                ('SJ@JX RGB v0.4', 0, -9.4, 0.8, 0)],
         parts=parts, place=place)

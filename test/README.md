@@ -26,6 +26,25 @@ First upload: the board has no program yet, so hold **BOOT**, press **RESET** (o
 
 Then flash [`../firmware`](../firmware).
 
+## Test points (main board 0.2)
+
+Drilled pads, labelled on the silkscreen. TP8 and TP9 are GND bridges: solder a wire loop in for the
+scope ground clip. Measure against GND with the board switched on (battery or USB).
+
+| TP | Label | Net | Expected | Tolerance | If wrong, check |
+|---|---|---|---|---|---|
+| TP2 | +5V | boost output / USB | 5.0 V (5.1 V on USB) | 4.75–5.25 V | IP5306 (U3), L1, C3–C7; KEY pulse (TP5) |
+| TP3 | +3V3 | regulator output | 3.30 V | 3.20–3.40 V | AP2112K (U10), C40–C42; short on the 3V3 rail |
+| TP4 | VBAT | battery cell | 3.3–4.2 V | – | cell, J10 polarity, IP5306 charging |
+| TP5 | KEY | IP5306 KEY | idle HIGH; every 20 s a LOW pulse of 100 ms (scope) | pulse 80–150 ms | Q1, IO2 (PWR_HOLD), test `t05_power_hold` |
+| TP6 | EN | ESP32 enable | 3.3 V; LOW while RESET is pressed | – | R40/C43 (RC delay), SW2 |
+| TP7 | LED | LED data after the 74AHCT125 + 330 R | 5 V level bursts, 800 kHz (1.25 µs bit), about 0.4 ms per frame of 12 LEDs | HIGH > 4 V | U4 supply 5 V, R8, IO4; test `t03_leds` |
+| TP1 | LED-Ende | data at the end of the chain | same bursts as TP7, delayed | – | first button board where TP1 stays silent; JP bridges for empty sockets |
+| TP8, TP9 | GND | ground | 0 V | – | – |
+
+Resistance checks with the board **off** and the battery disconnected: +5V–GND and +3V3–GND should read
+more than 1 kΩ after the capacitors have charged; a few ohms means a short (usually a solder bridge at U1 or U3).
+
 ## Faults and where to look
 
 | Symptom | Check |

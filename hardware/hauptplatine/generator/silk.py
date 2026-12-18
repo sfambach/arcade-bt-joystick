@@ -106,7 +106,7 @@ def text(s, x, y, h=0.8, layer=FS, justify_left=True, w=None, rot=0):
 
 # Freie Flächen für die Legende (x, y, Zeilen), Platinenkoordinaten in mm
 # Narrow board: no room on the front, the legend goes to the back under the title
-AREAS = [(81.0, 34.4, 15), (1.5, 31.4, 7)] if W == 100 else []
+AREAS = [(81.0, 34.4, 16), (1.5, 30.2, 9)] if W == 100 else []
 STEP = 1.15
 slots = [(x, y + i * STEP, 0) for x, y, n in AREAS for i in range(n)]
 if not AREAS:   # narrow board: legend inside the DIP bodies, between the pad rows
@@ -125,15 +125,26 @@ lines = ['fambach.net  Rev %s' % design.REV] + lines
 assert len(lines) <= len(slots), 'Legende passt nicht: %d Zeilen' % len(lines)
 BACK_LEGEND = []
 clash = []
-for s, (x, y, rot) in zip(lines, slots):
-    t = text(s, OX + x, OY + y, w=0.6 if rot or not AREAS else 0.7, rot=rot)
-    r = box(t)
-    if not inside(r) or any(hit(grow(r, -0.3), c) for c in blocked):
+free_slots = list(slots)
+for s in lines:
+    # First free slot the line fits in: long lines skip slots that a part cuts short.
+    for slot in free_slots:
+        x, y, rot = slot
+        t = text(s, OX + x, OY + y, w=0.6 if rot or not AREAS else 0.7, rot=rot)
+        r = box(t)
+        if inside(r) and not any(hit(grow(r, -0.3), c) for c in blocked):
+            free_slots.remove(slot)
+            break
+        b.Remove(t)
+    else:
         clash.append(s)
+        continue
     blocked.append(r)
 
 # Pad-Beschriftung: Akku-Polung (beide Seiten), Pin 1 der Steckverbinder
-PAD_LABELS = ({('J10', '1'): '+', ('J10', '2'): '-', ('J8', '1'): '1'} if W == 100
+PAD_LABELS = ({('J10', '1'): '+', ('J10', '2'): '-', ('J8', '1'): '1', ('TP2', '1'): '+5V', ('TP3', '1'): '+3V3',
+               ('TP4', '1'): 'VBAT', ('TP5', '1'): 'KEY', ('TP6', '1'): 'EN', ('TP7', '1'): 'LED', ('TP8', '1'): 'GND<',
+               ('TP9', '1'): 'GND'} if W == 100
               else {('J1', '1'): '1'})
 fp = {f.GetReference(): f for f in b.GetFootprints()}
 for (ref, num), s in PAD_LABELS.items():
@@ -190,13 +201,17 @@ pads = [grow(box(p), 0.3) for f in b.GetFootprints() for p in f.Pads()
 pads += [grow(box(t), 0.2) for t in b.GetTracks() if t.IsOnLayer(pcbnew.B_Cu)]
 title = (('fambach.net', 2.0), (design.TITLE, 1.2), ('Rev %s' % design.REV, 1.2)) if W >= 60 else \
     (('fambach.net', 2.0),) + tuple((s, 1.0) for s in design.TITLE.split(' - ')) + (('Rev %s' % design.REV, 1.0),)
-def try_block(block, cx, y0):
+# Front fallback when the back is full of tracks: avoid every pad, front track and placed silk.
+front = [grow(box(p), 0.3) for f in b.GetFootprints() for p in f.Pads()]
+front += [grow(box(t), 0.2) for t in b.GetTracks() if t.IsOnLayer(pcbnew.F_Cu)] + list(blocked)
+def try_block(block, cx, y0, layer=pcbnew.B_SilkS):
+    keep = pads if layer == pcbnew.B_SilkS else front
     ts, y = [], y0
     for s, h in block:
-        ts.append(text(s, cx, y, h, pcbnew.B_SilkS, False, w=0.7 if h < 1 else None))
+        ts.append(text(s, cx, y, h, layer, False, w=0.7 if h < 1 else None))
         y += max(h * 1.4, 1.15) + (0.8 if h >= 1 else 0)
-    if all(inside(box(t)) and not any(hit(box(t), p) for p in pads) for t in ts):
-        pads.extend(grow(box(t), 0.3) for t in ts)
+    if all(inside(box(t)) and not any(hit(box(t), p) for p in keep) for t in ts):
+        keep.extend(grow(box(t), 0.3) for t in ts)
         return True
     for t in ts:
         b.Remove(t)
@@ -208,6 +223,12 @@ def place_block(block, name):
         sb = tuple((s, max(h * scale, 0.8)) for s, h in block)
         for y0, cx in ((OY + 1.5 + k * 0.5, OX + c) for k in range(120) for c in xs):
             if try_block(sb, cx, y0):
+                return
+    for scale in (1.0, 0.8, 0.65):
+        sb = tuple((s, max(h * scale, 0.8)) for s, h in block)
+        for y0, cx in ((OY + 1.5 + k * 0.5, OX + c) for k in range(120) for c in xs):
+            if try_block(sb, cx, y0, pcbnew.F_SilkS):
+                print('%s auf der Vorderseite' % block[0][0])
                 return
     raise SystemExit('kein Platz für %s auf der Rückseite' % name)
 

@@ -4,5 +4,5 @@ Wert;Bauform;Anzahl;Referenzen
 20k;R_0805_2012Metric;2;R31 R33
 74HC595;DIP-16_W7.62mm;2;U5 U6
 74LVC07A;SOIC-14_3.9x8.7mm_P1.27mm;3;U7 U8 U9
-Hauptplatine;PinSocket_2x05_P2.54mm_Horizontal;1;J1
+Hauptplatine;PinSocket_2x10_P2.54mm_Horizontal;1;J1
 Retro-Port;PinHeader_2x10_P2.54mm_Vertical;1;J2

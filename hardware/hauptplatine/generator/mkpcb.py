@@ -126,7 +126,7 @@ place('U4', 66, 34, 0)
 place('C10', 72.5, 29.5, 0)
 place('R8', 74.5, 34, 90)
 # --- sockets, front: pin 1 (GND) towards the front edge, all pins of one kind on one line ---
-SY = 46.5
+SY = 48.5   # XH bodies (12.4 mm) clear of U4
 for i in range(7):
     ref = 'J%d' % (i + 1)
     cx = 11 + i * 11
@@ -141,6 +141,10 @@ for i in range(7):
         if pin_xy(jp, '1')[1] > pin_xy(jp, '2')[1]:
             place(jp, cx + 5.6, (y3 + y4) / 2, 180)
 place('TP1', 11 + 5 * 11 + 5.6, SY + 5, 0)
+# --- test points in the free spots, labelled on the silkscreen by their value ---
+for ref, x, y, rot in [('TP2', 40, 19.5, 0), ('TP3', 40, 24.5, 0), ('TP4', 4.8, 11.5, 0), ('TP5', 4.8, 16, 0),
+                       ('TP6', 96.5, 11.5, 0), ('TP7', 4.8, 20.5, 0), ('TP8', 4.8, 44, 90), ('TP9', 87, 55, 0)]:
+    place(ref, x, y, rot)
 
 missing = set(P) - set(FPS)
 assert not missing, missing

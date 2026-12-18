@@ -4,7 +4,7 @@ POWER = {'+5V', '+3V3', 'GND', 'VBUS', '+BATT'}
 R = ('Device:R', 'Resistor_SMD:R_0805_2012Metric')
 C = ('Device:C', 'Capacitor_SMD:C_0805_2012Metric')
 HDR2 = 'Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical'
-GH5 = 'Connector_JST:JST_GH_BM05B-GHS-TBT_1x05-1MP_P1.25mm_Vertical'
+GH5 = 'Connector_JST:JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical'
 SO14, SO16 = 'Package_SO:SOIC-14_3.9x8.7mm_P1.27mm', 'Package_SO:SOIC-16_3.9x9.9mm_P1.27mm'  # SMD (Stefan 16.12.), names kept
 H = 'hauptplatine:'
 
@@ -60,7 +60,9 @@ USE = {'GND': 'GND', '3V3': '+3V3', 'EN': 'ESP_EN', 'IO0': 'BOOT', 'IO4': 'LED_D
        'IO5': 'BTN1', 'IO6': 'BTN2', 'IO7': 'BTN3', 'IO15': 'BTN4', 'IO16': 'BTN5', 'IO17': 'BTN6',
        'IO8': 'JOY_UP', 'IO9': 'JOY_DOWN', 'IO10': 'JOY_LEFT', 'IO11': 'JOY_RIGHT', 'IO1': 'BAT_SENSE', 'IO2': 'PWR_HOLD',
        'IO12': 'RETRO_DS', 'IO13': 'RETRO_SH', 'IO14': 'RETRO_ST', 'IO41': 'RETRO_OE', 'IO18': 'RX1', 'IO21': 'RX2',
-       'IO20': 'USB_D+', 'IO19': 'USB_D-'}
+       'IO20': 'USB_D+', 'IO19': 'USB_D-',
+       'IO35': 'EXT_IO35', 'IO36': 'EXT_IO36', 'IO37': 'EXT_IO37', 'IO38': 'EXT_IO38', 'IO39': 'EXT_IO39',
+       'IO40': 'EXT_IO40', 'IO42': 'EXT_IO42', 'IO47': 'EXT_IO47', 'IO48': 'EXT_IO48'}
 part('U1', 'RF_Module:ESP32-S3-WROOM-1', 'ESP32-S3-N8R2 (WROOM-1-Bauform, Antenne per Brücke)', 'RF_Module:ESP32-S3-WROOM-1', 160.02, 162.56,
      {str(i + 1): USE.get(n) for i, n in enumerate(WROOM)})
 part('U10', 'Regulator_Linear:AP2112K-3.3', 'AP2112K-3.3', 'Package_TO_SOT_SMD:SOT-23-5', 142.24, 106.68,
@@ -114,7 +116,23 @@ for i, net in enumerate(INPUTS):
 # --- Connector to the retro add-on board (hardware/zusatzplatine), at the short edge ------
 RETRO_LINK = {'1': '+5V', '2': 'GND', '3': '+3V3', '4': 'GND', '5': 'RETRO_DS', '6': 'RETRO_SH',
               '7': 'RETRO_ST', '8': 'RETRO_OE', '9': 'RX1', '10': 'RX2'}
-part('J8', 'Connector_Generic:Conn_02x05_Odd_Even', 'Zusatzplatine', 'Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Horizontal', 236.22, 205.74, RETRO_LINK)
+# Spare ESP pins for later add-ons (Stefan 18.12.): odd 11-19 / even 12-18, 20 GND
+EXT = {'11': 'EXT_IO35', '12': 'EXT_IO36', '13': 'EXT_IO37', '14': 'EXT_IO38', '15': 'EXT_IO39',
+       '16': 'EXT_IO40', '17': 'EXT_IO42', '18': 'EXT_IO47', '19': 'EXT_IO48', '20': 'GND'}
+RETRO_LINK.update(EXT)
+
+part('J8', 'Connector_Generic:Conn_02x10_Odd_Even', 'Zusatzplatine', 'Connector_PinHeader_2.54mm:PinHeader_2x10_P2.54mm_Horizontal', 236.22, 205.74, RETRO_LINK)
+
+
+# --- Test points for measuring during bring-up and repair (Stefan 18.12.), table in test/README.md ---
+TPFP = 'TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm'      # drilled: a pin can be soldered in for a scope hook
+TESTPOINTS = [('TP2', '+5V', '+5V'), ('TP3', '+3V3', '+3V3'), ('TP4', 'VBAT', '+BATT'), ('TP5', 'KEY', 'KEY'),
+              ('TP6', 'EN', 'ESP_EN'), ('TP7', 'LED', 'LED_D1')]
+for i, (ref, val, net) in enumerate(TESTPOINTS):
+    part(ref, 'Connector:TestPoint', val, TPFP, 25.4 + i * 12.7, 238.76, {'1': net})
+for i, ref in enumerate(['TP8', 'TP9']):
+    part(ref, 'Connector:TestPoint_2Pole', 'GND', 'TestPoint:TestPoint_Bridge_Pitch5.08mm_Drill1.3mm', 104.14 + i * 12.7, 238.76,
+         {'1': 'GND', '2': 'GND'})
 
 # Sheet blocks: nets are drawn as wires inside a block, between blocks they carry a name.
 BLOCKS = {
@@ -125,13 +143,14 @@ BLOCKS = {
     'sockets': ['J%d' % i for i in range(1, 7)] + ['JP%d' % i for i in range(1, 7)] + ['TP1'],
     'inputs': ['J7', 'RN1', 'RN2'] + ['C%d' % (20 + i) for i in range(10)],
     'retro': ['J8'],
+    'test': ['TP%d' % i for i in range(2, 10)],
 }
 
 PROJECT = 'joystick-hauptplatine'
 TITLE = 'Arcade Joystick (BLE + USB) - Hauptplatine'
-REV = '0.2'
+REV = '0.3'
 FLAGS = ['+5V', 'GND', '+3V3', 'VBUS', '+BATT']
-NOTE = ('Arcade Joystick (BLE + USB) - Hauptplatine v0.2, 100 x 60 mm. Konzept: hauptplatine-skizze.png (16.12.2026).\n'
+NOTE = ('Arcade Joystick (BLE + USB) - Hauptplatine v0.3, 100 x 60 mm. Konzept: hauptplatine-skizze.png (16.12.2026).\n'
         'Innerhalb eines Blocks sind Leitungen gezogen, zwischen den Blöcken verbinden gleichnamige Netze.\n'
         'Taster-Buchsen J1-J6: 1 GND, 2 +5V, 3 DIN, 4 DOUT, 5 Taster. JPn brücken, wenn Buchse n leer ist.\n'
         'J8 an der kurzen Kante: Stecker zur Retro-Zusatzplatine (595 + 7407), optional. Projekt: fambach.net/?p=10364')

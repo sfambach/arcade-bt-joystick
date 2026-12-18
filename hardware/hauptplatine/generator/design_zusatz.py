@@ -4,7 +4,7 @@ POWER = {'+5V', '+3V3', 'GND', 'VBUS', '+BATT'}
 R = ('Device:R', 'Resistor_SMD:R_0805_2012Metric')
 C = ('Device:C', 'Capacitor_SMD:C_0805_2012Metric')
 HDR2 = 'Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical'
-GH5 = 'Connector_JST:JST_GH_BM05B-GHS-TBT_1x05-1MP_P1.25mm_Vertical'
+GH5 = 'Connector_JST:JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical'
 SO14, SO16 = 'Package_SO:SOIC-14_3.9x8.7mm_P1.27mm', 'Package_SO:SOIC-16_3.9x9.9mm_P1.27mm'  # SMD (Stefan 16.12.), names kept
 H = 'hauptplatine:'
 
@@ -21,7 +21,12 @@ def cap(ref, value, x, y, a, b, fp=None, lib='Device:C'):
 # --- Connector to the main board (its J8) -------------------------------------------
 RETRO_LINK = {'1': '+5V', '2': 'GND', '3': '+3V3', '4': 'GND', '5': 'RETRO_DS', '6': 'RETRO_SH',
               '7': 'RETRO_ST', '8': 'RETRO_OE', '9': 'RX1', '10': 'RX2'}
-part('J1', 'Connector_Generic:Conn_02x05_Odd_Even', 'Hauptplatine', 'Connector_PinSocket_2.54mm:PinSocket_2x05_P2.54mm_Horizontal', 160.02, 220.98, RETRO_LINK)
+# Spare ESP pins for later add-ons (Stefan 18.12.): odd 11-19 / even 12-18, 20 GND
+EXT = {'11': 'EXT_IO35', '12': 'EXT_IO36', '13': 'EXT_IO37', '14': 'EXT_IO38', '15': 'EXT_IO39',
+       '16': 'EXT_IO40', '17': 'EXT_IO42', '18': 'EXT_IO47', '19': 'EXT_IO48', '20': 'GND'}
+RETRO_LINK.update(EXT)
+
+part('J1', 'Connector_Generic:Conn_02x10_Odd_Even', 'Hauptplatine', 'Connector_PinSocket_2.54mm:PinSocket_2x10_P2.54mm_Horizontal', 160.02, 220.98, RETRO_LINK)
 
 # --- Retro port: 2x 74HC595 -> 3x SN7407N -> J8 ----------------------------------------
 Q = ['15', '1', '2', '3', '4', '5', '6', '7']
@@ -67,8 +72,8 @@ NO_LABEL = set()
 LABEL_ONLY = {'RQ%d' % i for i in range(1, 17)} | {'RP%d' % i for i in range(1, 17)} | {'HOST_5V', 'RX1_5V', 'RX2_5V'}
 PROJECT = 'joystick-zusatzplatine'
 TITLE = 'Arcade Joystick - Retro-Zusatzplatine'
-REV = '0.1'
+REV = '0.2'
 FLAGS = ['+5V', 'GND', '+3V3']
-NOTE = ('Arcade Joystick - Retro-Zusatzplatine v0.1, steckt an J8 der Hauptplatine (kurze Kante), Kabel nach hinten.\n'
+NOTE = ('Arcade Joystick - Retro-Zusatzplatine v0.2, steckt an J8 der Hauptplatine (kurze Kante), Kabel nach hinten.\n'
         '2x 74HC595 (DIP) -> 3x 74LVC07A (3,3 V, open drain, 5-V-fest) -> J2 Retro-Port.\n'
         'J2: 1-16 Leitungen, 17 GND, 18 Host-5V, 19/20 Rückkanal (Teiler 10k/20k). Projekt: fambach.net/?p=10364')

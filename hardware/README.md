@@ -41,3 +41,4 @@ Retro-Port mit CPLD (XC9572XL, 3,3 V, 5-V-tolerant, Open-Drain) statt 2× 74HC59
 - Seit 16.12. ESP32-S3-WROOM-1-N8 direkt (statt DevKitC-1) + AP2112K-3.3, EN 10k/1µ + RESET, BOOT an IO0.
 - Annahmen: IP5306-LED-Pins frei (Akkustand misst der ESP an IO1); SW1 schaltet ein, ESP kann über Q1/IO2 «lang drücken» und sich ausschalten bzw. wachhalten; 3,3 V für Modul, Pull-ups und 595 aus dem AP2112K; RX-Teiler 10k/20k; unbenutzte Gatter-Eingänge auf GND.
 - Offen: LCSC-Nummern; Platine (Antenne am Rand, Kupfer-Sperrfläche; Massepad mit Lötloch).
+- 18.12. 23:15 (Stefan): v0.4 – J1 JST XH 2,5 mm THT (B5B-XH-A, stehend, unten) statt JST GH SMD; Pinbelegung unverändert (1 GND, 2 +5V, 3 DIN, 4 DOUT, 5 Taster).

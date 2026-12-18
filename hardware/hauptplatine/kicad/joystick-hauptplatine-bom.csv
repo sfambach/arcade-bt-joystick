@@ -1,4 +1,6 @@
 Wert;Bauform;Anzahl;Referenzen
++3V3;TestPoint_THTPad_D2.0mm_Drill1.0mm;1;TP3
++5V;TestPoint_THTPad_D2.0mm_Drill1.0mm;1;TP2
 100k;R_0805_2012Metric;3;R5 R6 R7
 100n;C_0805_2012Metric;13;C9 C10 C20 C21 C22 C23 C24 C25 C26 C27 C28 C29 C42
 10k;R_0805_2012Metric;2;R40 R41
@@ -15,20 +17,25 @@ Wert;Bauform;Anzahl;Referenzen
 AP2112K-3.3;SOT-23-5;1;U10
 Akku 606090 (anlöten);SolderWire-0.5sqmm_1x02_P4.6mm_D0.9mm_OD2.1mm;1;J10
 BOOT;SW_SPST_PTS645;1;SW3
+EN;TestPoint_THTPad_D2.0mm_Drill1.0mm;1;TP6
 ESP32-S3-N8R2 (WROOM-1-Bauform, Antenne per Brücke);ESP32-S3-WROOM-1;1;U1
 Ein/Aus (6x6 Winkel, Stößel 12 mm);SW_Tactile_SPST_Angled_PTS645Vx83-2LFS;1;SW1
+GND;TestPoint_Bridge_Pitch5.08mm_Drill1.3mm;2;TP8 TP9
 IP5306-CK;SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.29x3mm;1;U3
-Joystick;JST_GH_BM05B-GHS-TBT_1x05-1MP_P1.25mm_Vertical;1;J7
+Joystick;JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical;1;J7
+KEY;TestPoint_THTPad_D2.0mm_Drill1.0mm;1;TP5
+LED;TestPoint_THTPad_D2.0mm_Drill1.0mm;1;TP7
 LED-Ende;TestPoint_Pad_D1.5mm;1;TP1
 RESET;SW_SPST_PTS645;1;SW2
 SN74AHCT125D;SOIC-14_3.9x8.7mm_P1.27mm;1;U4
-Taster 1;JST_GH_BM05B-GHS-TBT_1x05-1MP_P1.25mm_Vertical;1;J1
-Taster 2;JST_GH_BM05B-GHS-TBT_1x05-1MP_P1.25mm_Vertical;1;J2
-Taster 3;JST_GH_BM05B-GHS-TBT_1x05-1MP_P1.25mm_Vertical;1;J3
-Taster 4;JST_GH_BM05B-GHS-TBT_1x05-1MP_P1.25mm_Vertical;1;J4
-Taster 5;JST_GH_BM05B-GHS-TBT_1x05-1MP_P1.25mm_Vertical;1;J5
-Taster 6;JST_GH_BM05B-GHS-TBT_1x05-1MP_P1.25mm_Vertical;1;J6
+Taster 1;JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical;1;J1
+Taster 2;JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical;1;J2
+Taster 3;JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical;1;J3
+Taster 4;JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical;1;J4
+Taster 5;JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical;1;J5
+Taster 6;JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical;1;J6
 USB-C 16P;USB_C_Receptacle_HRO_TYPE-C-31-M-12;1;J9
 USBLC6-2SC6;SOT-23-6;1;U2
-Zusatzplatine;PinHeader_2x05_P2.54mm_Horizontal;1;J8
+VBAT;TestPoint_THTPad_D2.0mm_Drill1.0mm;1;TP4
+Zusatzplatine;PinHeader_2x10_P2.54mm_Horizontal;1;J8
 leer: brücken;PinHeader_1x02_P2.54mm_Vertical;6;JP1 JP2 JP3 JP4 JP5 JP6

@@ -1,42 +1,53 @@
 ** Drc report for /mnt/project-files/wp/10364/hardware/smd/taster-rgb-sjjx-smd.kicad_pcb **
-** Created on 2026-12-16 19:05:29 **
+** Created on 2026-12-18 22:38:36 **
 
-** Found 11 DRC violations **
+** Found 14 DRC violations **
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; Severity: warning
-    @(93.0150 mm, 93.0150 mm): Line on F.Silkscreen
     @(102.9500 mm, 93.3500 mm): Line on F.Silkscreen
+    @(93.0150 mm, 93.0150 mm): Line on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; Severity: warning
     @(106.9850 mm, 106.9850 mm): Line on F.Silkscreen
     @(97.0500 mm, 106.6500 mm): Line on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(92.4400 mm, 101.8150 mm): Line on B.Silkscreen
 [lib_footprint_issues]: The current configuration does not include the library 'Capacitor_SMD'.
     Local override; Severity: warning
     @(108.3000 mm, 96.0000 mm): Footprint C1
-[lib_footprint_issues]: The current configuration does not include the library 'Button_Switch_Keyboard'.
-    Local override; Severity: warning
-    @(102.5400 mm, 94.9200 mm): Footprint SW1
-[lib_footprint_issues]: The current configuration does not include the library 'LED_SMD'.
-    Local override; Severity: warning
-    @(100.0000 mm, 91.4000 mm): Footprint D1
 [lib_footprint_issues]: The current configuration does not include the library 'Capacitor_SMD'.
     Local override; Severity: warning
     @(91.7000 mm, 104.0000 mm): Footprint C2
-[lib_footprint_issues]: The current configuration does not include the library ''.
+[lib_footprint_issues]: The current configuration does not include the library 'LED_SMD'.
     Local override; Severity: warning
-    @(109.9500 mm, 100.0000 mm): Footprint H2
-[lib_footprint_issues]: The current configuration does not include the library 'Jumper'.
-    Local override; Severity: warning
-    @(91.7000 mm, 96.0000 mm): Footprint JP1
+    @(100.0000 mm, 91.4000 mm): Footprint D1
 [lib_footprint_issues]: The current configuration does not include the library ''.
     Local override; Severity: warning
     @(90.0500 mm, 100.0000 mm): Footprint H1
+[lib_footprint_issues]: The current configuration does not include the library 'Jumper'.
+    Local override; Severity: warning
+    @(91.7000 mm, 96.0000 mm): Footprint JP1
 [lib_footprint_issues]: The current configuration does not include the library 'LED_SMD'.
     Local override; Severity: warning
     @(100.0000 mm, 108.6000 mm): Footprint D2
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(109.9500 mm, 100.0000 mm): Footprint H2
+[lib_footprint_issues]: The current configuration does not include the library 'Button_Switch_Keyboard'.
+    Local override; Severity: warning
+    @(102.5400 mm, 94.9200 mm): Footprint SW1
 [lib_footprint_issues]: The current configuration does not include the library 'Connector_JST'.
     Local override; Severity: warning
-    @(100.0000 mm, 105.9000 mm): Footprint J1
+    @(95.0000 mm, 105.3250 mm): Footprint J1
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; Severity: warning
+    @(100.0000 mm, 100.0000 mm): Circle on Edge.Cuts
+    @(92.1500 mm, 108.0750 mm): Line on B.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; Severity: warning
+    @(100.0000 mm, 100.0000 mm): Circle on Edge.Cuts
+    @(93.4000 mm, 108.0750 mm): Line on B.Silkscreen
 
 ** Found 0 unconnected pads **
 

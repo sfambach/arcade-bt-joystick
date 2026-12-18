@@ -1,10 +1,16 @@
-First release of the arcade joystick hardware. All boards are **untested**.
+Hardware update after review. All boards are still **untested**.
 
 | Board | Revision | Files |
 |---|---|---|
-| Main board (100 × 60 mm) | 0.2 | `joystick-hauptplatine-gerber.zip`, `joystick-hauptplatine-stueckliste.csv` |
-| Retro add-on board (35 × 60 mm) | 0.1 | `joystick-zusatzplatine-gerber.zip`, `joystick-zusatzplatine-stueckliste.csv` |
-| RGB button board (SJ@JX buttons) | 0.3 | `taster-rgb-sjjx-smd-gerber.zip`, `-bom.csv`, `-cpl.csv` (JLCPCB assembly) |
+| Main board (100 × 60 mm) | 0.3 | `joystick-hauptplatine-gerber.zip`, `joystick-hauptplatine-stueckliste.csv` |
+| Retro add-on board (35 × 60 mm) | 0.2 | `joystick-zusatzplatine-gerber.zip`, `joystick-zusatzplatine-stueckliste.csv` |
+| RGB button board (SJ@JX buttons) | 0.4 | `taster-rgb-sjjx-smd-gerber.zip`, `-bom.csv`, `-cpl.csv` (JLCPCB assembly) |
 | Battery tray | – | `akkurahmen-606090.stl` |
+
+Changes since v1.0:
+- Button and joystick connectors: JST XH 2.5 mm through-hole instead of JST GH SMD (main board J1–J7, button board J1).
+- Main ↔ add-on link widened to 2×10: pins 11–19 carry the spare ESP32-S3 pins IO35–40, IO42, IO47, IO48.
+- Main board test points TP2–TP9 (+5V, +3V3, VBAT, KEY, EN, LED data, 2× GND loop); expected values in `test/README.md`.
+- Firmware and step-by-step bring-up tests (`firmware/`, `test/`).
 
 Upload the Gerber ZIPs to JLCPCB as they are. Main and add-on board are hand-assembled (no CPL).

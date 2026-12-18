@@ -94,13 +94,12 @@ place('J2', 17.5, 10.6, 90)
 place('U5', 21.5, 25.0, 0)            # DIP upright between the socket pins and the 07 column
 place('U7', 30.6, 19.5, 0)
 place('U8', 30.6, 30.5, 0)
-place('U6', 20.5, 41.5, 90)           # DIP lying below
-place('U9', 5.0, 42.0, 0)
-small = ['C11', 'C12', 'C13', 'C14', 'C15', 'R9', 'R30', 'R31', 'R32', 'R33']
-for i, ref in enumerate(small[:6]):
-    place(ref, 10.0 + i * 3.0, 50.5, 90)
-for i, ref in enumerate(small[6:]):
-    place(ref, 12.0 + i * 3.0, 55.0, 90)
+place('U6', 21.5, 47.0, 0)            # second DIP upright below the first; the 2x10 socket (Stefan 18.12.) needs the left strip
+place('U9', 30.6, 41.0, 0)
+spots = {'C11': (6, 49.5), 'C12': (9, 49.5), 'C13': (12, 49.5), 'C14': (15, 49.5), 'C15': (9, 53.5), 'R9': (12, 53.5),
+         'R30': (15, 53.5), 'R31': (27.5, 48.5), 'R32': (30, 48.5), 'R33': (32.5, 48.5)}
+for ref, (x, y) in spots.items():
+    place(ref, x, y, 90)
 missing = set(P) - set(FPS)
 assert not missing, missing
 
