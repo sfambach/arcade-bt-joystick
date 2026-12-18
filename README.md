@@ -8,13 +8,14 @@ Project page (German): https://www.fambach.net/?p=10364
 
 | Board | Folder | Revision | Size | Manufacturing data |
 |---|---|---|---|---|
-| Main board (ESP32-S3, IP5306 charger/boost, USB-C, 7 button sockets) | `hardware/hauptplatine/` | 0.2 | 100 × 60 mm | `hardware/hauptplatine/fertigung/` |
-| Retro add-on board (2× 74HC595 → 3× 74LVC07A, 2×10 retro port) | `hardware/zusatzplatine/` | 0.1 | 35 × 60 mm | `hardware/zusatzplatine/fertigung/` |
-| RGB button board for "SJ@JX" arcade buttons (2× SK6812MINI) | `hardware/smd/` | 0.3 | round | `hardware/smd/fertigung/` |
+| Main board (ESP32-S3, IP5306 charger/boost, USB-C, 7 button sockets, test points) | `hardware/hauptplatine/` | 0.3 | 100 × 60 mm | `hardware/hauptplatine/fertigung/` |
+| Retro add-on board (2× 74HC595 → 3× 74LVC07A, 2×10 retro port) | `hardware/zusatzplatine/` | 0.2 | 35 × 60 mm | `hardware/zusatzplatine/fertigung/` |
+| Retro add-on board with CPLD (EPM3064A, or XC9572XL on the back), same connectors | `hardware/zusatzplatine-cpld/` | 0.3 | 35 × 60 mm | `hardware/zusatzplatine-cpld/fertigung/` |
+| RGB button board for "SJ@JX" arcade buttons (2× SK6812MINI) | `hardware/smd/` | 0.4 | round | `hardware/smd/fertigung/` |
 
 Each `fertigung/` folder holds the Gerber/drill ZIP for JLCPCB and the bill of materials. The main board and the add-on board are assembled by hand in v1, so they have no pick-and-place file; the button board has BOM and CPL for JLCPCB assembly.
 
-All three boards are untested.
+All boards are untested.
 
 ## Notes
 
@@ -44,6 +45,7 @@ The design notes in the sub-folder READMEs are kept in German.
 - `3d-print/` – battery tray / board mount (OpenSCAD + STL)
 - `firmware/` – ESP32-S3 firmware: USB + Bluetooth LE gamepad, RGB button lights, retro port, Wi-Fi OTA (PlatformIO)
 - `test/` – step-by-step bring-up tests for the main and add-on board
+- `cpld/` – logic for the CPLD add-on board (EPM3064A or XC9572XL)
 
 ## License
 

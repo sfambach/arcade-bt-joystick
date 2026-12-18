@@ -74,7 +74,27 @@ hc595 = box('74HC595', 'U',
             [('14', 'SER', I), ('11', 'SRCLK', I), ('12', 'RCLK', I), ('13', '~{OE}', I), ('10', '~{SRCLR}', I), None, None, None],
             [('15', 'QA', O), ('1', 'QB', O), ('2', 'QC', O), ('3', 'QD', O), ('4', 'QE', O), ('5', 'QF', O), ('6', 'QG', O), ('7', 'QH', O), ('9', "QH'", O)],
             'Package_DIP:DIP-16_W7.62mm_Socket', top=[('16', 'VCC', P)], bottom=[('8', 'GND', P)])
+# EPM3064A TQFP-44: pin numbers from the Quartus pin file of EPM3064ATC44 (Yftul/ps-2-mouse-to-isa-replica,
+# BIN/uart_isa.pin), dedicated inputs 37-40 (GCLK1, OE1, GCLRn, OE2/GCLK2).
+EPM_IO = ['2', '3', '5', '6', '8', '10', '12', '13', '14', '15', '18', '19', '20', '21', '22', '23',
+          '25', '27', '28', '31', '33', '34', '35', '42', '43', '44']
+epm3064 = box('EPM3064A_TQFP44', 'U',
+              [('1', 'TDI', I), ('7', 'TMS', I), ('26', 'TCK', I), ('32', 'TDO', O), None,
+               ('37', 'IN/GCLK1', I), ('38', 'IN/OE1', I), ('39', 'IN/GCLRn', I), ('40', 'IN/OE2/GCLK2', I), None,
+               ('17', 'VCCINT', P), ('41', 'VCCINT', P), ('9', 'VCCIO', P), ('29', 'VCCIO', P), None,
+               ('4', 'GND', P), ('11', 'GND', P), ('16', 'GND', P), ('24', 'GND', P), ('30', 'GND', P), ('36', 'GND', P)],
+              [(n, 'IO' + n, B) for n in EPM_IO],
+              'Package_QFP:TQFP-44_10x10mm_P0.8mm')
+# XC9572XL VQ44 (alternative assembly, Stefan 18.12.): pins from prjcombine xc9500/devices/xc9572xl (vq44 column).
+XC_IO = ['1', '2', '3', '5', '6', '7', '8', '12', '13', '14', '16', '18', '19', '20', '21', '22', '23', '27', '28',
+         '29', '30', '31', '32', '33', '34', '36', '37', '38', '39', '40', '41', '42', '43', '44']
+xc9572 = box('XC9572XL_VQ44', 'U',
+             [('9', 'TDI', I), ('10', 'TMS', I), ('11', 'TCK', I), ('24', 'TDO', O), None,
+              ('15', 'VCCINT', P), ('35', 'VCCINT', P), ('26', 'VCCIO', P), None,
+              ('4', 'GND', P), ('17', 'GND', P), ('25', 'GND', P)],
+             [(n, 'IO' + n, B) for n in XC_IO],
+             'Package_QFP:TQFP-44_10x10mm_P0.8mm')
 lib = [Sym('kicad_symbol_lib'), [Sym('version'), 20220914], [Sym('generator'), Sym('kicad_symbol_editor')],
-       devkit, ip5306, ahct125, sn7407, hc595]
+       devkit, ip5306, ahct125, sn7407, hc595, epm3064, xc9572]
 open(sys.argv[1], 'w').write(dump(lib) + '\n')
 print('ok')

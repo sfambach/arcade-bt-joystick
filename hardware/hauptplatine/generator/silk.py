@@ -122,8 +122,10 @@ if not AREAS:   # narrow board: legend inside the DIP bodies, between the pad ro
             y0, y1 = py[0] + 1.3, py[1] - 1.3
             slots += [(px[0] - OX, y0 + 0.5 + i * STEP - OY, 0) for i in range(int((y1 - y0) / STEP))]
 lines = ['fambach.net  Rev %s' % design.REV] + lines
-assert len(lines) <= len(slots), 'Legende passt nicht: %d Zeilen' % len(lines)
 BACK_LEGEND = []
+if not slots:   # no free front area and no DIP body: the legend goes to the back, line by line
+    BACK_LEGEND, lines = lines, []
+assert len(lines) <= len(slots), 'Legende passt nicht: %d Zeilen' % len(lines)
 clash = []
 free_slots = list(slots)
 for s in lines:
