@@ -22,8 +22,8 @@ First upload: the board has no program yet, so hold **BOOT**, press **RESET** (o
 | 7 | `t07_ble` | Bluetooth | pairs as "Arcade BT Joystick (test)"; buttons and hat show up in a gamepad tester |
 | 8 | `t08_usb` | USB HID | shows up as a gamepad on the PC; same buttons |
 | 9 | `t09_wifi` | antenna (PCB or IPEX, set by the 0 Ω bridge) | list of networks with RSSI; compare both antenna settings |
-| 11 | `t11_cpld` | **CPLD add-on board 0.3**: JTAG from the ESP | `IDCODE …DD` = EPM3064A, `…093` = XC9572XL. Put the SVF (Quartus: *Convert Programming Files* → .svf; ISE iMPACT → .svf) as `test/data/cpld.svf`, `pio run -e t11_cpld -t uploadfs`, then type `p`: ends with `DONE`. Then t06 and t10 as for the 595 board. |
 | 10 | `t10_retro_live` | **add-on board** with a real host | inputs go straight to J2: test in a C64/PC game via the adapter cable |
+| 11 | `t11_cpld` | **CPLD add-on board 0.3**: JTAG from the ESP | `IDCODE …DD` = EPM3064A, `…093` = XC9572XL. Put the SVF (Quartus: *Convert Programming Files* → .svf; ISE iMPACT → .svf) as `test/data/cpld.svf`, `pio run -e t11_cpld -t uploadfs`, then type `p`: ends with `DONE`. Then t06 and t10 as for the 595 board. |
 
 Then flash [`../firmware`](../firmware).
 
