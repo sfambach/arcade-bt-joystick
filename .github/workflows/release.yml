@@ -15,13 +15,15 @@ jobs:
       - uses: softprops/action-gh-release@v2
         with:
           tag_name: ${{ github.ref_name }}
-          name: ${{ github.ref_name }} – boards for the first build
+          name: ${{ github.ref_name }}
           body_path: .github/release-notes.md
           files: |
             hardware/hauptplatine/fertigung/joystick-hauptplatine-gerber.zip
             hardware/hauptplatine/fertigung/joystick-hauptplatine-stueckliste.csv
             hardware/zusatzplatine/fertigung/joystick-zusatzplatine-gerber.zip
             hardware/zusatzplatine/fertigung/joystick-zusatzplatine-stueckliste.csv
+            hardware/zusatzplatine-cpld/fertigung/joystick-zusatzplatine-cpld-gerber.zip
+            hardware/zusatzplatine-cpld/fertigung/joystick-zusatzplatine-cpld-stueckliste.csv
             hardware/smd/fertigung/taster-rgb-sjjx-smd-gerber.zip
             hardware/smd/fertigung/taster-rgb-sjjx-smd-bom.csv
             hardware/smd/fertigung/taster-rgb-sjjx-smd-cpl.csv
