@@ -12,5 +12,6 @@ not change: 16 bits are shifted in on `sh`, latched on `st`, and each set bit pu
 
 Fit **only one** of U1/U2. Both pin files are generated from the board design, do not edit them by hand.
 
-Programming: JTAG on J3 with a USB-Blaster (EPM3064A) or Xilinx cable; programming from the ESP over
-IO35–IO38 is planned. Simulated with Icarus Verilog; not yet tested on hardware.
+Programming: from the ESP over IO35–IO38 with the SVF player in `test/src/t11_cpld.cpp` (see `test/README.md`),
+or on J3 with a USB-Blaster (EPM3064A) or a Xilinx cable. Logic simulated with Icarus Verilog; neither the
+board nor the SVF player is tested on hardware yet.
