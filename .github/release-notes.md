@@ -15,4 +15,4 @@ Pre-release (0.x = before the first ordered build). Changes since v0.1:
 - New CPLD add-on board 0.3: EPM3064A (or XC9572XL on the back, fit only one), same connectors and firmware; logic in `cpld/`.
 - Firmware and step-by-step bring-up tests (`firmware/`, `test/`).
 
-Upload the Gerber ZIPs to JLCPCB as they are. Main and add-on board are hand-assembled (no CPL).
+Upload the Gerber ZIPs to JLCPCB as they are. Board thickness: button board **1.2 mm** (fits the original LED board slot), all others 1.6 mm. Main and add-on board are hand-assembled (no CPL).
