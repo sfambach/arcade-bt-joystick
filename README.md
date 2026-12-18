@@ -42,11 +42,12 @@ The design notes in the sub-folder READMEs are kept in German.
 
 - `hardware/` – schematics, layouts, generators, manufacturing data
 - `3d-print/` – battery tray / board mount (OpenSCAD + STL)
-- `firmware/` – not written yet
+- `firmware/` – ESP32-S3 firmware: USB + Bluetooth LE gamepad, RGB button lights, retro port, Wi-Fi OTA (PlatformIO)
+- `test/` – step-by-step bring-up tests for the main and add-on board
 
 ## License
 
-Hardware: [CERN-OHL-S-2.0](LICENSE).
+Hardware: [CERN-OHL-S-2.0](LICENSE). Firmware and tests: PolyForm Noncommercial 1.0.0, see [LICENSE-SOFTWARE.md](LICENSE-SOFTWARE.md). Libraries keep their own licenses.
 
 ## Authors
 
