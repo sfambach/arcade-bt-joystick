@@ -6,6 +6,8 @@ from sexpr import parse, find, first
 key, src, ses, out = sys.argv[1:5]
 MM = pcbnew.FromMM
 b = pcbnew.LoadBoard(src)
+# Same thickness as the original LED board of the SJ@JX button (measured by Stefan, taster-masse.md, I = 1.2 mm).
+b.GetDesignSettings().SetBoardThickness(pcbnew.FromMM(1.2))
 t = parse(open(ses).read())[0]
 res = first(first(t, 'routes'), 'resolution')
 scale = {'um': 1e-3, 'mm': 1.0}[res[1]] / float(res[2])

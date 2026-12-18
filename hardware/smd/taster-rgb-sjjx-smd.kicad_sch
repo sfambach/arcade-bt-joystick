@@ -1,7 +1,7 @@
 (kicad_sch
   (version 20230121)
   (generator eeschema)
-  (uuid "9dfb6451-2203-41dc-a954-fcfb6d4eee11")
+  (uuid "43c12a7d-3151-4221-9d0d-ace303ef9b32")
   (paper "A4")
   (title_block
     (title "Arcade-Taster SJ@JX - RGB-Ersatzplatine (SK6812MINI)")
@@ -917,7 +917,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "da88b288-c3b3-4fad-9023-56f4e0acdf4c")
+    (uuid "f198101b-c720-4b55-aacd-073117fce16f")
     (property "Reference" "J1"
       (at 30.48 70.01 0)
       (effects
@@ -941,18 +941,18 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "7086454b-f778-4584-9017-4337ecda43bd"))
+      (uuid "f3859af4-6ad8-40c2-8ddd-c87c3fdcd3a8"))
     (pin "2"
-      (uuid "f7d5b422-56ab-41ab-a707-2522d008580e"))
+      (uuid "c36985d3-d6e1-4d54-870e-3fafc7ad70b1"))
     (pin "3"
-      (uuid "85a1f371-91aa-4219-b4fc-15f30cab2c09"))
+      (uuid "840d81d2-ba8c-4d9f-aa1f-e2232f83e1aa"))
     (pin "4"
-      (uuid "02dc556d-b53a-4d79-a3a6-8677018de091"))
+      (uuid "0b1d46a4-7458-4652-88c9-8b862e9b2a6b"))
     (pin "5"
-      (uuid "5c571873-3476-4d3f-b8ed-f443480282d5"))
+      (uuid "c0d45616-33a7-460c-a492-07bad6bdce84"))
     (instances
       (project "taster-rgb-sjjx-smd"
-        (path "/9dfb6451-2203-41dc-a954-fcfb6d4eee11"
+        (path "/43c12a7d-3151-4221-9d0d-ace303ef9b32"
           (reference "J1")
           (unit 1)))))
   (symbol
@@ -962,7 +962,7 @@
     (in_bom no)
     (on_board yes)
     (dnp no)
-    (uuid "1aea6eb5-44d0-4abb-ba7f-a891f1703fb7")
+    (uuid "da753621-e843-4c7f-b5ae-595e82e12258")
     (property "Reference" "#PWR01"
       (at 35.56 74.93 0)
       (effects
@@ -987,10 +987,10 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "d79a1c3b-2b40-446b-a70f-195af78b0767"))
+      (uuid "9ea5c1c1-b3ca-4e63-b285-7249f7ea78d2"))
     (instances
       (project "taster-rgb-sjjx-smd"
-        (path "/9dfb6451-2203-41dc-a954-fcfb6d4eee11"
+        (path "/43c12a7d-3151-4221-9d0d-ace303ef9b32"
           (reference "#PWR01")
           (unit 1)))))
   (symbol
@@ -1000,7 +1000,7 @@
     (in_bom no)
     (on_board yes)
     (dnp no)
-    (uuid "8e8f9143-8a3c-4505-b912-5bd20f137045")
+    (uuid "b4002e90-1f4a-4c70-b136-5d5d9739378c")
     (property "Reference" "#PWR02"
       (at 35.56 77.47 0)
       (effects
@@ -1025,10 +1025,10 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "2561c9eb-67f4-4dbb-b3ca-0763bd1f3e60"))
+      (uuid "67941bcc-dcfc-4d00-8fdf-00a85e5f8900"))
     (instances
       (project "taster-rgb-sjjx-smd"
-        (path "/9dfb6451-2203-41dc-a954-fcfb6d4eee11"
+        (path "/43c12a7d-3151-4221-9d0d-ace303ef9b32"
           (reference "#PWR02")
           (unit 1)))))
   (symbol
@@ -1038,7 +1038,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "62484b45-c78a-4cc8-874e-5e05828ae6c6")
+    (uuid "e6cad1e7-1bb8-49ab-9e6a-701909d9693f")
     (property "Reference" "SW1"
       (at 55.88 88.71 0)
       (effects
@@ -1062,12 +1062,12 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "f3aa81b2-5f8d-4cee-900b-4f471dd44f17"))
+      (uuid "661eef3b-ce3e-4c0e-8114-a72d9bb8265c"))
     (pin "2"
-      (uuid "b27fe837-a921-4540-b0ff-56f52b2eed98"))
+      (uuid "7537df79-4c4b-4a2e-be89-8a2e6eda4f8d"))
     (instances
       (project "taster-rgb-sjjx-smd"
-        (path "/9dfb6451-2203-41dc-a954-fcfb6d4eee11"
+        (path "/43c12a7d-3151-4221-9d0d-ace303ef9b32"
           (reference "SW1")
           (unit 1)))))
   (symbol
@@ -1077,7 +1077,7 @@
     (in_bom no)
     (on_board yes)
     (dnp no)
-    (uuid "f2ffa425-f22c-40f6-83ed-a89d76ee1380")
+    (uuid "734cbe78-9e46-4f75-b536-007044533efb")
     (property "Reference" "#PWR03"
       (at 60.96 92.71 0)
       (effects
@@ -1102,10 +1102,10 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "1e29ecff-3c11-40a6-82ce-00d09e475bde"))
+      (uuid "2e57a362-eb2e-4d93-b9ee-76fa0674de2d"))
     (instances
       (project "taster-rgb-sjjx-smd"
-        (path "/9dfb6451-2203-41dc-a954-fcfb6d4eee11"
+        (path "/43c12a7d-3151-4221-9d0d-ace303ef9b32"
           (reference "#PWR03")
           (unit 1)))))
   (symbol
@@ -1115,7 +1115,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "73a891b8-052e-4dfa-998f-83fb5fb9bffd")
+    (uuid "156ca91d-d3f6-4719-8e0b-670d42f0b160")
     (property "Reference" "D1"
       (at 63.5 68.47 0)
       (effects
@@ -1139,16 +1139,16 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "1aa25cda-2b80-4f24-a99f-328766bf54c9"))
+      (uuid "a8219636-cff4-4e39-88af-6505164e99da"))
     (pin "2"
-      (uuid "2d5be409-d25b-4a8a-9edd-7a627b6bc934"))
+      (uuid "249545d4-03bb-4c25-96a2-79c11fb2a1cc"))
     (pin "3"
-      (uuid "df86f8e5-b5dc-47c7-b081-0b69d05b29e1"))
+      (uuid "e1d6bbd8-5c5b-4dbe-8fa0-2c3de5d91220"))
     (pin "4"
-      (uuid "23e5c494-0e03-466f-a9c8-659868b6bcce"))
+      (uuid "c8634bc1-0c56-449c-ac14-b4f2048aa1bd"))
     (instances
       (project "taster-rgb-sjjx-smd"
-        (path "/9dfb6451-2203-41dc-a954-fcfb6d4eee11"
+        (path "/43c12a7d-3151-4221-9d0d-ace303ef9b32"
           (reference "D1")
           (unit 1)))))
   (symbol
@@ -1158,7 +1158,7 @@
     (in_bom no)
     (on_board yes)
     (dnp no)
-    (uuid "250954b9-f4d9-460a-8085-a560648eebc4")
+    (uuid "00b978c9-67cc-4a0a-b07e-96e64ad5903f")
     (property "Reference" "#PWR04"
       (at 63.5 85.09 0)
       (effects
@@ -1183,10 +1183,10 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "90e3e68f-ebc1-47e9-965d-9da3c70aad99"))
+      (uuid "3e2844b7-64ad-4f4a-a0db-dccd6b5f6c15"))
     (instances
       (project "taster-rgb-sjjx-smd"
-        (path "/9dfb6451-2203-41dc-a954-fcfb6d4eee11"
+        (path "/43c12a7d-3151-4221-9d0d-ace303ef9b32"
           (reference "#PWR04")
           (unit 1)))))
   (symbol
@@ -1196,7 +1196,7 @@
     (in_bom no)
     (on_board yes)
     (dnp no)
-    (uuid "7a78e7ff-d602-4ad8-b4e4-065d67055097")
+    (uuid "3a7c1abc-bc15-4701-a906-59c52dc8c167")
     (property "Reference" "#PWR05"
       (at 63.5 69.85 0)
       (effects
@@ -1221,10 +1221,10 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "d9e6c421-409c-46f4-a494-349a6f3b5205"))
+      (uuid "4867a3d9-fb4b-4ec4-9b31-cd7ac831f383"))
     (instances
       (project "taster-rgb-sjjx-smd"
-        (path "/9dfb6451-2203-41dc-a954-fcfb6d4eee11"
+        (path "/43c12a7d-3151-4221-9d0d-ace303ef9b32"
           (reference "#PWR05")
           (unit 1)))))
   (symbol
@@ -1234,7 +1234,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "dd3e1ed1-bbdd-4cf2-8618-423a80b1c700")
+    (uuid "129ce067-2e28-4b69-88f8-715871e23f4f")
     (property "Reference" "D2"
       (at 93.98 68.47 0)
       (effects
@@ -1258,16 +1258,16 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "598ababe-d078-4290-9107-054ede9dfec6"))
+      (uuid "b81ea91b-aaa2-4a20-9600-5361237a8bf0"))
     (pin "2"
-      (uuid "53cd569b-0af3-4746-a069-b86580f999dc"))
+      (uuid "5187b139-fd7c-4772-88de-c080271d6086"))
     (pin "3"
-      (uuid "243ef6e9-4fed-4e89-904f-fbcfbb5d1c07"))
+      (uuid "77f8455c-2cd4-4f12-80d7-c20f5fc55b48"))
     (pin "4"
-      (uuid "5a879902-61dc-432e-b8e3-ef5f2e67b149"))
+      (uuid "e6ebc171-f16d-4f54-bccf-76380211b74e"))
     (instances
       (project "taster-rgb-sjjx-smd"
-        (path "/9dfb6451-2203-41dc-a954-fcfb6d4eee11"
+        (path "/43c12a7d-3151-4221-9d0d-ace303ef9b32"
           (reference "D2")
           (unit 1)))))
   (symbol
@@ -1277,7 +1277,7 @@
     (in_bom no)
     (on_board yes)
     (dnp no)
-    (uuid "e73bc9fd-d864-4b73-8f73-1c801acb26a1")
+    (uuid "f76ffcac-9004-475f-96dd-8cbdee88e7ed")
     (property "Reference" "#PWR06"
       (at 93.98 85.09 0)
       (effects
@@ -1302,10 +1302,10 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "3ca1fe5b-f7f3-471c-a3a4-6ab98b03dfd6"))
+      (uuid "c87a8a89-26ee-48e3-b23e-4695eeeab42d"))
     (instances
       (project "taster-rgb-sjjx-smd"
-        (path "/9dfb6451-2203-41dc-a954-fcfb6d4eee11"
+        (path "/43c12a7d-3151-4221-9d0d-ace303ef9b32"
           (reference "#PWR06")
           (unit 1)))))
   (symbol
@@ -1315,7 +1315,7 @@
     (in_bom no)
     (on_board yes)
     (dnp no)
-    (uuid "9abd4070-36a2-4e2b-9af7-704995962ce3")
+    (uuid "9bf5f0bd-14f8-4619-a9aa-ade90afdfdbc")
     (property "Reference" "#PWR07"
       (at 93.98 69.85 0)
       (effects
@@ -1340,10 +1340,10 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "4574bcf5-c13f-46ce-aadf-ba241232f90a"))
+      (uuid "d925265f-5f1a-485b-a76e-e661a1fd982d"))
     (instances
       (project "taster-rgb-sjjx-smd"
-        (path "/9dfb6451-2203-41dc-a954-fcfb6d4eee11"
+        (path "/43c12a7d-3151-4221-9d0d-ace303ef9b32"
           (reference "#PWR07")
           (unit 1)))))
   (symbol
@@ -1353,7 +1353,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "62138c2d-590a-49b4-b2fc-a680598d6983")
+    (uuid "b057bcfa-7711-4ff7-a7e8-67488f3f4f96")
     (property "Reference" "JP1"
       (at 93.98 51.88 0)
       (effects
@@ -1377,12 +1377,12 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "5b45ddcb-71b7-4313-ba5b-5fa3fed5d8b7"))
+      (uuid "ad359162-def0-4c67-b6a5-bbda32708110"))
     (pin "2"
-      (uuid "2fcf795e-dc2a-440d-94df-af6db2c413ac"))
+      (uuid "7ebd3604-ff93-4a43-9f82-2548d9534081"))
     (instances
       (project "taster-rgb-sjjx-smd"
-        (path "/9dfb6451-2203-41dc-a954-fcfb6d4eee11"
+        (path "/43c12a7d-3151-4221-9d0d-ace303ef9b32"
           (reference "JP1")
           (unit 1)))))
   (symbol
@@ -1392,7 +1392,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "47a4fcdd-179e-49c7-9547-ecea48d86a68")
+    (uuid "c76bc8f6-01ba-4bf0-b78a-79ede135f7bd")
     (property "Reference" "C1"
       (at 121.88 78.71 0)
       (effects
@@ -1418,12 +1418,12 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "b4a2d785-5b4f-4e85-9b2e-9f74de46af8b"))
+      (uuid "4b74821d-42f3-4389-8293-fb324f1d091a"))
     (pin "2"
-      (uuid "fe518600-9ddc-4ca0-871c-da90eebf15b6"))
+      (uuid "b9784288-18d3-4480-968f-9be47161637d"))
     (instances
       (project "taster-rgb-sjjx-smd"
-        (path "/9dfb6451-2203-41dc-a954-fcfb6d4eee11"
+        (path "/43c12a7d-3151-4221-9d0d-ace303ef9b32"
           (reference "C1")
           (unit 1)))))
   (symbol
@@ -1433,7 +1433,7 @@
     (in_bom no)
     (on_board yes)
     (dnp no)
-    (uuid "400f9828-61e5-45e1-9a49-fcd45faa2e05")
+    (uuid "9a2e05b4-9b49-4992-ae6a-4dd6b9d00465")
     (property "Reference" "#PWR08"
       (at 119.38 76.2 0)
       (effects
@@ -1458,10 +1458,10 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "ac23a8a4-9243-424e-919b-3b3b0bb9102b"))
+      (uuid "7fdc8d72-d79c-48dc-8658-ca12f78aae26"))
     (instances
       (project "taster-rgb-sjjx-smd"
-        (path "/9dfb6451-2203-41dc-a954-fcfb6d4eee11"
+        (path "/43c12a7d-3151-4221-9d0d-ace303ef9b32"
           (reference "#PWR08")
           (unit 1)))))
   (symbol
@@ -1471,7 +1471,7 @@
     (in_bom no)
     (on_board yes)
     (dnp no)
-    (uuid "18c38fe5-a0c7-4c28-8a56-2f18e492ab0b")
+    (uuid "b2319e66-e5e8-482b-9e20-8fdd74918062")
     (property "Reference" "#PWR09"
       (at 119.38 83.82 0)
       (effects
@@ -1496,10 +1496,10 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "e97ffb4d-be4e-47fa-afc5-c3dc0e801c9a"))
+      (uuid "0dd4ec83-0f40-4bae-8f57-cf1da26d82d1"))
     (instances
       (project "taster-rgb-sjjx-smd"
-        (path "/9dfb6451-2203-41dc-a954-fcfb6d4eee11"
+        (path "/43c12a7d-3151-4221-9d0d-ace303ef9b32"
           (reference "#PWR09")
           (unit 1)))))
   (symbol
@@ -1509,7 +1509,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "85d13aee-f97a-4b9a-9510-0b2648bdf392")
+    (uuid "e9a4480c-73d4-49f6-96a4-4898cadd2c5f")
     (property "Reference" "C2"
       (at 132.04 78.71 0)
       (effects
@@ -1535,12 +1535,12 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "25871d03-5b23-41b4-a3b4-e1a03c3497cd"))
+      (uuid "4d27ad3d-129f-4b0a-875c-b42cf3e7256b"))
     (pin "2"
-      (uuid "883c28d5-9f81-4ac8-8b3b-4f4edee5a1cb"))
+      (uuid "f6c5a47c-0580-454f-830d-3a39d5d21900"))
     (instances
       (project "taster-rgb-sjjx-smd"
-        (path "/9dfb6451-2203-41dc-a954-fcfb6d4eee11"
+        (path "/43c12a7d-3151-4221-9d0d-ace303ef9b32"
           (reference "C2")
           (unit 1)))))
   (symbol
@@ -1550,7 +1550,7 @@
     (in_bom no)
     (on_board yes)
     (dnp no)
-    (uuid "bcc6f9cb-de91-4a2d-bd88-d38facd34b4a")
+    (uuid "7dd9c375-e194-40f6-9ffd-c78490b4bec4")
     (property "Reference" "#PWR10"
       (at 129.54 76.2 0)
       (effects
@@ -1575,10 +1575,10 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "3a1b22b0-9f8b-4f21-b5e5-8c561d20b18c"))
+      (uuid "e56afb97-eeb8-48a4-b3a4-0d94bb4ce7d9"))
     (instances
       (project "taster-rgb-sjjx-smd"
-        (path "/9dfb6451-2203-41dc-a954-fcfb6d4eee11"
+        (path "/43c12a7d-3151-4221-9d0d-ace303ef9b32"
           (reference "#PWR10")
           (unit 1)))))
   (symbol
@@ -1588,7 +1588,7 @@
     (in_bom no)
     (on_board yes)
     (dnp no)
-    (uuid "98c92806-f86f-40a3-a754-7d87688f149f")
+    (uuid "5bdfb0b2-c53c-450e-a21e-e2b646f3ed12")
     (property "Reference" "#PWR11"
       (at 129.54 83.82 0)
       (effects
@@ -1613,10 +1613,10 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "139dec54-27ac-4bd7-8ada-4bae639da4b1"))
+      (uuid "a4dac78d-a066-4a4f-8abd-22ec9eb69208"))
     (instances
       (project "taster-rgb-sjjx-smd"
-        (path "/9dfb6451-2203-41dc-a954-fcfb6d4eee11"
+        (path "/43c12a7d-3151-4221-9d0d-ace303ef9b32"
           (reference "#PWR11")
           (unit 1)))))
   (symbol
@@ -1626,7 +1626,7 @@
     (in_bom no)
     (on_board yes)
     (dnp no)
-    (uuid "0e6a3cf3-4db0-41ec-8b14-438570b58435")
+    (uuid "87cd7a9f-7154-43dd-bb76-a9d68112e4c2")
     (property "Reference" "#FLG01"
       (at 30 15 0)
       (effects
@@ -1651,10 +1651,10 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "6bbe3bcb-4859-4475-a755-ea7eca15cc4c"))
+      (uuid "ccdc4626-d57c-4111-9400-ce4a8b604171"))
     (instances
       (project "taster-rgb-sjjx-smd"
-        (path "/9dfb6451-2203-41dc-a954-fcfb6d4eee11"
+        (path "/43c12a7d-3151-4221-9d0d-ace303ef9b32"
           (reference "#FLG01")
           (unit 1)))))
   (symbol
@@ -1664,7 +1664,7 @@
     (in_bom no)
     (on_board yes)
     (dnp no)
-    (uuid "8cb6aeff-6985-493f-bbf3-7c44eaab3d2b")
+    (uuid "6431fdba-9fe9-4f8a-b79a-fa43b4150b46")
     (property "Reference" "#PWR13"
       (at 30 15 0)
       (effects
@@ -1689,10 +1689,10 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "e28c470e-14a4-4969-b8d6-212211b12f6c"))
+      (uuid "fa8b3787-aa0c-4e24-ad7a-ca52bfb8f112"))
     (instances
       (project "taster-rgb-sjjx-smd"
-        (path "/9dfb6451-2203-41dc-a954-fcfb6d4eee11"
+        (path "/43c12a7d-3151-4221-9d0d-ace303ef9b32"
           (reference "#PWR13")
           (unit 1)))))
   (symbol
@@ -1702,7 +1702,7 @@
     (in_bom no)
     (on_board yes)
     (dnp no)
-    (uuid "27ddcb7f-621a-4281-a669-de5fb38968f2")
+    (uuid "80a133f0-2c96-4ece-9033-3bd46fdcac64")
     (property "Reference" "#FLG02"
       (at 50 15 0)
       (effects
@@ -1727,10 +1727,10 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "60fb4dcd-d663-4633-a905-dc04970b2f8e"))
+      (uuid "5b338f12-bd7c-4365-a72e-4de95b8a444d"))
     (instances
       (project "taster-rgb-sjjx-smd"
-        (path "/9dfb6451-2203-41dc-a954-fcfb6d4eee11"
+        (path "/43c12a7d-3151-4221-9d0d-ace303ef9b32"
           (reference "#FLG02")
           (unit 1)))))
   (symbol
@@ -1740,7 +1740,7 @@
     (in_bom no)
     (on_board yes)
     (dnp no)
-    (uuid "5a9d2c4e-66ea-49df-ad5d-ce415abe7808")
+    (uuid "c7223628-ba4e-434d-b26a-001dcf0ae04d")
     (property "Reference" "#PWR15"
       (at 50 15 0)
       (effects
@@ -1765,10 +1765,10 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "881dc52a-d461-41ef-8e69-56a0fd9d9106"))
+      (uuid "0833fce7-6e92-4845-bcef-5b1fe143730e"))
     (instances
       (project "taster-rgb-sjjx-smd"
-        (path "/9dfb6451-2203-41dc-a954-fcfb6d4eee11"
+        (path "/43c12a7d-3151-4221-9d0d-ace303ef9b32"
           (reference "#PWR15")
           (unit 1)))))
   (wire
@@ -1778,7 +1778,7 @@
     (stroke
       (width 0)
       (type default))
-    (uuid "2da5c75f-426a-4269-aafb-a37cf24698f6"))
+    (uuid "cadc3ee8-e13c-48d8-a5cc-9b45a955ce02"))
   (wire
     (pts
       (xy 45.72 80.01)
@@ -1786,7 +1786,7 @@
     (stroke
       (width 0)
       (type default))
-    (uuid "c24bc859-cf4d-4d67-864d-b884038dd73e"))
+    (uuid "50eabf2c-d7ad-40fa-9fe5-64decd689205"))
   (wire
     (pts
       (xy 45.72 77.47)
@@ -1794,7 +1794,7 @@
     (stroke
       (width 0)
       (type default))
-    (uuid "8358d629-a66c-4f52-983b-e5b36df35196"))
+    (uuid "96b2d3b6-7c5c-4a8d-b7a4-8230a01a8a07"))
   (wire
     (pts
       (xy 71.12 77.47)
@@ -1802,7 +1802,7 @@
     (stroke
       (width 0)
       (type default))
-    (uuid "e4fe3299-91fb-4374-bab4-b2edbe324cf1"))
+    (uuid "08138bd9-bd92-4bf6-af36-d05cea3a732e"))
   (wire
     (pts
       (xy 78.74 77.47)
@@ -1810,7 +1810,7 @@
     (stroke
       (width 0)
       (type default))
-    (uuid "6443b189-2270-4e42-a5c4-ab8e55ecd843"))
+    (uuid "8e08f0a5-6ea7-43de-b91b-7a17564b1b45"))
   (wire
     (pts
       (xy 78.74 77.47)
@@ -1818,7 +1818,7 @@
     (stroke
       (width 0)
       (type default))
-    (uuid "1f69059a-89aa-45a5-96fa-5f09fefd9975"))
+    (uuid "5e773761-379b-4acf-8b83-c509062b073d"))
   (wire
     (pts
       (xy 78.74 68.58)
@@ -1826,7 +1826,7 @@
     (stroke
       (width 0)
       (type default))
-    (uuid "66cddf32-5bc8-469f-b99a-d870b3e0a2ed"))
+    (uuid "9e647c9a-14ae-4443-bb07-7a9749253057"))
   (wire
     (pts
       (xy 78.74 55.88)
@@ -1834,7 +1834,7 @@
     (stroke
       (width 0)
       (type default))
-    (uuid "f124ce84-ba7f-48e7-b2a7-1203e33780ce"))
+    (uuid "bc77b8d1-5bbd-409c-9c5a-9e62a07c7eb5"))
   (wire
     (pts
       (xy 101.6 77.47)
@@ -1842,7 +1842,7 @@
     (stroke
       (width 0)
       (type default))
-    (uuid "f2923b03-89e6-4cc1-ad6c-db5f81bcdc67"))
+    (uuid "deaf6076-4d04-499e-ba5b-08598729d2ea"))
   (wire
     (pts
       (xy 106.68 77.47)
@@ -1850,7 +1850,7 @@
     (stroke
       (width 0)
       (type default))
-    (uuid "50233077-1e20-464e-9f6c-e149bab84bd9"))
+    (uuid "d4bc3491-4f39-48d0-b3a7-9e06129bd333"))
   (wire
     (pts
       (xy 106.68 100.33)
@@ -1858,7 +1858,7 @@
     (stroke
       (width 0)
       (type default))
-    (uuid "218c68d3-3d03-47c5-a4de-cdc6d487f448"))
+    (uuid "9d37b92b-1c21-4f1b-afcb-588bad3df8bd"))
   (wire
     (pts
       (xy 72.39 100.33)
@@ -1866,7 +1866,7 @@
     (stroke
       (width 0)
       (type default))
-    (uuid "059de70f-6698-4d70-a4a7-405a87645b8c"))
+    (uuid "f9501654-4438-4e45-a609-46e685c4d442"))
   (wire
     (pts
       (xy 38.1 100.33)
@@ -1874,7 +1874,7 @@
     (stroke
       (width 0)
       (type default))
-    (uuid "f12d2b54-a9e6-4186-ae7c-7115a4f42c89"))
+    (uuid "b0a8e8e1-5687-4646-a4fa-8c639462d318"))
   (wire
     (pts
       (xy 38.1 82.55)
@@ -1882,7 +1882,7 @@
     (stroke
       (width 0)
       (type default))
-    (uuid "100044cd-4ffd-438c-9bf2-89e67c47c36d"))
+    (uuid "654c24ef-41f6-4bfd-ac01-a23dce27aa18"))
   (wire
     (pts
       (xy 97.79 55.88)
@@ -1890,7 +1890,7 @@
     (stroke
       (width 0)
       (type default))
-    (uuid "9e40da69-c9f2-4e35-8a2f-0371f41e2689"))
+    (uuid "8c9de8ef-a6cf-49cc-8d40-5da6b2470c46"))
   (wire
     (pts
       (xy 106.68 55.88)
@@ -1898,7 +1898,7 @@
     (stroke
       (width 0)
       (type default))
-    (uuid "39761d8c-3dc1-4090-8ab1-11ee4c193050"))
+    (uuid "ecc6b642-e784-401e-97a9-034c64dfe8c9"))
   (wire
     (pts
       (xy 35.56 85.09)
@@ -1906,7 +1906,7 @@
     (stroke
       (width 0)
       (type default))
-    (uuid "297789a2-b434-43c0-9691-aea62bda23a3"))
+    (uuid "a92f44be-491d-4151-87a0-74d93774b7c7"))
   (wire
     (pts
       (xy 41.91 85.09)
@@ -1914,7 +1914,7 @@
     (stroke
       (width 0)
       (type default))
-    (uuid "f1fcc130-3ed6-4780-bd62-94bea4f04fec"))
+    (uuid "1ea701cd-73ac-467e-803e-d037a93292d1"))
   (wire
     (pts
       (xy 41.91 87.63)
@@ -1922,7 +1922,7 @@
     (stroke
       (width 0)
       (type default))
-    (uuid "cfb4e891-8655-4ceb-a71e-639fa2f387d1"))
+    (uuid "c9e729ce-bf76-47aa-b47e-933c95172a85"))
   (wire
     (pts
       (xy 41.91 92.71)
@@ -1930,52 +1930,52 @@
     (stroke
       (width 0)
       (type default))
-    (uuid "276ec647-96f7-448b-a152-b34199f76426"))
+    (uuid "ebf3cdf5-807d-41fe-9bf2-4cb6aa395d49"))
   (label "DIN"
     (at 45.72 77.47 0)
     (effects
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "fa8fa7b4-1bb1-4653-a345-5879acdf3373"))
+    (uuid "49bc8684-64cc-48e4-a852-168ab980a408"))
   (label "LED_MID"
     (at 78.74 68.58 0)
     (effects
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "eb80e025-67bb-4d01-aeb0-66d46b075408"))
+    (uuid "25ef43b5-9dd9-4ea9-a9db-3f9d729b58e3"))
   (label "DOUT"
     (at 72.39 100.33 0)
     (effects
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "b2903350-e269-4060-b104-818ab0d1fcd0"))
+    (uuid "d6a1b7aa-6814-4033-98d5-6a5391129205"))
   (label "KEY"
     (at 41.91 87.63 0)
     (effects
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "edc9460d-a0ba-4571-bc6f-d7e567d4df5b"))
+    (uuid "1acfa9fd-c4b1-4ca0-a4f4-333eb5bb8b34"))
   (junction
     (at 78.74 77.47)
     (diameter 0)
     (color 0 0 0 0)
-    (uuid "f5b24273-06b5-4955-b530-4ea4ff727238"))
+    (uuid "6da5b2e2-8eb0-4e90-845f-879182a866e1"))
   (junction
     (at 106.68 77.47)
     (diameter 0)
     (color 0 0 0 0)
-    (uuid "4e60fd77-aa35-4bab-a58d-092985234534"))
+    (uuid "dcdec6e6-28cd-4122-91b3-ed55bd716963"))
   (text "Ersatz fuer die LED-Platine im Arcade-Taster SJ@JX (30 mm). 2 adressierbare RGB-LEDs in Kette, JP1 schliessen,\nwenn D2 nicht bestueckt ist. J1: GND, 5V, DIN, DOUT, Taster (gegen GND) - DIN/DOUT in der Mitte nebeneinander - Kette wird auf der Hauptplatine geschlossen.\nProjekt: fambach.net/?p=10364"
     (at 20 160 0)
     (effects
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "8a2ef822-63b7-4b39-975d-9303dc26b864"))
+    (uuid "83af2ca6-4395-437c-a0f6-b8e8b6f53928"))
   (sheet_instances
     (path "/"
       (page "1"))))
