@@ -1,0 +1,45 @@
+** Drc report for /mnt/project-files/wp/10364/hardware/smd/taster-rgb-sjjx-smd.kicad_pcb **
+** Created on 2026-12-16 19:05:29 **
+
+** Found 11 DRC violations **
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(93.0150 mm, 93.0150 mm): Line on F.Silkscreen
+    @(102.9500 mm, 93.3500 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(106.9850 mm, 106.9850 mm): Line on F.Silkscreen
+    @(97.0500 mm, 106.6500 mm): Line on F.Silkscreen
+[lib_footprint_issues]: The current configuration does not include the library 'Capacitor_SMD'.
+    Local override; Severity: warning
+    @(108.3000 mm, 96.0000 mm): Footprint C1
+[lib_footprint_issues]: The current configuration does not include the library 'Button_Switch_Keyboard'.
+    Local override; Severity: warning
+    @(102.5400 mm, 94.9200 mm): Footprint SW1
+[lib_footprint_issues]: The current configuration does not include the library 'LED_SMD'.
+    Local override; Severity: warning
+    @(100.0000 mm, 91.4000 mm): Footprint D1
+[lib_footprint_issues]: The current configuration does not include the library 'Capacitor_SMD'.
+    Local override; Severity: warning
+    @(91.7000 mm, 104.0000 mm): Footprint C2
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(109.9500 mm, 100.0000 mm): Footprint H2
+[lib_footprint_issues]: The current configuration does not include the library 'Jumper'.
+    Local override; Severity: warning
+    @(91.7000 mm, 96.0000 mm): Footprint JP1
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(90.0500 mm, 100.0000 mm): Footprint H1
+[lib_footprint_issues]: The current configuration does not include the library 'LED_SMD'.
+    Local override; Severity: warning
+    @(100.0000 mm, 108.6000 mm): Footprint D2
+[lib_footprint_issues]: The current configuration does not include the library 'Connector_JST'.
+    Local override; Severity: warning
+    @(100.0000 mm, 105.9000 mm): Footprint J1
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** End of Report **

@@ -1,0 +1,30 @@
+
+## Stand v0.2 (16.12.2026 abends)
+- Hauptplatine 100 × 60 mm, USB-C hinten mittig (Stefan: nicht seitlich, hintere Ecken zum Greifen frei).
+- Pull-ups: 10 × 4k7 → ein Widerstandsnetzwerk RN1 (SIP-11, THT). Entprell-Cs 100 n bleiben (Stefan).
+- Retro-Teil auf die Zusatzplatine verlegt ([../zusatzplatine/](../zusatzplatine/)), Stecker J8 2×5 an der kurzen Kante: 1 +5V, 2 GND, 3 +3V3, 4 GND, 5 DS, 6 SH, 7 ST, 8 OE, 9 RX1, 10 RX2. Ohne Zusatzplatine läuft die Hauptplatine unverändert.
+- Bauteile: Hauptplatine 62, Zusatzplatine 17. Netzlisten beider Pläne: 0 Fehler (generator/build.sh).
+- Bestückung (Stefan 16.12. 19:08): JLC nur kleine SMD-Teile, USB-C optional. Große Teile, Steckverbinder, RN1 (THT) und Elko (THT) lötet Stefan selbst. Das ESP-Modul eventuell auch → unter dem GND-Pad des Moduls ein Lötloch von der Rückseite vorsehen (wie beim IP5306).
+- Pad-Regel: Was JLC per Reflow bestückt (IP5306), bekommt nur Wärme-Vias 0,3 mm, kein großes Loch, weil Paste sonst abfließt. Was Stefan selbst lötet (ESP-Modul), bekommt das Lötloch 1,5–2 mm.
+- ENTSCHIEDEN (Stefan 16.12. 19:09): Version 1 bestückt Stefan komplett selbst → Lötlöcher unter IP5306 und ESP-Modul. Nur EINE Variante, keine Parallelversion ohne Löcher. Ersetzt die Pad-Regel darüber für v1.
+- Befestigung (Stefan 16.12. 19:15–19:17): 4× M3 in den Ecken (Zusatzplatine 2× an den äußeren Ecken), Ø 8 mm ohne Bauteile. Montage: M3-Senkkopf von unten durch den Gehäuseboden, ersetzt durch Akkurahmen (3d-print/akkurahmen.scad, LiPo 606090 darunter), Bestückung nur oben, Mutter + Scheibe oben. Alternativ Holzklötzchen/-leisten.
+- Akku (Vorschlag 16.12. 19:20, offen): neben der Platine im vorderen freien Bereich (~55–60 mm), flacher LiPo ~3000 mAh; J10 JST PH 2-pol. an der vorderen kurzen Kante, Polung «+/−» im Druck. 18650 mit Halter (~77 mm) wird eng – Stefan misst.
+- Akku NEU (Vorschlag 16.12. 19:23, ersetzt Vorschlag 19:20): rechter Kistenbereich = Joystick-Schwenkraum, kein Akku. 18650-Halter THT direkt auf der Hauptplatine an der langen Kante (Scharnierseite), darunter keine Bauteile; J10 entfällt. Hauptplatine links an der Wand, Zusatzplatine rechts angesteckt bis zur Joystick-Grenze (~135 mm gesamt).
+- Akku ENTSCHIEDEN (Stefan 16.12. 19:24, ersetzt 19:20/19:23): flacher LiPo (Handy-Bauform) UNTER der Hauptplatine, Platine höher gelegt. J10 JST PH bleibt. Vorschlag: gedruckter Rahmen = Abstandshalter + Akkufach mit Deckplatte (Schutz vor THT-Beinchen). Höhe = Akkudicke + ~4 mm; Akku-Typ offen (z. B. 606090 / 905060).
+- Akku 606090 (Stefan 16.12.). Akkurahmen 3d-print/akkurahmen.scad.
+- Akku-Anschluss (Stefan 16.12.): J10 = 2 Lötpunkte mit Zugentlastung (SolderWire 0,5 mm² Relief) an der rechten Kante der Hauptplatine, Kabel von unten durch Zugentlastung, oben verlötet; Öffnung in der Deckplatte des Akkurahmens.
+- JP1–JP6 bleiben (Stefan 16.12., kurz entfernt und wieder eingefügt): 2-pol. Stiftleiste neben jeder Taster-Buchse, brücken bei leerer Buchse.
+- Taster-Buchsen (Stefan 16.12.): J1–J6 um 90° gedreht nebeneinander, Pins auf einer Linie → Pin 1 GND und Pin 2 +5V zur Vorderkante als gerade Schienen durchgeschleift, Signale (3 DIN, 4 DOUT, 5 Taster) zur Platinenmitte, DOUT neben DIN der nächsten Buchse. J7 (Joystick) daneben, eigene Belegung.
+- Layout-Vorgabe Kette (Stefan 16.12.): +5V/GND als gerade Linien durch alle Buchsen; DOUT(n) → DIN(n+1) als S-Bahn zur nächsten Buchse; JPn direkt vor der Buchse zwischen DIN und DOUT.
+- Joystick J7 (Stefan 16.12.): braucht nur GND (Schalter gegen GND, Pull-ups auf der Platine). Belegung 1 GND, 2 hoch, 3 runter, 4 links, 5 rechts; GND-Linie läuft von J1 bis J7 durch.
+- 74er-Logik SMD (Stefan 16.12.): U4 SN74AHCT125D SOIC-14; Zusatzplatine 74HC595D SOIC-16, SN7407D SOIC-14. Keine Sockel mehr.
+- RESET/BOOT (Stefan 16.12.): an die Hinterkante neben USB-C, Taster gewinkelt THT (PTS645Vx83, langer Stößel) → durch die Rückwand bedienbar.
+- Ein/Aus SW1 ebenfalls gewinkelt an die Hinterkante (Stefan 16.12.). BOOT SW3 wieder klein SMD innen: S3 flasht über natives USB ohne BOOT; nur Notfall, wenn Firmware USB belegt.
+- RESET + BOOT (Stefan 16.12. später): beide klein SMD innen, nebeneinander/untereinander nahe ESP; nur Ein/Aus gewinkelt an die Hinterkante. Platzierung im Layout nach Anschlüssen/Leiterbahnen (Stefan).
+- ESP mittig-rechts an der Hinterkante, Antenne zum Rand (Stefan 16.12.: kurze Wege zu J1–J7 unten und J8 rechts). Stromteil (IP5306, L1, Elko, Ein/Aus, Akku-Lötpunkte) links; USB-C hinten Mitte zwischen beiden. Öffnung im Akkurahmen links unter den Lötpunkten.
+- Layout v0.2 (16.12.): `generator/route.sh` (Platzierung → Freerouting → GND-Flächen → Bestückungsdruck → DRC), `generator/fertigung.sh` (Gerber-ZIP, Stückliste, Bilder). DRC: 0 offen, 0 Fehler (nur Bibliothekspfad-Hinweise). Bestückungsdruck: Referenz am Teil, Legende «Ref Wert Bauform» nach Wert gruppiert in freien Flächen, Titel mit fambach.net auf der Rückseite. ESP-eigene 0,2-mm-Wärmevias entfernt (unter JLC-Minimum, Lötloch ersetzt sie). USB-Paar ohne Impedanzvorgabe (Full Speed, kurz).
+- IP5306-CK (16.12., nur Sekundärquellen, Original-PDF nicht geprüft): zweimal kurz drücken innerhalb 1 s = aus; Boost schaltet bei < ~50 mA nach ~32 s selbst ab → Firmware hält über Q1 (KEY-Puls) am Leben.
+- U1 = ESP32-S3-WROOM-1-N8R2 (8 MB Flash + 2 MB Quad-PSRAM, Stefan 18.12.); gleicher Footprint, Quad-PSRAM belegt keine der genutzten IOs.
+- U1 = ESP32-S3-WROOM-1U-N8R2 (externe Antenne, U.FL; Stefan 18.12.). Neu geroutet, DRC 0.
+- 18.12. später: U1 = ESP32-S3-N8R2-Klon in WROOM-1-Bauform mit Platinenantenne UND U.FL (Umschaltung per 0-Ω-Brücke am Modul); Footprint WROOM-1 inkl. Antennen-Sperrfläche. Pin-Kompatibilität nur nach Bild angenommen.
+- 18.12. Lagerteile (Stefan OK): RN1+RN2 SIP-6 statt SIP-11, RESET/BOOT 6×6 SMD (PTS645), 22 µ in 1206, Ein/Aus 6×6 Winkel Stößel 12 mm (Bestellung). Neu geroutet, DRC 0.

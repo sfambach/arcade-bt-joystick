@@ -1,0 +1,205 @@
+# Places the main board (100 x 60 mm, unrouted) from design.P: python3 mkpcb.py <out.kicad_pcb>
+# Placement follows the sketch skizze-layout/layout-skizze.png agreed with Stefan on 2026-12-16.
+import sys
+import pcbnew
+from design import P
+
+FP = '/usr/share/kicad/footprints/'
+MM, TOMM = pcbnew.FromMM, pcbnew.ToMM
+OX, OY = 100.0, 100.0          # board corner (back left) in KiCad coordinates
+W, H = 100.0, 60.0
+INSET = 0.3                    # routing outline inset, finish.py restores the real outline
+POWER = {'GND', '+5V', 'VBUS', '+BATT', 'SW', '+3V3'}
+
+b = pcbnew.BOARD()
+b.SetCopperLayerCount(2)
+ds = b.GetDesignSettings()
+ns = ds.m_NetSettings
+dflt = ns.m_DefaultNetClass
+dflt.SetTrackWidth(MM(0.25))
+dflt.SetClearance(MM(0.2))
+dflt.SetViaDrill(MM(0.3))
+dflt.SetViaDiameter(MM(0.6))
+pwr = pcbnew.NETCLASS('Power')
+pwr.SetTrackWidth(MM(0.6))
+pwr.SetClearance(MM(0.2))
+pwr.SetViaDrill(MM(0.4))
+pwr.SetViaDiameter(MM(0.8))
+ns.m_NetClasses['Power'] = pwr
+ds.m_TrackMinWidth = MM(0.2)
+ds.m_CopperEdgeClearance = MM(0.3)
+
+nets = {}
+def net(name):
+    name = 'GND' if name.startswith('GND@') else name
+    if name not in nets:
+        n = pcbnew.NETINFO_ITEM(b, name if name in POWER else '/' + name)
+        b.Add(n)
+        if name in POWER:
+            n.SetNetClass(pwr)
+        nets[name] = n
+    return nets[name]
+
+def bbox(f):
+    bb = f.GetBoundingBox(False, False)
+    return TOMM(bb.GetLeft()), TOMM(bb.GetTop()), TOMM(bb.GetRight()), TOMM(bb.GetBottom())
+
+def pad(f, num):
+    return [p for p in f.Pads() if p.GetNumber() == num][0]
+
+FPS = {}
+def load(ref):
+    lib, value, fpid, _, _, conn = P[ref]
+    l, name = fpid.split(':')
+    f = pcbnew.FootprintLoad(FP + l + '.pretty', name)
+    f.SetFPID(pcbnew.LIB_ID(l, name))
+    f.SetReference(ref)
+    f.SetValue(value)
+    b.Add(f)
+    for p in f.Pads():
+        n = conn.get(p.GetNumber())
+        if n:
+            p.SetNet(net(n))
+    FPS[ref] = f
+    return f
+
+def place(ref, x, y, rot=0, top=None, right=None, at_pad=None):
+    """Centre of the footprint body at board (x, y); or its top/right edge on a line; or a given pad on (x, y)."""
+    f = FPS.get(ref) or load(ref)
+    f.SetPosition(pcbnew.VECTOR2I(MM(OX), MM(OY)))
+    f.SetOrientationDegrees(rot)
+    l, t, r, btm = bbox(f)
+    if at_pad:
+        p = pad(f, at_pad).GetPosition()
+        dx, dy = OX + x - TOMM(p.x), OY + y - TOMM(p.y)
+    else:
+        dx, dy = OX + x - (l + r) / 2, OY + y - (t + btm) / 2
+        if top is not None:
+            dy = OY + top - t
+        if right is not None:
+            dx = OX + right - r
+    f.Move(pcbnew.VECTOR2I(MM(dx), MM(dy)))
+    return f
+
+def pin_xy(ref, num):
+    p = pad(FPS[ref], num).GetPosition()
+    return TOMM(p.x) - OX, TOMM(p.y) - OY
+
+# --- back edge: on/off switch, USB-C, ESP module ------------------------------------------
+place('SW1', 15, 0, 0, top=-2.0)                 # angled, plunger through the back wall
+place('J9', 38, 0, 180, top=-0.6)                # mouth to the back edge
+place('U2', 38, 12, 90)
+place('R1', 33.5, 9.8, 0)
+place('R2', 43.5, 11, 90)
+# Module body is 18 x 25.6 mm around its origin, pad 1 at (-8.75, -5.26); antenna end flush with the back edge.
+ESP = (68.0, 13.1)   # its antenna keep-out spans x 44..92 for y < 6.3
+place('U1', ESP[0] - 8.75, ESP[1] - 5.26, 0, at_pad='1')
+# --- power, left ----------------------------------------------------------------------
+place('U3', 12, 15.5, 0)
+place('L1', 21.5, 15.5, 0)
+place('C8', 30.5, 15.2, 0)
+place('Q1', 23, 6.5, 0)
+place('R5', 27, 6.5, 90)
+for i, ref in enumerate(['C1', 'R3', 'C2', 'C3', 'R4', 'C4', 'C5', 'C6', 'C7']):
+    place(ref, 8 + i * 3.0, 22, 90)
+for i, ref in enumerate(['R6', 'R7', 'C9']):
+    place(ref, 20 + i * 3.0, 27, 90)
+place('J10', 9.5, 29, 0)
+# --- ESP support, right of the module -------------------------------------------------
+place('U10', 85, 9, 0)
+place('C40', 82, 13, 90)
+place('C41', 85, 13, 90)
+place('C42', 88, 13, 90)
+place('R40', 82, 17, 90)
+place('C43', 85, 17, 90)
+place('R41', 88, 17, 90)
+place('SW2', 85, 23, 0)
+place('SW3', 85, 30.5, 0)
+place('J8', 94.0, 22.0, 0, at_pad='1')          # pins stick out over the right edge into the add-on board
+# --- middle: pull-ups, debounce, LED buffer ---------------------------------------------
+place('RN1', 30, 31, 0, at_pad='1')
+place('RN2', 30 + 7 * 2.54, 31, 0, at_pad='1')
+for i in range(10):
+    x, _ = pin_xy('RN%d' % (i // 5 + 1), str(i % 5 + 2))
+    place('C%d' % (20 + i), x, 36, 90)
+place('U4', 66, 34, 0)
+place('C10', 72.5, 29.5, 0)
+place('R8', 74.5, 34, 90)
+# --- sockets, front: pin 1 (GND) towards the front edge, all pins of one kind on one line ---
+SY = 46.5
+for i in range(7):
+    ref = 'J%d' % (i + 1)
+    cx = 11 + i * 11
+    for rot in (90, 270):
+        place(ref, cx, SY, rot)
+        if pin_xy(ref, '1')[1] > pin_xy(ref, '5')[1]:
+            break
+    if i < 6:
+        jp = 'JP%d' % (i + 1)
+        y3, y4 = pin_xy(ref, '3')[1], pin_xy(ref, '4')[1]
+        place(jp, cx + 5.6, (y3 + y4) / 2, 0)
+        if pin_xy(jp, '1')[1] > pin_xy(jp, '2')[1]:
+            place(jp, cx + 5.6, (y3 + y4) / 2, 180)
+place('TP1', 11 + 5 * 11 + 5.6, SY + 5, 0)
+
+missing = set(P) - set(FPS)
+assert not missing, missing
+
+# Mounting holes M3, corners
+for i, (x, y) in enumerate([(4, 4), (96, 4), (4, 56), (96, 56)]):
+    f = pcbnew.FootprintLoad(FP + 'MountingHole.pretty', 'MountingHole_3.2mm_M3')
+    f.SetReference('H%d' % (i + 1))
+    f.SetValue('M3')
+    f.SetPosition(pcbnew.VECTOR2I(MM(OX + x), MM(OY + y)))
+    b.Add(f)
+
+# Solder holes from the back under the thermal pads (Stefan solders v1 himself)
+def solder_hole(ref, padnum, drill):
+    p = pad(FPS[ref], padnum)
+    c = p.GetPosition()
+    if ref == 'U1':   # centre of the 3 x 3 GND pad grid
+        c = pcbnew.VECTOR2I(MM(OX + ESP[0] - 1.5), MM(OY + ESP[1] + 2.46))
+    f = pcbnew.FOOTPRINT(b)
+    f.SetReference('LOCH_' + ref)
+    f.SetValue('Lötloch')
+    f.Reference().SetVisible(False)
+    f.Value().SetVisible(False)
+    h = pcbnew.PAD(f)
+    h.SetAttribute(pcbnew.PAD_ATTRIB_PTH)
+    h.SetShape(pcbnew.PAD_SHAPE_CIRCLE)
+    h.SetSize(pcbnew.VECTOR2I(MM(drill + 0.6), MM(drill + 0.6)))
+    h.SetDrillSize(pcbnew.VECTOR2I(MM(drill), MM(drill)))
+    h.SetLayerSet(pcbnew.PAD.PTHMask())
+    h.SetNumber('1')
+    h.SetZoneConnection(pcbnew.ZONE_CONNECTION_FULL)
+    f.Add(h)
+    f.SetPosition(c)
+    h.SetPosition(c)
+    b.Add(f)
+    h.SetNet(net('GND'))
+solder_hole('U3', '9', 1.5)
+solder_hole('U1', '41', 1.8)
+# The module's own 0.2 mm thermal vias are below JLC's drill minimum; the solder hole replaces them
+for p in list(FPS['U1'].Pads()):
+    if p.GetAttribute() == pcbnew.PAD_ATTRIB_PTH:
+        FPS['U1'].Remove(p)
+for ref, num in (('U1', '41'), ('U3', '9')):
+    for p in FPS[ref].Pads():
+        if p.GetNumber() == num:
+            p.SetZoneConnection(pcbnew.ZONE_CONNECTION_FULL)
+
+
+# Outline (inset for routing)
+def outline(inset):
+    pts = [(inset, inset), (W - inset, inset), (W - inset, H - inset), (inset, H - inset)]
+    for (x1, y1), (x2, y2) in zip(pts, pts[1:] + pts[:1]):
+        s = pcbnew.PCB_SHAPE(b)
+        s.SetShape(pcbnew.SHAPE_T_SEGMENT)
+        s.SetLayer(pcbnew.Edge_Cuts)
+        s.SetWidth(MM(0.1))
+        s.SetStart(pcbnew.VECTOR2I(MM(OX + x1), MM(OY + y1)))
+        s.SetEnd(pcbnew.VECTOR2I(MM(OX + x2), MM(OY + y2)))
+        b.Add(s)
+outline(INSET)
+b.Save(sys.argv[1])
+print('saved', sys.argv[1], len(FPS), 'parts')

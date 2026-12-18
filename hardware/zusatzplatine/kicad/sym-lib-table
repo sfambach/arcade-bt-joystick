@@ -1,0 +1,3 @@
+(sym_lib_table
+  (lib (name "hauptplatine")(type "KiCad")(uri "${KIPRJMOD}/../../hauptplatine/lib/hauptplatine.kicad_sym")(options "")(descr ""))
+)

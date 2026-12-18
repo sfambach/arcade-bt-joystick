@@ -1,0 +1,3 @@
+(version 1)
+(rule "eine Speiche reicht"
+  (constraint min_resolved_spokes 1))
