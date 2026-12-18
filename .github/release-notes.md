@@ -8,7 +8,7 @@ Hardware update after review. All boards are still **untested**.
 | RGB button board (SJ@JX buttons) | 0.4 | `taster-rgb-sjjx-smd-gerber.zip`, `-bom.csv`, `-cpl.csv` (JLCPCB assembly) |
 | Battery tray | – | `akkurahmen-606090.stl` |
 
-New in v1.2: the CPLD add-on board 0.3. Changes since v1.0:
+Pre-release (0.x = before the first ordered build). Changes since v0.1:
 - Button and joystick connectors: JST XH 2.5 mm through-hole instead of JST GH SMD (main board J1–J7, button board J1).
 - Main ↔ add-on link widened to 2×10: pins 11–19 carry the spare ESP32-S3 pins IO35–40, IO42, IO47, IO48.
 - Main board test points TP2–TP9 (+5V, +3V3, VBAT, KEY, EN, LED data, 2× GND loop); expected values in `test/README.md`.
