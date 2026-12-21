@@ -106,7 +106,7 @@ def text(s, x, y, h=0.8, layer=FS, justify_left=True, w=None, rot=0):
 
 # Freie Flächen für die Legende (x, y, Zeilen), Platinenkoordinaten in mm
 # Narrow board: no room on the front, the legend goes to the back under the title
-AREAS = [(81.0, 34.4, 16), (1.5, 30.2, 9)] if W == 100 else []
+AREAS = [(81.0, 34.4, 16), (8.5, 29.8, 6)] if W == 100 else []
 STEP = 1.15
 slots = [(x, y + i * STEP, 0) for x, y, n in AREAS for i in range(n)]
 if not AREAS:   # narrow board: legend inside the DIP bodies, between the pad rows
@@ -179,12 +179,14 @@ for f in sorted(b.GetFootprints(), key=lambda f: f.GetReference()):
         tw = TO(t.GetBoundingBox().GetWidth()) / 2
         th = TO(t.GetBoundingBox().GetHeight()) / 2
         for d in (0.0, 0.6, 1.2, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0):
-            for x, y in ((cx, fb[1] - th - 0.15 - d), (cx, fb[3] + th + 0.15 + d),
-                         (fb[0] - tw - 0.15 - d, cy), (fb[2] + tw + 0.15 + d, cy), (cx, cy)):
+            for k, (x, y) in enumerate(((cx, fb[1] - th - 0.15 - d), (cx, fb[3] + th + 0.15 + d),
+                                        (fb[0] - tw - 0.15 - d, cy), (fb[2] + tw + 0.15 + d, cy), (cx, cy))):
                 r = (x - tw, y - th, x + tw, y + th)
                 s = free(r, ref)
                 if s is not None:
                     cost = s * 10 + d + (0.5 if rot else 0)
+                    if ref.startswith('JP') and (k != 1 or rot):   # jumper labels below, all alike (Stefan 21.12.)
+                        cost += 100
                     if best is None or cost < best[0]:
                         best = (cost, rot, x, y, r, size)
     if best is None:

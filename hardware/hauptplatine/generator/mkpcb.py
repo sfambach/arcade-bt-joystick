@@ -104,7 +104,7 @@ for i, ref in enumerate(['C1', 'R3', 'C2', 'C3', 'R4', 'C4', 'C5', 'C6', 'C7']):
     place(ref, 8 + i * 3.0, 22, 90)
 for i, ref in enumerate(['R6', 'R7', 'C9']):
     place(ref, 20 + i * 3.0, 27, 90)
-place('J10', 9.5, 29, 0)
+place('J10', 4.5, 30, 90)   # left edge, room for the ADC above J1/J2 (Stefan 21.12.)
 # --- ESP support, right of the module -------------------------------------------------
 place('U10', 85, 9, 0)
 place('C40', 82, 13, 90)
@@ -117,13 +117,13 @@ place('SW2', 85, 23, 0)
 place('SW3', 85, 30.5, 0)
 place('J8', 94.0, 22.0, 0, at_pad='1')          # pins stick out over the right edge into the add-on board
 # --- middle: pull-ups, debounce, LED buffer ---------------------------------------------
-place('RN1', 30, 31, 0, at_pad='1')
-place('RN2', 30 + 7 * 2.54, 31, 0, at_pad='1')
-for i in range(10):
+place('RN1', 27.5 - 2.5 * 2.54, 37.5, 0, at_pad='1')   # above J2/J3, near the jumpers (Stefan 21.12.)
+place('RN2', 66 - 2.5 * 2.54, 37.5, 0, at_pad='1')   # above J6 (Stefan 21.12.)
+for i in range(6, 10):   # joystick debounce caps under RN2; button caps sit at their sockets (below)
     x, _ = pin_xy('RN%d' % (i // 5 + 1), str(i % 5 + 2))
-    place('C%d' % (20 + i), x, 36, 90)
-place('U4', 66, 34, 0)
-place('C10', 72.5, 29.5, 0)
+    place('C%d' % (20 + i), x, 33.0, 90)
+place('U4', 75.6, 30.5, 0)
+place('C10', 77.4, 36.8, 0)
 place('R8', 74.5, 34, 90)
 # --- sockets, front: pin 1 (GND) towards the front edge, all pins of one kind on one line ---
 SY = 48.5   # XH bodies (12.4 mm) clear of U4
@@ -141,6 +141,11 @@ for i in range(7):
         if pin_xy(jp, '1')[1] > pin_xy(jp, '2')[1]:
             place(jp, cx + 5.6, (y3 + y4) / 2, 180)
 place('TP1', 11 + 5 * 11 + 5.6, SY + 5, 0)
+# Button debounce caps in the gap above each jumper, next to pin 5 (Stefan 21.12.)
+for i in range(6):
+    jx, jy = pin_xy('JP%d' % (i + 1), '1')
+    jy2 = pin_xy('JP%d' % (i + 1), '2')[1]
+    place('C%d' % (20 + i), 11 + i * 11 + 5.6, min(jy, jy2) - 5.0, 90)
 # --- test points in the free spots, labelled on the silkscreen by their value ---
 for ref, x, y, rot in [('TP2', 40, 19.5, 0), ('TP3', 40, 24.5, 0), ('TP4', 4.8, 11.5, 0), ('TP5', 4.8, 16, 0),
                        ('TP6', 96.5, 11.5, 0), ('TP7', 4.8, 20.5, 0), ('TP8', 4.8, 44, 90), ('TP9', 87, 55, 0)]:

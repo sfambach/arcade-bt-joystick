@@ -39,7 +39,7 @@ scope ground clip. Measure against GND with the board switched on (battery or US
 | TP4 | VBAT | battery cell | 3.3–4.2 V | – | cell, J10 polarity, IP5306 charging |
 | TP5 | KEY | IP5306 KEY | idle HIGH; every 20 s a LOW pulse of 100 ms (scope) | pulse 80–150 ms | Q1, IO2 (PWR_HOLD), test `t05_power_hold` |
 | TP6 | EN | ESP32 enable | 3.3 V; LOW while RESET is pressed | – | R40/C43 (RC delay), SW2 |
-| TP7 | LED | LED data after the 74AHCT125 + 330 R | 5 V level bursts, 800 kHz (1.25 µs bit), about 0.4 ms per frame of 12 LEDs | HIGH > 4 V | U4 supply 5 V, R8, IO4; test `t03_leds` |
+| TP7 | LED | LED data after the 74AHCT1G125 + 330 R | 5 V level bursts, 800 kHz (1.25 µs bit), about 0.4 ms per frame of 12 LEDs | HIGH > 4 V | U4 supply 5 V, R8, IO4; test `t03_leds` |
 | TP1 | LED-Ende | data at the end of the chain | same bursts as TP7, delayed | – | first button board where TP1 stays silent; JP bridges for empty sockets |
 | TP8, TP9 | GND | ground | 0 V | – | – |
 
@@ -52,6 +52,6 @@ more than 1 kΩ after the capacitors have charged; a few ohms means a short (usu
 |---|---|
 | No serial port | USB-C D+/D− and USBLC6 (U4), BOOT button, 3V3 regulator |
 | Button never changes | pull-up network RN1/RN2, 22 µF/100 nF filter, solder joint on J1–J6 |
-| No LED lights | 74AHCT125 supply (5 V), 330 Ω series resistor, JP bridges on the button boards |
+| No LED lights | 74AHCT1G125 supply (5 V), 330 Ω series resistor, JP bridges on the button boards |
 | Board switches off on battery | Q1 and the KEY line of the IP5306; `t05` |
 | Retro line never LOW | OE (IO41), 595 clock lines, 74LVC07A supply (3V3) |

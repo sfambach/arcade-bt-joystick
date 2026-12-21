@@ -6,7 +6,7 @@
 
 #if defined(BOARD_JOYSTICK_MAIN_V02)
 // Main board 0.2 (hardware/hauptplatine), ESP32-S3-N8R2 in WROOM-1 size
-#define PIN_LED_DATA      4      // SK6812 chain via 74AHCT125 + 330R
+#define PIN_LED_DATA      4      // SK6812 chain via 74AHCT1G125 + 330R
 #define PIN_BAT_SENSE     1      // battery via 100k/100k divider (ADC1)
 #define PIN_PWR_HOLD      2      // Q1 pulls IP5306 KEY low while HIGH
 #define PIN_RETRO_DS      12     // 74HC595 serial data

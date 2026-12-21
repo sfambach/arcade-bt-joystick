@@ -77,9 +77,8 @@ res('R41', '10k', 190.5, 205.74, '+3V3', 'BOOT')
 part('SW3', 'Switch:SW_Push', 'BOOT', 'Button_Switch_SMD:SW_SPST_PTS645', 200.66, 218.44, {'1': 'BOOT', '2': 'GND'})
 
 # --- LED data level shifter ------------------------------------------------------
-part('U4', H + '74AHCT125', 'SN74AHCT125D', SO14, 228.6, 142.24,
-     {'2': 'LED_DATA', '1': 'GND@U4', '3': 'LED_BUF', '5': 'GND@U4', '4': 'GND@U4', '6': None, '9': 'GND@U4', '10': 'GND@U4', '8': None,
-      '12': 'GND@U4', '13': 'GND@U4', '11': None, '14': '+5V', '7': 'GND'})
+part('U4', '74xGxx:74AHCT1G125', '74AHCT1G125', 'Package_TO_SOT_SMD:SOT-23-5', 228.6, 142.24,
+     {'1': 'GND', '2': 'LED_DATA', '3': 'GND', '4': 'LED_BUF', '5': '+5V'})   # single gate (Stefan 21.12.), was SN74AHCT125D
 cap('C10', '100n', 210.82, 124.46, '+5V', 'GND')
 res('R8', '330R', 254.0, 134.62, 'LED_BUF', 'LED_D1', rot=90)
 
