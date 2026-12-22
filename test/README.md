@@ -12,7 +12,7 @@ First upload: the board has no program yet, so hold **BOOT**, press **RESET** (o
 
 | Step | Env | Checks | Expected |
 |---|---|---|---|
-| 0 | – | Before power: no short between +5V / +3V3 / GND (multimeter). With battery: 5 V on J10 after pressing the on/off button. | |
+| 0 | – | Before power: no short between +5V / +3V3 / GND (multimeter). With battery: 5 V on J13 after pressing the on/off button. | |
 | 1 | `t01_esp` | ESP32-S3 runs, flash and PSRAM size | `Flash: 8 MB`, `PSRAM: 2048 KB (ok)`, then an `alive` counter |
 | 2 | `t02_inputs` | 6 buttons + 4 joystick directions | one line per press/release, no bouncing lines |
 | 3 | `t03_leds` | SK6812 chain | each LED red → green → blue in turn, then all white (dim), then rainbow. Type a number to light only that LED. A LED that stays dark breaks the chain after it. |
@@ -36,7 +36,7 @@ scope ground clip. Measure against GND with the board switched on (battery or US
 |---|---|---|---|---|---|
 | TP2 | +5V | boost output / USB | 5.0 V (5.1 V on USB) | 4.75–5.25 V | IP5306 (U3), L1, C3–C7; KEY pulse (TP5) |
 | TP3 | +3V3 | regulator output | 3.30 V | 3.20–3.40 V | AP2112K (U10), C40–C42; short on the 3V3 rail |
-| TP4 | VBAT | battery cell | 3.3–4.2 V | – | cell, J10 polarity, IP5306 charging |
+| TP4 | VBAT | battery cell | 3.3–4.2 V | – | cell, J13 polarity, IP5306 charging |
 | TP5 | KEY | IP5306 KEY | idle HIGH; every 20 s a LOW pulse of 100 ms (scope) | pulse 80–150 ms | Q1, IO2 (PWR_HOLD), test `t05_power_hold` |
 | TP6 | EN | ESP32 enable | 3.3 V; LOW while RESET is pressed | – | R40/C43 (RC delay), SW2 |
 | TP7 | LED | LED data after the 74AHCT1G125 + 330 R | 5 V level bursts, 800 kHz (1.25 µs bit), about 0.4 ms per frame of 12 LEDs | HIGH > 4 V | U4 supply 5 V, R8, IO4; test `t03_leds` |

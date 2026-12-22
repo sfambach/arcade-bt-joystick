@@ -15,9 +15,9 @@
 #define PIN_RETRO_OE      41     // 74HC595 output enable, active LOW (10k pull-up keeps it off)
 #define PIN_RETRO_RX1     18     // return channel 1 from the host (10k/20k divider)
 #define PIN_RETRO_RX2     21     // return channel 2 from the host
-#define PIN_I2C_SDA       47     // ADS1115 module U11, also on J8 pin 18
-#define PIN_I2C_SCL       48     // also on J8 pin 19
-// Spare pins on J8 (2x10, pins 11-17) for later add-ons: IO35 IO36 IO37 IO38 IO40 IO42 (pin 15 free)
+#define PIN_I2C_SDA       47     // ADS1115 module U11, also on J11 pin 18
+#define PIN_I2C_SCL       48     // also on J11 pin 19
+// Spare pins on J11 (2x10, pins 11-17) for later add-ons: IO35 IO36 IO37 IO38 IO40 IO42 (pin 15 free)
 #define BAT_DIVIDER       2.0f   // R6/R7 = 100k/100k
 #else
 #error "Define exactly one BOARD_... in config.h"
@@ -36,13 +36,13 @@ static const uint8_t BUTTON_PINS[] = {5, 6, 7, 15, 16, 17};
 #define PIN_JOY_LEFT      10
 #define PIN_JOY_RIGHT     11
 #define PIN_JOY_FIRE      39     // socket J7 pin 6, R9 4k7 + C30
-#define PIN_ANA_BUTTON    3      // socket J11 pin 5 (analog stick button), R10 4k7 + C31
+#define PIN_ANA_BUTTON    3      // socket J8 pin 5 (analog stick button), R10 4k7 + C31
 #define DEBOUNCE_MS       5      // on top of the RC filter
 
 // ---- Analog inputs (optional ADS1115 module U11, Stefan 22.12.) ----------------------------
 // Without the module the firmware finds no device at the address and runs digital only.
 #define ADS_I2C_ADDR      0x48   // ADDR pin to GND
-#define ANALOG_CHANNELS   4      // A0 = J11 X, A1 = J11 Y, A2 = J12, A3 = J13
+#define ANALOG_CHANNELS   4      // A0 = J8 X, A1 = J8 Y, A2 = J9, A3 = J10
 
 // ---- LED chain ----------------------------------------------------------------------------
 #define LEDS_PER_BUTTON   2      // RGB button board 0.3: 2x SK6812MINI

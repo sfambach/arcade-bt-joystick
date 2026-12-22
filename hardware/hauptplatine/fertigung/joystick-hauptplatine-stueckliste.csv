@@ -18,10 +18,10 @@ Wert;Bauform;Anzahl;Referenzen
 74AHCT1G125;SOT-23-5;1;U4
 ADS1115-Modul;PinSocket_1x10_P2.54mm_Vertical;1;U11
 AP2112K-3.3;SOT-23-5;1;U10
-Akku 606090 (anlöten);SolderWire-0.5sqmm_1x02_P4.6mm_D0.9mm_OD2.1mm;1;J10
-Analog 3;JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical;1;J12
-Analog 4;JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical;1;J13
-Analog-Stick;JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical;1;J11
+Akku 606090 (anlöten);SolderWire-0.5sqmm_1x02_P4.6mm_D0.9mm_OD2.1mm;1;J13
+Analog 3;JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical;1;J9
+Analog 4;JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical;1;J10
+Analog-Stick;JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical;1;J8
 BOOT;SW_SPST_PTS645;1;SW3
 EN;TestPoint_THTPad_D2.0mm_Drill1.0mm;1;TP6
 ESP32-S3-N8R2 (WROOM-1-Bauform, Antenne per Brücke);ESP32-S3-WROOM-1;1;U1
@@ -39,8 +39,8 @@ Taster 3;JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical;1;J3
 Taster 4;JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical;1;J4
 Taster 5;JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical;1;J5
 Taster 6;JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical;1;J6
-USB-C 16P;USB_C_Receptacle_HRO_TYPE-C-31-M-12;1;J9
+USB-C 16P;USB_C_Receptacle_HRO_TYPE-C-31-M-12;1;J12
 USBLC6-2SC6;SOT-23-6;1;U2
 VBAT;TestPoint_THTPad_D2.0mm_Drill1.0mm;1;TP4
-Zusatzplatine;PinHeader_2x10_P2.54mm_Horizontal;1;J8
+Zusatzplatine;PinHeader_2x10_P2.54mm_Horizontal;1;J11
 leer: brücken;PinHeader_1x02_P2.54mm_Vertical;6;JP1 JP2 JP3 JP4 JP5 JP6

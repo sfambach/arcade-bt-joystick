@@ -24,7 +24,7 @@ usb = {'A1': 'GND', 'A12': 'GND', 'B1': 'GND', 'B12': 'GND', 'S1': 'GND',
        'A4': 'VBUS', 'A9': 'VBUS', 'B4': 'VBUS', 'B9': 'VBUS',
        'A5': 'CC1', 'B5': 'CC2', 'A6': 'USB_D+', 'B6': 'USB_D+', 'A7': 'USB_D-', 'B7': 'USB_D-',
        'A8': None, 'B8': None}
-part('J9', 'Connector:USB_C_Receptacle_USB2.0_16P', 'USB-C 16P', 'Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12', 30.48, 60.96, usb)
+part('J12', 'Connector:USB_C_Receptacle_USB2.0_16P', 'USB-C 16P', 'Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12', 30.48, 60.96, usb)
 res('R1', '5k1', 58.42, 76.2, 'CC1', 'GND')
 res('R2', '5k1', 66.04, 76.2, 'CC2', 'GND')
 part('U2', 'Power_Protection:USBLC6-2SC6', 'USBLC6-2SC6', 'Package_TO_SOT_SMD:SOT-23-6', 78.74, 45.72,
@@ -44,7 +44,7 @@ cap('C5', '22u', 172.72, 30.48, '+5V', 'GND', 'Capacitor_SMD:C_1206_3216Metric')
 cap('C6', '22u', 180.34, 30.48, '+5V', 'GND', 'Capacitor_SMD:C_1206_3216Metric')
 cap('C7', '22u', 187.96, 30.48, '+5V', 'GND', 'Capacitor_SMD:C_1206_3216Metric')
 cap('C8', '470u', 198.12, 30.48, '+5V', 'GND', 'Capacitor_THT:CP_Radial_D8.0mm_P3.50mm', 'Device:C_Polarized')
-part('J10', 'Connector:Conn_01x02_Pin', 'Akku 606090 (anlöten)', 'Connector_Wire:SolderWire-0.5sqmm_1x02_P4.6mm_D0.9mm_OD2.1mm', 215.9, 58.42, {'1': '+BATT', '2': 'GND'})
+part('J13', 'Connector:Conn_01x02_Pin', 'Akku 606090 (anlöten)', 'Connector_Wire:SolderWire-0.5sqmm_1x02_P4.6mm_D0.9mm_OD2.1mm', 215.9, 58.42, {'1': '+BATT', '2': 'GND'})
 part('SW1', 'Switch:SW_Push', 'Ein/Aus (6x6 Winkel, Stößel 12 mm)', 'Button_Switch_THT:SW_Tactile_SPST_Angled_PTS645Vx83-2LFS', 129.54, 71.12, {'1': 'KEY', '2': 'GND'})
 part('Q1', 'Transistor_FET:2N7002', '2N7002', 'Package_TO_SOT_SMD:SOT-23', 129.54, 88.9, {'3': 'KEY', '1': 'PWR_HOLD', '2': 'GND'})
 res('R5', '100k', 116.84, 96.52, 'PWR_HOLD', 'GND')
@@ -113,10 +113,10 @@ part('U11', 'Connector:Conn_01x10_Socket', 'ADS1115-Modul', 'Connector_PinSocket
      {'1': '+3V3', '2': 'GND', '3': 'I2C_SCL', '4': 'I2C_SDA', '5': 'GND', '6': None,
       '7': 'ANA_X', '8': 'ANA_Y', '9': 'ANA_3', '10': 'ANA_4'})
 # Analog stick: 1 GND, 2 +3V3, 3 X, 4 Y, 5 button; single channels: 1 GND, 2 +3V3, 3 signal
-part('J11', 'Connector:Conn_01x05_Pin', 'Analog-Stick', GH5, 88.9, 200.66,
+part('J8', 'Connector:Conn_01x05_Pin', 'Analog-Stick', GH5, 88.9, 200.66,
      {'1': 'GND', '2': '+3V3', '3': 'ANA_X', '4': 'ANA_Y', '5': 'ANA_BTN'})
-part('J12', 'Connector:Conn_01x03_Pin', 'Analog 3', XH3, 104.14, 200.66, {'1': 'GND', '2': '+3V3', '3': 'ANA_3'})
-part('J13', 'Connector:Conn_01x03_Pin', 'Analog 4', XH3, 116.84, 200.66, {'1': 'GND', '2': '+3V3', '3': 'ANA_4'})
+part('J9', 'Connector:Conn_01x03_Pin', 'Analog 3', XH3, 104.14, 200.66, {'1': 'GND', '2': '+3V3', '3': 'ANA_3'})
+part('J10', 'Connector:Conn_01x03_Pin', 'Analog 4', XH3, 116.84, 200.66, {'1': 'GND', '2': '+3V3', '3': 'ANA_4'})
 res('R9', '4k7', 63.5, 226.06, '+3V3', 'JOY_FIRE')
 res('R10', '4k7', 73.66, 226.06, '+3V3', 'ANA_BTN')
 cap('C30', '100n', 83.82, 226.06, 'JOY_FIRE', 'GND')
@@ -137,7 +137,7 @@ EXT = {'11': 'EXT_IO35', '12': 'EXT_IO36', '13': 'EXT_IO37', '14': 'EXT_IO38', '
        '16': 'EXT_IO40', '17': 'EXT_IO42', '18': 'I2C_SDA', '19': 'I2C_SCL', '20': 'GND'}   # 15 = IO39 now joystick fire
 RETRO_LINK.update(EXT)
 
-part('J8', 'Connector_Generic:Conn_02x10_Odd_Even', 'Zusatzplatine', 'Connector_PinHeader_2.54mm:PinHeader_2x10_P2.54mm_Horizontal', 236.22, 205.74, RETRO_LINK)
+part('J11', 'Connector_Generic:Conn_02x10_Odd_Even', 'Zusatzplatine', 'Connector_PinHeader_2.54mm:PinHeader_2x10_P2.54mm_Horizontal', 236.22, 205.74, RETRO_LINK)
 
 
 # --- Test points for measuring during bring-up and repair (Stefan 18.12.), table in test/README.md ---
@@ -152,14 +152,14 @@ for i, ref in enumerate(['TP8', 'TP9']):
 
 # Sheet blocks: nets are drawn as wires inside a block, between blocks they carry a name.
 BLOCKS = {
-    'usb': ['J9', 'R1', 'R2', 'U2'],
-    'power': ['U3', 'C1', 'R3', 'C2', 'L1', 'C3', 'R4', 'C4', 'C5', 'C6', 'C7', 'C8', 'J10', 'SW1', 'Q1', 'R5', 'R6', 'R7', 'C9'],
+    'usb': ['J12', 'R1', 'R2', 'U2'],
+    'power': ['U3', 'C1', 'R3', 'C2', 'L1', 'C3', 'R4', 'C4', 'C5', 'C6', 'C7', 'C8', 'J13', 'SW1', 'Q1', 'R5', 'R6', 'R7', 'C9'],
     'esp': ['U1', 'U10', 'C40', 'C41', 'C42', 'R40', 'C43', 'SW2', 'R41', 'SW3'],
     'led': ['U4', 'C10', 'R8'],
     'sockets': ['J%d' % i for i in range(1, 7)] + ['JP%d' % i for i in range(1, 7)] + ['TP1'],
     'inputs': ['J7', 'RN1', 'RN2', 'R9', 'C30'] + ['C%d' % (20 + i) for i in range(10)],
-    'analog': ['U11', 'J11', 'J12', 'J13', 'R10', 'C31'],
-    'retro': ['J8'],
+    'analog': ['U11', 'J8', 'J9', 'J10', 'R10', 'C31'],
+    'retro': ['J11'],
     'test': ['TP%d' % i for i in range(2, 10)],
 }
 
@@ -170,4 +170,4 @@ FLAGS = ['+5V', 'GND', '+3V3', 'VBUS', '+BATT']
 NOTE = ('Arcade Joystick (BLE + USB) - Hauptplatine v0.3, 100 x 60 mm. Konzept: hauptplatine-skizze.png (16.12.2026).\n'
         'Innerhalb eines Blocks sind Leitungen gezogen, zwischen den Blöcken verbinden gleichnamige Netze.\n'
         'Taster-Buchsen J1-J6: 1 GND, 2 +5V, 3 DIN, 4 DOUT, 5 Taster. JPn brücken, wenn Buchse n leer ist.\n'
-        'J8 an der kurzen Kante: Stecker zur Retro-Zusatzplatine (595 + 7407), optional. Projekt: fambach.net/?p=10364')
+        'J11 an der kurzen Kante: Stecker zur Retro-Zusatzplatine (595 + 7407), optional. Projekt: fambach.net/?p=10364')

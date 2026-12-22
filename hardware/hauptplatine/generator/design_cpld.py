@@ -74,6 +74,6 @@ PROJECT = 'joystick-zusatzplatine-cpld'
 TITLE = 'Arcade Joystick - Retro-Zusatzplatine CPLD'
 REV = '0.3'
 FLAGS = ['+5V', 'GND', '+3V3']
-NOTE = ('Arcade Joystick - Retro-Zusatzplatine CPLD v0.3, steckt an J8 der Hauptplatine. EPM3064ATC44 (Lager) ODER XC9572XL (U2, Rückseite) - nur einen bestücken.\n'
+NOTE = ('Arcade Joystick - Retro-Zusatzplatine CPLD v0.3, steckt an J11 der Hauptplatine. EPM3064ATC44 (Lager) ODER XC9572XL (U2, Rückseite) - nur einen bestücken.\n'
         'RP1-16 open drain, Host zieht hoch. JTAG vom ESP (IO35 TCK, IO36 TMS, IO37 TDI, IO38 TDO) oder J3 USB-Blaster.\n'
         'J2: 1-16 Leitungen, 17 GND, 18 Host-5V, 19/20 Rückkanal. Projekt: fambach.net/?p=10364')

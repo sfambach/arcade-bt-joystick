@@ -6,7 +6,7 @@
 #include <vector>
 #include "config.h"
 
-static const uint8_t TCK = 35, TMS = 36, TDI = 37, TDO = 38;   // J8 pins 11-14 (CPLD board 0.3)
+static const uint8_t TCK = 35, TMS = 36, TDI = 37, TDO = 38;   // J11 pins 11-14 (CPLD board 0.3)
 
 enum Tap { RESET, IDLE, DRPAUSE, IRPAUSE };
 static Tap tap = RESET;

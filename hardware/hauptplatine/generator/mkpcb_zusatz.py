@@ -1,5 +1,5 @@
 # Places the retro add-on board (35 x 60 mm, unrouted) from design_zusatz.P: python3 mkpcb_zusatz.py <out.kicad_pcb>
-# J1 socket at the left edge mates with J8 of the main board (same y frame, boards top-aligned).
+# J1 socket at the left edge mates with J11 of the main board (same y frame, boards top-aligned).
 import sys
 import pcbnew
 from design_zusatz import P
@@ -85,7 +85,7 @@ def pin_xy(ref, num):
     p = pad(FPS[ref], num).GetPosition()
     return TOMM(p.x) - OX, TOMM(p.y) - OY
 
-# --- J1: header J8 of the main board: pin 1 at main x 94, its body ends at 100.58 and the socket mouth
+# --- J1: header J11 of the main board: pin 1 at main x 94, its body ends at 100.58 and the socket mouth
 # sits against it. Add-on left edge = main x 101, so socket pin 1 is at local x 100.58 + 12.57 - 101 = 12.15.
 place('J1', 12.15, 22.0, 0, at_pad='1')
 # --- J2 retro port at the back edge (cable leaves backwards), clear of the corner holes

@@ -1,5 +1,5 @@
 # Retro-Zusatzplatine (Arcade-Joystick #10364)
-Steckt an J8 der Hauptplatine (kurze Kante), Kabel geht nach hinten raus. Optional.
+Steckt an J11 der Hauptplatine (bis 21.12. J8) (kurze Kante), Kabel geht nach hinten raus. Optional.
 - 2× 74HC595 (3,3 V) → 3× SN7407 (5 V, open collector) → J2 2×10 Retro-Port, ICs SMD (SOIC, Stefan 16.12.).
 - J2: 1–16 Leitungen, 17 GND, 18 Host-5V, 19/20 Rückkanal über Teiler 10k/20k.
 - Erzeugt mit ../hauptplatine/generator/build.sh (design_zusatz.py). Später ersetzbar durch CPLD-Version 2.0.

@@ -160,7 +160,7 @@ for s in lines:
     blocked.append(r)
 
 # Pad-Beschriftung: Akku-Polung (beide Seiten), Pin 1 der Steckverbinder
-PAD_LABELS = ({('J10', '1'): '+', ('J10', '2'): '-', ('J8', '1'): '1', ('TP2', '1'): '+5V', ('TP3', '1'): '+3V3',
+PAD_LABELS = ({('J13', '1'): '+', ('J13', '2'): '-', ('J11', '1'): '1', ('TP2', '1'): '+5V', ('TP3', '1'): '+3V3',
                ('TP4', '1'): 'VBAT', ('TP5', '1'): 'KEY', ('TP6', '1'): 'EN', ('TP7', '1'): 'LED', ('TP8', '1'): 'GND<',
                ('TP9', '1'): 'GND'} if W == 100
               else {('J1', '1'): '1'})
@@ -170,7 +170,7 @@ for (ref, num), s in PAD_LABELS.items():
     x, y = TO(p.GetPosition().x), TO(p.GetPosition().y) - TO(p.GetSize().y) / 2 - 1.0
     if s.endswith('<'):   # label left of the pad instead of above it
         s, x, y = s[:-1], x - TO(p.GetSize().x) / 2 - 0.8, TO(p.GetPosition().y)
-    for layer in ((FS, pcbnew.B_SilkS) if ref == 'J10' else (FS,)):
+    for layer in ((FS, pcbnew.B_SilkS) if ref == 'J13' else (FS,)):
         t = text(s, x, y, 1.2 if s in '+-' else 0.8, layer, False)
     blocked.append(grow(box(t), 0.1))
 

@@ -18,7 +18,7 @@ def res(ref, value, x, y, a, b, rot=0):
 def cap(ref, value, x, y, a, b, fp=None, lib='Device:C'):
     part(ref, lib, value, fp or C[1], x, y, {'1': a, '2': b})
 
-# --- Connector to the main board (its J8) -------------------------------------------
+# --- Connector to the main board (its J11) -------------------------------------------
 RETRO_LINK = {'1': '+5V', '2': 'GND', '3': '+3V3', '4': 'GND', '5': 'RETRO_DS', '6': 'RETRO_SH',
               '7': 'RETRO_ST', '8': 'RETRO_OE', '9': 'RX1', '10': 'RX2'}
 # Spare ESP pins for later add-ons (Stefan 18.12.): odd 11-19 / even 12-18, 20 GND
@@ -28,7 +28,7 @@ RETRO_LINK.update(EXT)
 
 part('J1', 'Connector_Generic:Conn_02x10_Odd_Even', 'Hauptplatine', 'Connector_PinSocket_2.54mm:PinSocket_2x10_P2.54mm_Horizontal', 160.02, 220.98, RETRO_LINK)
 
-# --- Retro port: 2x 74HC595 -> 3x SN7407N -> J8 ----------------------------------------
+# --- Retro port: 2x 74HC595 -> 3x SN7407N -> J8 (of this board) ----------------------------------------
 Q = ['15', '1', '2', '3', '4', '5', '6', '7']
 for k, (ref, x) in enumerate([('U5', 220.98), ('U6', 220.98)]):
     y = 200.66 + k * 45.72
@@ -74,6 +74,6 @@ PROJECT = 'joystick-zusatzplatine'
 TITLE = 'Arcade Joystick - Retro-Zusatzplatine'
 REV = '0.2'
 FLAGS = ['+5V', 'GND', '+3V3']
-NOTE = ('Arcade Joystick - Retro-Zusatzplatine v0.2, steckt an J8 der Hauptplatine (kurze Kante), Kabel nach hinten.\n'
+NOTE = ('Arcade Joystick - Retro-Zusatzplatine v0.2, steckt an J11 der Hauptplatine (kurze Kante), Kabel nach hinten.\n'
         '2x 74HC595 (DIP) -> 3x 74LVC07A (3,3 V, open drain, 5-V-fest) -> J2 Retro-Port.\n'
         'J2: 1-16 Leitungen, 17 GND, 18 Host-5V, 19/20 Rückkanal (Teiler 10k/20k). Projekt: fambach.net/?p=10364')
