@@ -122,7 +122,7 @@ place('U11', 42.13, 37.5, 90)
 place('J11', 94.0, 22.0, 0, at_pad='1')          # pins stick out over the right edge into the add-on board
 # --- middle: pull-ups, debounce, LED buffer ---------------------------------------------
 place('RN1', 14.4, 37.5, 0, at_pad='1')   # RN1, ADS, RN2 evenly spaced (Stefan 22.12.)   # above J2/J3, near the jumpers (Stefan 21.12.)
-place('RN2', 57.2, 37.5, 0, at_pad='1')   # above J6 (Stefan 21.12.)
+place('RN2', 57.2 + 2 * 2.54, 37.5, 0, at_pad='1')   # above J6 (Stefan 21.12.)
 for i in range(6, 10):   # joystick debounce caps under RN2; button caps sit at their sockets (below)
     x, _ = pin_xy('RN%d' % (i // 5 + 1), str(i % 5 + 2))
     place('C%d' % (20 + i), x, 34.0, 90)
