@@ -106,7 +106,7 @@ def text(s, x, y, h=0.8, layer=FS, justify_left=True, w=None, rot=0):
 
 # Freie Flächen für die Legende (x, y, Zeilen), Platinenkoordinaten in mm
 # Narrow board: no room on the front, the legend goes to the back under the title
-AREAS = [(81.0, 34.4, 16), (8.5, 29.8, 6)] if W == 100 else []
+AREAS = []   # legend on the back (Stefan 22.12.)
 STEP = 1.15
 slots = [(x, y + i * STEP, 0) for x, y, n in AREAS for i in range(n)]
 if not AREAS:   # narrow board: legend inside the DIP bodies, between the pad rows
@@ -123,7 +123,23 @@ if not AREAS:   # narrow board: legend inside the DIP bodies, between the pad ro
             slots += [(px[0] - OX, y0 + 0.5 + i * STEP - OY, 0) for i in range(int((y1 - y0) / STEP))]
 lines = ['fambach.net  Rev %s' % design.REV] + lines
 BACK_LEGEND = []
-if not slots:   # no free front area and no DIP body: the legend goes to the back, line by line
+# Legend on the back in the track-free areas reserved by mkpcb.LEGEND_AREAS (Stefan 22.12.)
+BACK_AREAS = [(33.5, 20.5, 58.5, 35.6), (7.5, 26.3, 31.0, 34.2)] if W == 100 else []
+if BACK_AREAS:
+    lines = lines[1:]   # the title block already carries fambach.net and the revision
+    todo = list(lines)
+    for x1, y1, x2, y2 in BACK_AREAS:
+        y = y1 + 0.8
+        while todo and y + 0.5 < y2:
+            t = text(todo[0], OX + x2 - 0.4, OY + y, 0.8, pcbnew.B_SilkS, w=0.6)
+            if not (TO(t.GetBoundingBox().GetLeft()) >= OX + x1 and TO(t.GetBoundingBox().GetRight()) <= OX + x2 + 0.1):
+                b.Remove(t)
+                break
+            todo.pop(0)
+            y += STEP
+    assert not todo, 'Legende passt nicht auf die Rückseite: %s' % todo
+    lines = []
+elif not slots:   # no free front area and no DIP body: the legend goes to the back, line by line
     BACK_LEGEND, lines = lines, []
 assert len(lines) <= len(slots), 'Legende passt nicht: %d Zeilen' % len(lines)
 clash = []

@@ -2,7 +2,7 @@ Wert;Bauform;Anzahl;Referenzen
 +3V3;TestPoint_THTPad_D2.0mm_Drill1.0mm;1;TP3
 +5V;TestPoint_THTPad_D2.0mm_Drill1.0mm;1;TP2
 100k;R_0805_2012Metric;3;R5 R6 R7
-100n;C_0805_2012Metric;13;C9 C10 C20 C21 C22 C23 C24 C25 C26 C27 C28 C29 C42
+100n;C_0805_2012Metric;15;C9 C10 C20 C21 C22 C23 C24 C25 C26 C27 C28 C29 C30 C31 C42
 10k;R_0805_2012Metric;2;R40 R41
 10u;C_0805_2012Metric;4;C1 C2 C4 C41
 1u;C_0805_2012Metric;2;C40 C43
@@ -12,18 +12,23 @@ Wert;Bauform;Anzahl;Referenzen
 2R;R_0805_2012Metric;2;R3 R4
 330R;R_0805_2012Metric;1;R8
 470u;CP_Radial_D8.0mm_P3.50mm;1;C8
+4k7;R_0805_2012Metric;2;R9 R10
 5k1;R_0805_2012Metric;2;R1 R2
 5x 4k7;R_Array_SIP6;2;RN1 RN2
 74AHCT1G125;SOT-23-5;1;U4
+ADS1115-Modul;PinSocket_1x10_P2.54mm_Vertical;1;U11
 AP2112K-3.3;SOT-23-5;1;U10
 Akku 606090 (anlöten);SolderWire-0.5sqmm_1x02_P4.6mm_D0.9mm_OD2.1mm;1;J10
+Analog 3;JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical;1;J12
+Analog 4;JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical;1;J13
+Analog-Stick;JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical;1;J11
 BOOT;SW_SPST_PTS645;1;SW3
 EN;TestPoint_THTPad_D2.0mm_Drill1.0mm;1;TP6
 ESP32-S3-N8R2 (WROOM-1-Bauform, Antenne per Brücke);ESP32-S3-WROOM-1;1;U1
 Ein/Aus (6x6 Winkel, Stößel 12 mm);SW_Tactile_SPST_Angled_PTS645Vx83-2LFS;1;SW1
 GND;TestPoint_Bridge_Pitch5.08mm_Drill1.3mm;2;TP8 TP9
 IP5306-CK;SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.29x3mm;1;U3
-Joystick;JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical;1;J7
+Joystick digital;JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical;1;J7
 KEY;TestPoint_THTPad_D2.0mm_Drill1.0mm;1;TP5
 LED;TestPoint_THTPad_D2.0mm_Drill1.0mm;1;TP7
 LED-Ende;TestPoint_Pad_D1.5mm;1;TP1

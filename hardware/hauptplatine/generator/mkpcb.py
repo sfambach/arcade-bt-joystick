@@ -86,25 +86,27 @@ def pin_xy(ref, num):
     return TOMM(p.x) - OX, TOMM(p.y) - OY
 
 # --- back edge: on/off switch, USB-C, ESP module ------------------------------------------
-place('SW1', 15, 0, 0, top=-2.0)                 # angled, plunger through the back wall
+place('SW1', 15, 0, 0, top=-5.8)                 # angled, body flush with the back edge, plunger through the wall (Stefan 22.12.)
 place('J9', 38, 0, 180, top=-0.6)                # mouth to the back edge
-place('U2', 38, 12, 90)
-place('R1', 33.5, 9.8, 0)
-place('R2', 43.5, 11, 90)
+# >= 3 mm between the fine-pitch USB-C pins and the next part, for hand soldering (Stefan 22.12.)
+place('U2', 40, 14.5, 90)
+place('R1', 36, 14, 90)
+place('R2', 44.2, 14, 90)
 # Module body is 18 x 25.6 mm around its origin, pad 1 at (-8.75, -5.26); antenna end flush with the back edge.
 ESP = (68.0, 13.1)   # its antenna keep-out spans x 44..92 for y < 6.3
 place('U1', ESP[0] - 8.75, ESP[1] - 5.26, 0, at_pad='1')
 # --- power, left ----------------------------------------------------------------------
-place('U3', 12, 15.5, 0)
-place('L1', 21.5, 15.5, 0)
-place('C8', 30.5, 15.2, 0)
+# moved down and spread (Stefan 22.12.)
+place('U3', 12, 17, 0)
+place('L1', 21.5, 17, 0)
+place('C8', 30.5, 17, 0)
 place('Q1', 23, 6.5, 0)
 place('R5', 27, 6.5, 90)
 for i, ref in enumerate(['C1', 'R3', 'C2', 'C3', 'R4', 'C4', 'C5', 'C6', 'C7']):
-    place(ref, 8 + i * 3.0, 22, 90)
+    place(ref, 8 + i * 3.5, 25, 90)
 for i, ref in enumerate(['R6', 'R7', 'C9']):
-    place(ref, 20 + i * 3.0, 27, 90)
-place('J10', 4.5, 30, 90)   # left edge, room for the ADC above J1/J2 (Stefan 21.12.)
+    place(ref, 20 + i * 3.5, 30.5, 90)
+place('J10', 4.5, 30.5, 90)   # left edge, room for the ADC above J1/J2 (Stefan 21.12.)
 # --- ESP support, right of the module -------------------------------------------------
 place('U10', 85, 9, 0)
 place('C40', 82, 13, 90)
@@ -115,16 +117,18 @@ place('C43', 85, 17, 90)
 place('R41', 88, 17, 90)
 place('SW2', 85, 23, 0)
 place('SW3', 85, 30.5, 0)
+# --- analog: ADS1115 module flat on a 1x10 socket between RN1 and RN2, body towards the ESP (Stefan 22.12.) ---
+place('U11', 46.6, 37.5, 90)
 place('J8', 94.0, 22.0, 0, at_pad='1')          # pins stick out over the right edge into the add-on board
 # --- middle: pull-ups, debounce, LED buffer ---------------------------------------------
-place('RN1', 27.5 - 2.5 * 2.54, 37.5, 0, at_pad='1')   # above J2/J3, near the jumpers (Stefan 21.12.)
-place('RN2', 66 - 2.5 * 2.54, 37.5, 0, at_pad='1')   # above J6 (Stefan 21.12.)
+place('RN1', 25.1 - 2.5 * 2.54, 37.5, 0, at_pad='1')   # above J2/J3, near the jumpers (Stefan 21.12.)
+place('RN2', 68.0 - 2.5 * 2.54, 37.5, 0, at_pad='1')   # above J6 (Stefan 21.12.)
 for i in range(6, 10):   # joystick debounce caps under RN2; button caps sit at their sockets (below)
     x, _ = pin_xy('RN%d' % (i // 5 + 1), str(i % 5 + 2))
-    place('C%d' % (20 + i), x, 33.0, 90)
-place('U4', 75.6, 30.5, 0)
-place('C10', 77.4, 36.8, 0)
-place('R8', 74.5, 34, 90)
+    place('C%d' % (20 + i), x, 34.0, 90)
+place('U4', 67, 29.6, 0)
+place('C10', 63, 29.6, 0)
+place('R8', 71.5, 29.6, 0)
 # --- sockets, front: pin 1 (GND) towards the front edge, all pins of one kind on one line ---
 SY = 48.5   # XH bodies (12.4 mm) clear of U4
 for i in range(7):
@@ -141,14 +145,24 @@ for i in range(7):
         if pin_xy(jp, '1')[1] > pin_xy(jp, '2')[1]:
             place(jp, cx + 5.6, (y3 + y4) / 2, 180)
 place('TP1', 11 + 5 * 11 + 5.6, SY + 5, 0)
+# analog sockets: stick J11 next to J7, single channels J12 at the left edge, J13 above J11
+place('J11', 88, SY + 0.5, 90)
+if pin_xy('J11', '1')[1] < pin_xy('J11', '5')[1]:
+    place('J11', 88, SY + 0.5, 270)
+place('J12', 4.2, 41.5, 90)
+place('J13', 86.5, 37.6, 0)
+place('R9', 78.5, 30, 90)
+place('C30', 75.5, 29.6, 0)
+place('R10', 30, 31.5, 90)
+place('C31', 33.5, 31.5, 90)
 # Button debounce caps in the gap above each jumper, next to pin 5 (Stefan 21.12.)
 for i in range(6):
     jx, jy = pin_xy('JP%d' % (i + 1), '1')
     jy2 = pin_xy('JP%d' % (i + 1), '2')[1]
     place('C%d' % (20 + i), 11 + i * 11 + 5.6, min(jy, jy2) - 5.0, 90)
 # --- test points in the free spots, labelled on the silkscreen by their value ---
-for ref, x, y, rot in [('TP2', 40, 19.5, 0), ('TP3', 40, 24.5, 0), ('TP4', 4.8, 11.5, 0), ('TP5', 4.8, 16, 0),
-                       ('TP6', 96.5, 11.5, 0), ('TP7', 4.8, 20.5, 0), ('TP8', 4.8, 44, 90), ('TP9', 87, 55, 0)]:
+for ref, x, y, rot in [('TP2', 49, 18.5, 0), ('TP3', 53.5, 18.5, 0), ('TP4', 4.8, 11.5, 0), ('TP5', 4.8, 16, 0),
+                       ('TP6', 96.5, 11.5, 0), ('TP7', 4.8, 20.5, 0), ('TP8', 50, 9.5, 0), ('TP9', 50, 13.5, 0)]:
     place(ref, x, y, rot)
 
 missing = set(P) - set(FPS)
@@ -209,6 +223,18 @@ def outline(inset):
         s.SetStart(pcbnew.VECTOR2I(MM(OX + x1), MM(OY + y1)))
         s.SetEnd(pcbnew.VECTOR2I(MM(OX + x2), MM(OY + y2)))
         b.Add(s)
+# Back-side areas without tracks for the parts legend (Stefan 22.12.: legend on the back), must match silk.BACK_AREAS
+LEGEND_AREAS = [(33.5, 20.5, 58.5, 35.6), (7.5, 26.3, 31.0, 34.2)] if W == 100 else []
+for x1, y1, x2, y2 in LEGEND_AREAS:
+    z = pcbnew.ZONE(b)
+    z.SetIsRuleArea(True)
+    z.SetDoNotAllowTracks(True); z.SetDoNotAllowVias(True)
+    z.SetDoNotAllowCopperPour(False); z.SetDoNotAllowPads(False); z.SetDoNotAllowFootprints(False)
+    z.SetLayer(pcbnew.B_Cu)
+    ol = z.Outline(); ol.NewOutline()
+    for x, y in ((x1, y1), (x2, y1), (x2, y2), (x1, y2)):
+        ol.Append(MM(OX + x), MM(OY + y))
+    b.Add(z)
 outline(INSET)
 b.Save(sys.argv[1])
 print('saved', sys.argv[1], len(FPS), 'parts')

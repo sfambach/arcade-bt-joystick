@@ -61,8 +61,8 @@ USE = {'GND': 'GND', '3V3': '+3V3', 'EN': 'ESP_EN', 'IO0': 'BOOT', 'IO4': 'LED_D
        'IO8': 'JOY_UP', 'IO9': 'JOY_DOWN', 'IO10': 'JOY_LEFT', 'IO11': 'JOY_RIGHT', 'IO1': 'BAT_SENSE', 'IO2': 'PWR_HOLD',
        'IO12': 'RETRO_DS', 'IO13': 'RETRO_SH', 'IO14': 'RETRO_ST', 'IO41': 'RETRO_OE', 'IO18': 'RX1', 'IO21': 'RX2',
        'IO20': 'USB_D+', 'IO19': 'USB_D-',
-       'IO35': 'EXT_IO35', 'IO36': 'EXT_IO36', 'IO37': 'EXT_IO37', 'IO38': 'EXT_IO38', 'IO39': 'EXT_IO39',
-       'IO40': 'EXT_IO40', 'IO42': 'EXT_IO42', 'IO47': 'EXT_IO47', 'IO48': 'EXT_IO48'}
+       'IO35': 'EXT_IO35', 'IO36': 'EXT_IO36', 'IO37': 'EXT_IO37', 'IO38': 'EXT_IO38', 'IO39': 'JOY_FIRE',
+       'IO40': 'EXT_IO40', 'IO42': 'EXT_IO42', 'IO47': 'I2C_SDA', 'IO48': 'I2C_SCL', 'IO3': 'ANA_BTN'}
 part('U1', 'RF_Module:ESP32-S3-WROOM-1', 'ESP32-S3-N8R2 (WROOM-1-Bauform, Antenne per Brücke)', 'RF_Module:ESP32-S3-WROOM-1', 160.02, 162.56,
      {str(i + 1): USE.get(n) for i, n in enumerate(WROOM)})
 part('U10', 'Regulator_Linear:AP2112K-3.3', 'AP2112K-3.3', 'Package_TO_SOT_SMD:SOT-23-5', 142.24, 106.68,
@@ -102,8 +102,25 @@ MANUAL_BLOCKS = set()
 LABEL_ONLY = {'ESP_EN', 'BOOT'}
 
 # --- Joystick + input pull-ups -----------------------------------------------------
-part('J7', 'Connector:Conn_01x05_Pin', 'Joystick', GH5, 20.32, 200.66,
-     {'1': 'GND', '2': 'JOY_UP', '3': 'JOY_DOWN', '4': 'JOY_LEFT', '5': 'JOY_RIGHT'})
+XH3 = 'Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical'
+XH6 = 'Connector_JST:JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical'
+# Digital joystick with fire button (Stefan 21.12.): 1 GND, 2-5 directions, 6 fire
+part('J7', 'Connector:Conn_01x06_Pin', 'Joystick digital', XH6, 20.32, 200.66,
+     {'1': 'GND', '2': 'JOY_UP', '3': 'JOY_DOWN', '4': 'JOY_LEFT', '5': 'JOY_RIGHT', '6': 'JOY_FIRE'})
+# --- Analog inputs (Stefan 21./22.12.): ADS1115 breakout (blue 10-pin module) flat on a socket, optional ---
+# Module pins: 1 VDD, 2 GND, 3 SCL, 4 SDA, 5 ADDR, 6 ALRT, 7 A0, 8 A1, 9 A2, 10 A3. ADDR to GND = 0x48.
+part('U11', 'Connector:Conn_01x10_Socket', 'ADS1115-Modul', 'Connector_PinSocket_2.54mm:PinSocket_1x10_P2.54mm_Vertical', 60.96, 200.66,
+     {'1': '+3V3', '2': 'GND', '3': 'I2C_SCL', '4': 'I2C_SDA', '5': 'GND', '6': None,
+      '7': 'ANA_X', '8': 'ANA_Y', '9': 'ANA_3', '10': 'ANA_4'})
+# Analog stick: 1 GND, 2 +3V3, 3 X, 4 Y, 5 button; single channels: 1 GND, 2 +3V3, 3 signal
+part('J11', 'Connector:Conn_01x05_Pin', 'Analog-Stick', GH5, 88.9, 200.66,
+     {'1': 'GND', '2': '+3V3', '3': 'ANA_X', '4': 'ANA_Y', '5': 'ANA_BTN'})
+part('J12', 'Connector:Conn_01x03_Pin', 'Analog 3', XH3, 104.14, 200.66, {'1': 'GND', '2': '+3V3', '3': 'ANA_3'})
+part('J13', 'Connector:Conn_01x03_Pin', 'Analog 4', XH3, 116.84, 200.66, {'1': 'GND', '2': '+3V3', '3': 'ANA_4'})
+res('R9', '4k7', 63.5, 226.06, '+3V3', 'JOY_FIRE')
+res('R10', '4k7', 73.66, 226.06, '+3V3', 'ANA_BTN')
+cap('C30', '100n', 83.82, 226.06, 'JOY_FIRE', 'GND')
+cap('C31', '100n', 93.98, 226.06, 'ANA_BTN', 'GND')
 INPUTS = ['BTN1', 'BTN2', 'BTN3', 'BTN4', 'BTN5', 'BTN6', 'JOY_UP', 'JOY_DOWN', 'JOY_LEFT', 'JOY_RIGHT']
 # Two 5x networks from stock instead of one 10x (Stefan 18.12.)
 for k in range(2):
@@ -116,8 +133,8 @@ for i, net in enumerate(INPUTS):
 RETRO_LINK = {'1': '+5V', '2': 'GND', '3': '+3V3', '4': 'GND', '5': 'RETRO_DS', '6': 'RETRO_SH',
               '7': 'RETRO_ST', '8': 'RETRO_OE', '9': 'RX1', '10': 'RX2'}
 # Spare ESP pins for later add-ons (Stefan 18.12.): odd 11-19 / even 12-18, 20 GND
-EXT = {'11': 'EXT_IO35', '12': 'EXT_IO36', '13': 'EXT_IO37', '14': 'EXT_IO38', '15': 'EXT_IO39',
-       '16': 'EXT_IO40', '17': 'EXT_IO42', '18': 'EXT_IO47', '19': 'EXT_IO48', '20': 'GND'}
+EXT = {'11': 'EXT_IO35', '12': 'EXT_IO36', '13': 'EXT_IO37', '14': 'EXT_IO38', '15': None,
+       '16': 'EXT_IO40', '17': 'EXT_IO42', '18': 'I2C_SDA', '19': 'I2C_SCL', '20': 'GND'}   # 15 = IO39 now joystick fire
 RETRO_LINK.update(EXT)
 
 part('J8', 'Connector_Generic:Conn_02x10_Odd_Even', 'Zusatzplatine', 'Connector_PinHeader_2.54mm:PinHeader_2x10_P2.54mm_Horizontal', 236.22, 205.74, RETRO_LINK)
@@ -140,7 +157,8 @@ BLOCKS = {
     'esp': ['U1', 'U10', 'C40', 'C41', 'C42', 'R40', 'C43', 'SW2', 'R41', 'SW3'],
     'led': ['U4', 'C10', 'R8'],
     'sockets': ['J%d' % i for i in range(1, 7)] + ['JP%d' % i for i in range(1, 7)] + ['TP1'],
-    'inputs': ['J7', 'RN1', 'RN2'] + ['C%d' % (20 + i) for i in range(10)],
+    'inputs': ['J7', 'RN1', 'RN2', 'R9', 'C30'] + ['C%d' % (20 + i) for i in range(10)],
+    'analog': ['U11', 'J11', 'J12', 'J13', 'R10', 'C31'],
     'retro': ['J8'],
     'test': ['TP%d' % i for i in range(2, 10)],
 }

@@ -1,7 +1,7 @@
 (kicad_sch
   (version 20230121)
   (generator eeschema)
-  (uuid "f04f8dee-3368-4b7b-ab88-73a8dba41fb5")
+  (uuid "9fa9b9c5-8fb3-47f4-afba-046f0a7a7572")
   (paper "A3")
   (title_block
     (title "Arcade Joystick - Retro-Zusatzplatine")
@@ -1320,7 +1320,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "b2bf0753-26a6-465e-9569-09ad86323d6f")
+    (uuid "db534312-0ce7-48e0-96b9-e30b00b06df7")
     (property "Reference" "J1"
       (at 39.37 77.47 0)
       (effects
@@ -1344,48 +1344,48 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "59acc737-b721-469d-a6c6-7d95a32e394a"))
+      (uuid "5ce6b299-487e-42bc-bc57-7da27c346e8c"))
     (pin "2"
-      (uuid "ff935eee-1a37-4785-9a18-444a7ea53706"))
+      (uuid "0a912bb5-f834-4783-a882-8dd04981a3fe"))
     (pin "3"
-      (uuid "c5f8cf55-5d4a-4904-82f9-ae9954eb4839"))
+      (uuid "bb08eae6-2a1e-4e87-8d98-e984d0d769d0"))
     (pin "4"
-      (uuid "e9054647-b2f0-46b4-aa48-961841ea197e"))
+      (uuid "8a4c1dcd-c23d-45b0-9206-f1f498820b07"))
     (pin "5"
-      (uuid "01d0c021-5de4-4bdd-9d1c-bbac4a76e190"))
+      (uuid "bec5a00c-2814-4acb-83a5-a0cd607a8f07"))
     (pin "6"
-      (uuid "000d87f1-cdfe-4a68-937b-9cb1f71152ec"))
+      (uuid "f0cf89c6-271e-463f-b14e-c0de4bc34e0e"))
     (pin "7"
-      (uuid "825fbfc1-8d4d-480b-b028-7403245bb231"))
+      (uuid "9c3c2de0-14d0-41f8-bead-cc403d2ce8d4"))
     (pin "8"
-      (uuid "248e0824-2ee9-4007-9986-0125d433f366"))
+      (uuid "25fb91dd-af57-4c23-8777-f4be0b68a5d6"))
     (pin "9"
-      (uuid "5247b390-a327-46ef-8c00-57089e670984"))
+      (uuid "7e26eaaf-3639-4784-abd0-927766a65e84"))
     (pin "10"
-      (uuid "80331c5a-e6a1-4b48-9eb6-c00649d7b1f5"))
+      (uuid "66c44d24-856c-443b-9b93-587aedc175d6"))
     (pin "11"
-      (uuid "4b15ea00-c337-43b4-a89e-763c568c8a20"))
+      (uuid "6fc01a3c-e1ee-4376-85be-2e2c9f706f26"))
     (pin "12"
-      (uuid "7ede73f6-714b-47e4-9639-54f43d9fb3a7"))
+      (uuid "d6a5c9c9-aa94-4253-9ffe-18f6f94b3c87"))
     (pin "13"
-      (uuid "d546c55d-0356-4853-974b-1989e52b78ce"))
+      (uuid "f2e78839-8647-4713-815e-59ec4b2d5e34"))
     (pin "14"
-      (uuid "3f666856-0743-471b-85a8-996cbe319e24"))
+      (uuid "54eb946e-d29e-460a-b33b-75a9c8967b36"))
     (pin "15"
-      (uuid "97461847-33d3-48d7-bafb-6443263c47c7"))
+      (uuid "6596b911-83a8-4277-9d27-6de712b2de5c"))
     (pin "16"
-      (uuid "9d143189-4058-4dd0-a332-79dd187d9b12"))
+      (uuid "868ff30e-109c-4770-bcfa-d8907c1fce65"))
     (pin "17"
-      (uuid "ca6826c7-b863-4139-b34d-3f58de9b7ca5"))
+      (uuid "39ecc019-729d-4d8b-bad6-dfc317469209"))
     (pin "18"
-      (uuid "b2a9e651-0861-44b0-a0ba-33c3c9e3fbf3"))
+      (uuid "3ac6eeeb-fcd8-4ac3-a3bb-715ddc234864"))
     (pin "19"
-      (uuid "78c9015c-a55a-4472-af9a-5c50582d52fb"))
+      (uuid "9bca77d4-b707-42a0-b072-dc0ab9ddcdc9"))
     (pin "20"
-      (uuid "9c594e61-f085-4564-b567-85a81acb594b"))
+      (uuid "dd0a37b0-a887-4a75-a6d2-9bd28c43cfd2"))
     (instances
       (project "joystick-zusatzplatine"
-        (path "/f04f8dee-3368-4b7b-ab88-73a8dba41fb5"
+        (path "/9fa9b9c5-8fb3-47f4-afba-046f0a7a7572"
           (reference "J1")
           (unit 1)))))
   (symbol
@@ -1395,7 +1395,7 @@
     (in_bom no)
     (on_board yes)
     (dnp no)
-    (uuid "2f19c5d8-0b1f-4a97-8e21-7bdb295374fa")
+    (uuid "133ed8bf-1e3e-40ca-b83f-ae95de80d09a")
     (property "Reference" "#PWR001"
       (at 34.29 81.28 0)
       (effects
@@ -1420,10 +1420,10 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "c64e3bdf-0814-4a74-ab83-f75137c6dde1"))
+      (uuid "957ee08d-74bc-4539-948a-4665eda6925c"))
     (instances
       (project "joystick-zusatzplatine"
-        (path "/f04f8dee-3368-4b7b-ab88-73a8dba41fb5"
+        (path "/9fa9b9c5-8fb3-47f4-afba-046f0a7a7572"
           (reference "#PWR001")
           (unit 1)))))
   (wire
@@ -1433,7 +1433,7 @@
     (stroke
       (width 0)
       (type default))
-    (uuid "0fa3fe9b-f877-4fc3-be73-10145afaaecf"))
+    (uuid "0da6b736-b1b0-4b72-86dc-130d4984988a"))
   (symbol
     (lib_id "power:GND")
     (at 52.07 81.28 270)
@@ -1441,7 +1441,7 @@
     (in_bom no)
     (on_board yes)
     (dnp no)
-    (uuid "4a060680-52eb-49c7-91db-768762efcccb")
+    (uuid "85c615fd-abf5-455a-a519-f2b4b1f4b283")
     (property "Reference" "#PWR002"
       (at 52.07 81.28 0)
       (effects
@@ -1466,10 +1466,10 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "86d3638d-5358-4d9b-8616-e7c3eecabcd3"))
+      (uuid "ced0f062-460a-4410-b0c5-eb63b4193ccb"))
     (instances
       (project "joystick-zusatzplatine"
-        (path "/f04f8dee-3368-4b7b-ab88-73a8dba41fb5"
+        (path "/9fa9b9c5-8fb3-47f4-afba-046f0a7a7572"
           (reference "#PWR002")
           (unit 1)))))
   (wire
@@ -1479,7 +1479,7 @@
     (stroke
       (width 0)
       (type default))
-    (uuid "93169ed2-77c4-43d4-8c12-ee7b1cfdf563"))
+    (uuid "9161efce-b5c8-4291-a44c-f57b17734e7e"))
   (symbol
     (lib_id "power:GND")
     (at 52.07 104.14 270)
@@ -1487,7 +1487,7 @@
     (in_bom no)
     (on_board yes)
     (dnp no)
-    (uuid "5cca5436-7266-4e3a-8681-fe29af9cb4d7")
+    (uuid "0420ff3c-76c5-4dd2-8038-232aa6361907")
     (property "Reference" "#PWR003"
       (at 52.07 104.14 0)
       (effects
@@ -1512,10 +1512,10 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "cd2f39f2-3558-4bfe-b11d-891b4d3c1a03"))
+      (uuid "092cbf32-c127-423e-b1ba-09c0b950a6bc"))
     (instances
       (project "joystick-zusatzplatine"
-        (path "/f04f8dee-3368-4b7b-ab88-73a8dba41fb5"
+        (path "/9fa9b9c5-8fb3-47f4-afba-046f0a7a7572"
           (reference "#PWR003")
           (unit 1)))))
   (symbol
@@ -1525,7 +1525,7 @@
     (in_bom no)
     (on_board yes)
     (dnp no)
-    (uuid "cd7f7d21-8c6f-4ac1-af0a-45dd8f46bd86")
+    (uuid "db366d34-798c-4869-85c9-1fc8f7abd7cc")
     (property "Reference" "#PWR004"
       (at 34.29 83.82 0)
       (effects
@@ -1550,10 +1550,10 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "d9f1a058-4253-4078-8038-d4ceff875d48"))
+      (uuid "4e1a42de-a187-4fa4-9f3c-350267b84202"))
     (instances
       (project "joystick-zusatzplatine"
-        (path "/f04f8dee-3368-4b7b-ab88-73a8dba41fb5"
+        (path "/9fa9b9c5-8fb3-47f4-afba-046f0a7a7572"
           (reference "#PWR004")
           (unit 1)))))
   (wire
@@ -1563,7 +1563,7 @@
     (stroke
       (width 0)
       (type default))
-    (uuid "3a235c34-39e7-49cc-ac76-842b58083e03"))
+    (uuid "c6fd1f14-63b7-4b3e-ac89-c70b390710bf"))
   (symbol
     (lib_id "power:GND")
     (at 52.07 83.82 270)
@@ -1571,7 +1571,7 @@
     (in_bom no)
     (on_board yes)
     (dnp no)
-    (uuid "2910f9b6-9389-42c7-a30b-49c7afe9afcc")
+    (uuid "44169b84-1cfc-4627-a613-9b39c2b3f1d2")
     (property "Reference" "#PWR005"
       (at 52.07 83.82 0)
       (effects
@@ -1596,10 +1596,10 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "bbc30f6f-8625-4521-9431-80e3018df35f"))
+      (uuid "4cfeb87f-f66f-4d9e-b7b3-4db4cdd5ccbe"))
     (instances
       (project "joystick-zusatzplatine"
-        (path "/f04f8dee-3368-4b7b-ab88-73a8dba41fb5"
+        (path "/9fa9b9c5-8fb3-47f4-afba-046f0a7a7572"
           (reference "#PWR005")
           (unit 1)))))
   (symbol
@@ -1609,7 +1609,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "469d6d7e-ac8c-4e11-8f47-2feafddd2b00")
+    (uuid "eb8bf5f5-0258-48ed-8831-400337e8b2c6")
     (property "Reference" "U5"
       (at 100.33 46.99 0)
       (effects
@@ -1633,40 +1633,40 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "845978be-da22-41dc-a80c-fa5bd002d736"))
+      (uuid "4ad6ecb0-c898-4b4e-99c7-e545615f1adc"))
     (pin "2"
-      (uuid "91473680-e671-428f-8b72-30ba7f0ee704"))
+      (uuid "dfc281c3-0136-43df-873b-f516a87e38c3"))
     (pin "3"
-      (uuid "92c5ac00-6caf-4dca-99ec-c7ce7c71a350"))
+      (uuid "e8218b53-c23c-47b2-b975-e330c3637484"))
     (pin "4"
-      (uuid "03f1b337-4de1-4208-9a25-ee7a8f8f756c"))
+      (uuid "0133e5bb-20ee-498f-a488-870e99bd0483"))
     (pin "5"
-      (uuid "529d2399-0f25-4cdc-8631-e4e26b4b297c"))
+      (uuid "27e35132-2a6e-47ff-a5ff-993c67a61b5f"))
     (pin "6"
-      (uuid "5aad4b54-9680-4658-ba83-fbba63b1761a"))
+      (uuid "36dbaec4-8061-455c-82d3-f1e663e5526a"))
     (pin "7"
-      (uuid "71785a89-25be-44a0-9907-418a87fa006e"))
+      (uuid "c4619cbf-a3b9-4d77-ba9f-050db9fde0ca"))
     (pin "8"
-      (uuid "78c0a305-41f0-400b-86dc-9655ba8d386e"))
+      (uuid "3d00f4f3-a769-4c93-bb50-396251e1e9d8"))
     (pin "9"
-      (uuid "636080ab-1a40-407f-befa-ba8e5e7975a6"))
+      (uuid "977147ea-619e-4c3e-9ff9-8b206a82bea5"))
     (pin "10"
-      (uuid "024e2cce-218e-4234-bc99-2dd2401fe73f"))
+      (uuid "7aeda67c-f804-4c34-a30e-2a0101b803dd"))
     (pin "11"
-      (uuid "09e11e32-d5c6-4078-aad1-ceb3bf811a6f"))
+      (uuid "0cdb534b-ee72-4e31-b8c4-2988d9a0108b"))
     (pin "12"
-      (uuid "663ce615-6233-42f6-b698-79c7abe0eebf"))
+      (uuid "2ddc4b5b-2faa-4707-a8f6-3edd45952375"))
     (pin "13"
-      (uuid "d917b6f0-3503-48e3-95c5-536c318e16d6"))
+      (uuid "4502fc29-5a67-4ad6-8026-937f7029ffbe"))
     (pin "14"
-      (uuid "abd97ab4-b978-443a-94fb-d1a070774fde"))
+      (uuid "c1180f88-5786-42e2-afdb-5b1c28f5a18d"))
     (pin "15"
-      (uuid "768c817b-b19c-4238-beb3-2e85c677e41a"))
+      (uuid "99e04cc9-44fb-4d74-bd9e-3c4836e6442e"))
     (pin "16"
-      (uuid "9972217a-88a7-4d22-8510-4f9878b77d32"))
+      (uuid "436421a0-bcd7-4933-9b8f-bcd0af83bf72"))
     (instances
       (project "joystick-zusatzplatine"
-        (path "/f04f8dee-3368-4b7b-ab88-73a8dba41fb5"
+        (path "/9fa9b9c5-8fb3-47f4-afba-046f0a7a7572"
           (reference "U5")
           (unit 1)))))
   (symbol
@@ -1676,7 +1676,7 @@
     (in_bom no)
     (on_board yes)
     (dnp no)
-    (uuid "c6777944-899c-4d01-a21f-75cea24117b9")
+    (uuid "48a47c11-c711-44b3-9de7-bf5813e2f55f")
     (property "Reference" "#PWR006"
       (at 85.09 71.12 0)
       (effects
@@ -1701,10 +1701,10 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "0dcdcc40-9bc9-42c9-af57-cef6584eb465"))
+      (uuid "81d97b6e-f03d-4d67-92bd-c1218aaf0de6"))
     (instances
       (project "joystick-zusatzplatine"
-        (path "/f04f8dee-3368-4b7b-ab88-73a8dba41fb5"
+        (path "/9fa9b9c5-8fb3-47f4-afba-046f0a7a7572"
           (reference "#PWR006")
           (unit 1)))))
   (symbol
@@ -1714,7 +1714,7 @@
     (in_bom no)
     (on_board yes)
     (dnp no)
-    (uuid "3d2b97e6-4202-4de0-8b21-e00aef61824c")
+    (uuid "a2f67b0a-eca3-49a2-8679-7bb9691e6464")
     (property "Reference" "#PWR007"
       (at 100.33 55.88 0)
       (effects
@@ -1739,10 +1739,10 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "29f03ade-1b76-41ba-8349-9b9d07b09b90"))
+      (uuid "828a3259-d54d-4ae6-8066-728425cbb078"))
     (instances
       (project "joystick-zusatzplatine"
-        (path "/f04f8dee-3368-4b7b-ab88-73a8dba41fb5"
+        (path "/9fa9b9c5-8fb3-47f4-afba-046f0a7a7572"
           (reference "#PWR007")
           (unit 1)))))
   (symbol
@@ -1752,7 +1752,7 @@
     (in_bom no)
     (on_board yes)
     (dnp no)
-    (uuid "ce21949c-90ea-466b-a573-f95db0aacda9")
+    (uuid "d08062d3-3c8e-4a75-9903-2395b227f954")
     (property "Reference" "#PWR008"
       (at 100.33 86.36 0)
       (effects
@@ -1777,10 +1777,10 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "210f95dd-9712-4628-9675-85d8966e4710"))
+      (uuid "8943f8c5-0094-4716-9e16-cc56f2a74a9c"))
     (instances
       (project "joystick-zusatzplatine"
-        (path "/f04f8dee-3368-4b7b-ab88-73a8dba41fb5"
+        (path "/9fa9b9c5-8fb3-47f4-afba-046f0a7a7572"
           (reference "#PWR008")
           (unit 1)))))
   (symbol
@@ -1790,7 +1790,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "11d02601-1176-46d8-a928-76c500dd03ed")
+    (uuid "bc0661ff-1e87-405c-9d85-36e00f8d61a5")
     (property "Reference" "C11"
       (at 130.81 57.15 0)
       (effects
@@ -1816,12 +1816,12 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "3d3bcc51-e9f9-49ea-9bfc-096e4aeb7906"))
+      (uuid "55a9362a-2a20-4293-b1a9-b3f172847c1e"))
     (pin "2"
-      (uuid "17f4ed10-1ee0-4315-ad6c-0ce2a29128db"))
+      (uuid "eee14b6b-01df-45b2-a759-25a189fbc84b"))
     (instances
       (project "joystick-zusatzplatine"
-        (path "/f04f8dee-3368-4b7b-ab88-73a8dba41fb5"
+        (path "/9fa9b9c5-8fb3-47f4-afba-046f0a7a7572"
           (reference "C11")
           (unit 1)))))
   (symbol
@@ -1831,7 +1831,7 @@
     (in_bom no)
     (on_board yes)
     (dnp no)
-    (uuid "0083cf32-27a3-4b27-bb18-eeec6e842345")
+    (uuid "fdc19265-16c5-413f-bdd8-855149e0f21b")
     (property "Reference" "#PWR009"
       (at 128.27 54.61 0)
       (effects
@@ -1856,10 +1856,10 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "85444b31-0743-4e03-bb3b-c1ba6e679a37"))
+      (uuid "f9284bfd-e0b6-4ac1-b496-6012d67a9ef8"))
     (instances
       (project "joystick-zusatzplatine"
-        (path "/f04f8dee-3368-4b7b-ab88-73a8dba41fb5"
+        (path "/9fa9b9c5-8fb3-47f4-afba-046f0a7a7572"
           (reference "#PWR009")
           (unit 1)))))
   (symbol
@@ -1869,7 +1869,7 @@
     (in_bom no)
     (on_board yes)
     (dnp no)
-    (uuid "16072592-4e66-4ed2-8585-418fb23c3084")
+    (uuid "82f8a140-741d-4db1-97e7-81911e79ee95")
     (property "Reference" "#PWR010"
       (at 128.27 62.23 0)
       (effects
@@ -1894,10 +1894,10 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "44fdaa8e-e2cb-44e2-a165-ce13d43f1635"))
+      (uuid "34db2cbc-895e-481e-8364-50a6fa13be9b"))
     (instances
       (project "joystick-zusatzplatine"
-        (path "/f04f8dee-3368-4b7b-ab88-73a8dba41fb5"
+        (path "/9fa9b9c5-8fb3-47f4-afba-046f0a7a7572"
           (reference "#PWR010")
           (unit 1)))))
   (symbol
@@ -1907,7 +1907,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "6c037ef4-0212-4a8d-98c1-60e72de3af02")
+    (uuid "086b9337-d862-46f9-8de2-436dc357021b")
     (property "Reference" "U6"
       (at 100.33 92.71 0)
       (effects
@@ -1931,40 +1931,40 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "e3b20ac2-821f-4c73-97e1-95ee9a785d95"))
+      (uuid "159daf11-0a0c-42d1-bef3-91c9c66f4fad"))
     (pin "2"
-      (uuid "363d81ee-3e3d-4f50-b821-69e9c7143222"))
+      (uuid "7c29cef5-09eb-4a78-ac57-37e0bb7284a8"))
     (pin "3"
-      (uuid "dffc6396-4e7a-4a80-96b0-e6f7d849f7a4"))
+      (uuid "777d303e-2d97-48f6-bdb7-b0e1c50cb030"))
     (pin "4"
-      (uuid "2adf672f-d5ee-4d3c-8ca0-e9193cb202af"))
+      (uuid "4ea2b3c3-a703-4528-9cd6-d09fa998a8ea"))
     (pin "5"
-      (uuid "1a61ed4a-3d91-466f-937a-f01fd25bdc17"))
+      (uuid "be7a9c98-d5c9-4c16-9de9-16f326eb1a62"))
     (pin "6"
-      (uuid "7de0206e-9d9b-4228-9263-8b7bec6ee586"))
+      (uuid "60607298-42b6-4f4a-a771-9633c3028a5e"))
     (pin "7"
-      (uuid "0a58d920-6416-4354-a454-a810f9e7b1e7"))
+      (uuid "f59c0978-aa2f-401a-9344-c443628d66d5"))
     (pin "8"
-      (uuid "86fb6a73-d100-421d-9054-da76800a3938"))
+      (uuid "718ea90a-2ecf-4441-89eb-8e9db60ab2c9"))
     (pin "9"
-      (uuid "e3fee585-e840-4ab8-b6d9-cc984073d290"))
+      (uuid "19641525-0071-449c-885a-0dc7561c5f86"))
     (pin "10"
-      (uuid "dfdca2f7-9e5b-4281-8204-aa97b0d821a4"))
+      (uuid "aa7ae330-89a1-43b9-9d4e-4f5165c47014"))
     (pin "11"
-      (uuid "18132b1f-c3df-422a-8922-41e4db882838"))
+      (uuid "a2d8a8f1-fcc9-4104-9460-5817738bc63c"))
     (pin "12"
-      (uuid "421ea1dd-5e87-45dd-87ba-4aad461a9058"))
+      (uuid "f0ddeae4-af42-47a7-aa84-5245af404524"))
     (pin "13"
-      (uuid "48624386-2535-48d3-ae26-50526406ea67"))
+      (uuid "3d1b6ea9-abbc-4658-af8f-efb834517a74"))
     (pin "14"
-      (uuid "bb7c921c-2ce3-4450-bd7a-cdeae693da5b"))
+      (uuid "e936f922-c463-45da-9a82-314d4f40a1c2"))
     (pin "15"
-      (uuid "d7a274b7-11ba-428c-9307-63d37a7c1565"))
+      (uuid "dbc6e409-f5e9-4a1f-a7cc-f2b0c42f3521"))
     (pin "16"
-      (uuid "63e82b22-c776-4351-94a8-3e47d7f5166f"))
+      (uuid "00c7a1e9-b19b-4365-9115-6dbe42edb805"))
     (instances
       (project "joystick-zusatzplatine"
-        (path "/f04f8dee-3368-4b7b-ab88-73a8dba41fb5"
+        (path "/9fa9b9c5-8fb3-47f4-afba-046f0a7a7572"
           (reference "U6")
           (unit 1)))))
   (symbol
@@ -1974,7 +1974,7 @@
     (in_bom no)
     (on_board yes)
     (dnp no)
-    (uuid "718e650c-1e61-4fef-bcaf-ee340dab80ae")
+    (uuid "b63d1b9a-c993-4488-b874-0f4102dad2af")
     (property "Reference" "#PWR011"
       (at 85.09 116.84 0)
       (effects
@@ -1999,15 +1999,15 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "291c0f7a-91dc-4f74-a39f-38916ae9f6f0"))
+      (uuid "a9f5fd48-59f5-4556-ae4a-34316f4bec1a"))
     (instances
       (project "joystick-zusatzplatine"
-        (path "/f04f8dee-3368-4b7b-ab88-73a8dba41fb5"
+        (path "/9fa9b9c5-8fb3-47f4-afba-046f0a7a7572"
           (reference "#PWR011")
           (unit 1)))))
   (no_connect
     (at 115.57 127)
-    (uuid "d6dd3ada-3ac4-4105-b06a-762678afedd5"))
+    (uuid "7e632c3a-2a42-4dce-852c-51877f14ff58"))
   (symbol
     (lib_id "power:+3V3")
     (at 100.33 101.6 0)
@@ -2015,7 +2015,7 @@
     (in_bom no)
     (on_board yes)
     (dnp no)
-    (uuid "36e887eb-36c6-4c65-8942-7c6b6aee36e8")
+    (uuid "3450f38e-c30b-404a-93c9-a749eebc6be8")
     (property "Reference" "#PWR012"
       (at 100.33 101.6 0)
       (effects
@@ -2040,10 +2040,10 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "882ac377-cd08-467c-af58-4337a8adcdd5"))
+      (uuid "827729d7-dc58-4cf3-a2ff-fc1e471f4d9c"))
     (instances
       (project "joystick-zusatzplatine"
-        (path "/f04f8dee-3368-4b7b-ab88-73a8dba41fb5"
+        (path "/9fa9b9c5-8fb3-47f4-afba-046f0a7a7572"
           (reference "#PWR012")
           (unit 1)))))
   (symbol
@@ -2053,7 +2053,7 @@
     (in_bom no)
     (on_board yes)
     (dnp no)
-    (uuid "470e8ee2-8ba8-4ae3-b156-606bab4cdbda")
+    (uuid "17b09e30-02ae-4c65-9d38-f424e0447e49")
     (property "Reference" "#PWR013"
       (at 100.33 132.08 0)
       (effects
@@ -2078,10 +2078,10 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "7aea4657-cf76-4ea5-b992-0c4ca45b4dd3"))
+      (uuid "ef5d4eed-e72e-4d54-9a85-05cb4474ebad"))
     (instances
       (project "joystick-zusatzplatine"
-        (path "/f04f8dee-3368-4b7b-ab88-73a8dba41fb5"
+        (path "/9fa9b9c5-8fb3-47f4-afba-046f0a7a7572"
           (reference "#PWR013")
           (unit 1)))))
   (symbol
@@ -2091,7 +2091,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "d4432923-78e6-4c6b-8c32-1bb59bc82465")
+    (uuid "029b4c96-2490-4243-a062-9d6d7691fc4c")
     (property "Reference" "C12"
       (at 130.81 102.87 0)
       (effects
@@ -2117,12 +2117,12 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "ef08e8df-dbc9-43b0-9051-88c6d93234da"))
+      (uuid "f795c94e-9a55-406a-b289-9baf11948a6d"))
     (pin "2"
-      (uuid "f9ef5634-b280-4b98-8b40-8ab60ab4abd4"))
+      (uuid "0819e075-c446-4d86-831c-90500dcb89f2"))
     (instances
       (project "joystick-zusatzplatine"
-        (path "/f04f8dee-3368-4b7b-ab88-73a8dba41fb5"
+        (path "/9fa9b9c5-8fb3-47f4-afba-046f0a7a7572"
           (reference "C12")
           (unit 1)))))
   (symbol
@@ -2132,7 +2132,7 @@
     (in_bom no)
     (on_board yes)
     (dnp no)
-    (uuid "031d7710-9c35-4b60-b5d5-54b2905c7b4e")
+    (uuid "1f5bcfce-913f-4496-b981-f39ad17c991e")
     (property "Reference" "#PWR014"
       (at 128.27 100.33 0)
       (effects
@@ -2157,10 +2157,10 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "4b558683-2355-4bcc-b2ef-4b44d2a17946"))
+      (uuid "8563c027-bcc5-438b-be16-1fd5360a2e03"))
     (instances
       (project "joystick-zusatzplatine"
-        (path "/f04f8dee-3368-4b7b-ab88-73a8dba41fb5"
+        (path "/9fa9b9c5-8fb3-47f4-afba-046f0a7a7572"
           (reference "#PWR014")
           (unit 1)))))
   (symbol
@@ -2170,7 +2170,7 @@
     (in_bom no)
     (on_board yes)
     (dnp no)
-    (uuid "2295f398-6194-43d7-b840-982929441483")
+    (uuid "53a5bd22-8df0-4bbc-b7f6-2a353109862e")
     (property "Reference" "#PWR015"
       (at 128.27 107.95 0)
       (effects
@@ -2195,10 +2195,10 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "b9431281-16e3-4eda-9f75-7572007a0452"))
+      (uuid "4ffa0f1a-297c-4ed8-a0e7-2665fe2df8b6"))
     (instances
       (project "joystick-zusatzplatine"
-        (path "/f04f8dee-3368-4b7b-ab88-73a8dba41fb5"
+        (path "/9fa9b9c5-8fb3-47f4-afba-046f0a7a7572"
           (reference "#PWR015")
           (unit 1)))))
   (symbol
@@ -2208,7 +2208,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "c9c416b6-e81f-4e80-b1e5-b6f697b59d4d")
+    (uuid "191f42cd-d8b3-4114-b7a4-537d93fcb69c")
     (property "Reference" "R9"
       (at 72.39 46.99 0)
       (effects
@@ -2234,12 +2234,12 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "a0718ccf-5bba-4caa-88f7-a6e12b00100a"))
+      (uuid "b32190f7-4ede-4a22-974b-616fcfff4070"))
     (pin "2"
-      (uuid "2ab162de-86d5-4051-b56d-0c179be4755c"))
+      (uuid "1f48628f-0231-412d-9d10-ccd871d86aaa"))
     (instances
       (project "joystick-zusatzplatine"
-        (path "/f04f8dee-3368-4b7b-ab88-73a8dba41fb5"
+        (path "/9fa9b9c5-8fb3-47f4-afba-046f0a7a7572"
           (reference "R9")
           (unit 1)))))
   (symbol
@@ -2249,7 +2249,7 @@
     (in_bom no)
     (on_board yes)
     (dnp no)
-    (uuid "5013c428-3340-4f71-817c-1a49a68f1a5c")
+    (uuid "acba88a6-9411-4aaf-aa64-85998f9f52ce")
     (property "Reference" "#PWR016"
       (at 69.85 44.45 0)
       (effects
@@ -2274,10 +2274,10 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "0eb12e2f-e141-4398-8554-a3ab9b15af84"))
+      (uuid "8f0ffdb4-9f5f-4657-8034-539a5b42e2a5"))
     (instances
       (project "joystick-zusatzplatine"
-        (path "/f04f8dee-3368-4b7b-ab88-73a8dba41fb5"
+        (path "/9fa9b9c5-8fb3-47f4-afba-046f0a7a7572"
           (reference "#PWR016")
           (unit 1)))))
   (symbol
@@ -2287,7 +2287,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "954c89b1-e9da-496e-8539-84676fab8f96")
+    (uuid "7b7b59cf-efdf-45db-af1f-1865a6768911")
     (property "Reference" "U7"
       (at 151.13 53.34 0)
       (effects
@@ -2311,36 +2311,36 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "8f40bafb-19d8-450f-a801-ecfdfa528378"))
+      (uuid "d7ffcfd5-9672-41e7-b4e3-1c9e1aaa7b53"))
     (pin "2"
-      (uuid "72c2f34a-ceeb-4915-b31e-586973723948"))
+      (uuid "cd78d650-9b4c-4400-ac76-076ff601a3bb"))
     (pin "3"
-      (uuid "c98e5bb5-3b14-45c3-82f7-18fb3e192d28"))
+      (uuid "559cbdb4-df57-4b1c-81c3-4c389e78457f"))
     (pin "4"
-      (uuid "22789039-d530-4c9c-86d8-53d4f5644944"))
+      (uuid "0ff42da5-7c97-4a8b-b642-d1ea1d8acad0"))
     (pin "5"
-      (uuid "3b762332-576e-4d6e-bf14-372474bfcf26"))
+      (uuid "ab5b64dd-8430-4df7-950c-b895ebc4dd16"))
     (pin "6"
-      (uuid "291083b0-9f7e-4523-8df7-07f248f00744"))
+      (uuid "1e2b49dc-5ab6-49b9-94f4-5d77855eb258"))
     (pin "7"
-      (uuid "27c40c37-5980-42ce-b351-1655f497c37b"))
+      (uuid "78ce4ae9-82af-4c26-a61e-e1351301faec"))
     (pin "8"
-      (uuid "7b1899d0-f21e-4b86-b4b4-7a65d295b390"))
+      (uuid "a5316de7-67b5-4c1c-8b2f-d5a7942740a5"))
     (pin "9"
-      (uuid "45821cef-5064-4ef2-b340-c99d28e66e6f"))
+      (uuid "9bc8bca6-4b29-4f2a-896d-6931fdc3d1e0"))
     (pin "10"
-      (uuid "37e472b5-7247-49e8-b634-9e892d1012fd"))
+      (uuid "7a7ecbd6-ce07-4451-ae81-3803501ea770"))
     (pin "11"
-      (uuid "a22a454e-7c5e-44c6-a79e-4ccd7da9332b"))
+      (uuid "46a7467f-d98c-4d71-b648-5229556b0f4b"))
     (pin "12"
-      (uuid "2534d9e7-df12-466a-9210-51bdaadcdb77"))
+      (uuid "e28713bb-3c79-405a-b3a5-df6882d08d1b"))
     (pin "13"
-      (uuid "2ec89fbf-1a0c-4111-aeaf-7a08e668a4d8"))
+      (uuid "1283cc3a-026d-45bf-9bc2-fd9445d5f9f2"))
     (pin "14"
-      (uuid "f588db7e-5234-4429-87d6-d07d5fb06528"))
+      (uuid "c1890d23-88d2-4a67-a3d9-4750ca9bc918"))
     (instances
       (project "joystick-zusatzplatine"
-        (path "/f04f8dee-3368-4b7b-ab88-73a8dba41fb5"
+        (path "/9fa9b9c5-8fb3-47f4-afba-046f0a7a7572"
           (reference "U7")
           (unit 1)))))
   (symbol
@@ -2350,7 +2350,7 @@
     (in_bom no)
     (on_board yes)
     (dnp no)
-    (uuid "7a16451b-a523-4b5b-8e23-4037c4e485c8")
+    (uuid "5e9558a4-e34c-4b0f-8c2d-719c4521f5de")
     (property "Reference" "#PWR017"
       (at 151.13 62.23 0)
       (effects
@@ -2375,10 +2375,10 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "8d820d50-0471-424f-9cd7-08690c32f571"))
+      (uuid "4be5c455-157c-427c-875f-230ca90a8c05"))
     (instances
       (project "joystick-zusatzplatine"
-        (path "/f04f8dee-3368-4b7b-ab88-73a8dba41fb5"
+        (path "/9fa9b9c5-8fb3-47f4-afba-046f0a7a7572"
           (reference "#PWR017")
           (unit 1)))))
   (symbol
@@ -2388,7 +2388,7 @@
     (in_bom no)
     (on_board yes)
     (dnp no)
-    (uuid "ec017e83-0bde-481a-88d0-9dc308b835f3")
+    (uuid "c5c361bd-d8f2-48e6-aeea-1f658e76ab28")
     (property "Reference" "#PWR018"
       (at 151.13 85.09 0)
       (effects
@@ -2413,10 +2413,10 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "d23d69b6-a01f-43f7-8b85-df5e84bc888f"))
+      (uuid "29657d6e-e195-4ef1-8db8-1ae0c78d8e72"))
     (instances
       (project "joystick-zusatzplatine"
-        (path "/f04f8dee-3368-4b7b-ab88-73a8dba41fb5"
+        (path "/9fa9b9c5-8fb3-47f4-afba-046f0a7a7572"
           (reference "#PWR018")
           (unit 1)))))
   (symbol
@@ -2426,7 +2426,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "b4563fce-42bc-4508-a946-4c4ea9bcc49d")
+    (uuid "ca9eccba-d42c-4c49-9af4-e2c55ee464a5")
     (property "Reference" "C13"
       (at 163.83 49.53 0)
       (effects
@@ -2452,12 +2452,12 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "3cc121cd-4781-4200-a67d-f51f453d98b5"))
+      (uuid "c2a8636b-da4a-4983-9553-43ee4e35da76"))
     (pin "2"
-      (uuid "9ee8b66f-b96b-478c-a9c1-b441a7116385"))
+      (uuid "cbe40e7d-d3f3-42e0-9e13-9eb3fbcbb670"))
     (instances
       (project "joystick-zusatzplatine"
-        (path "/f04f8dee-3368-4b7b-ab88-73a8dba41fb5"
+        (path "/9fa9b9c5-8fb3-47f4-afba-046f0a7a7572"
           (reference "C13")
           (unit 1)))))
   (symbol
@@ -2467,7 +2467,7 @@
     (in_bom no)
     (on_board yes)
     (dnp no)
-    (uuid "c0f8697f-6f4d-4088-8b1d-97c3138dc1d2")
+    (uuid "7ad39f5a-fdd0-4ef7-b51e-309026e7e400")
     (property "Reference" "#PWR019"
       (at 161.29 46.99 0)
       (effects
@@ -2492,10 +2492,10 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "bf129f60-d0a7-4ec8-a36f-fc2dd27e7098"))
+      (uuid "707e5f29-0c9d-4c5a-b1b4-ff9f6336bcb5"))
     (instances
       (project "joystick-zusatzplatine"
-        (path "/f04f8dee-3368-4b7b-ab88-73a8dba41fb5"
+        (path "/9fa9b9c5-8fb3-47f4-afba-046f0a7a7572"
           (reference "#PWR019")
           (unit 1)))))
   (symbol
@@ -2505,7 +2505,7 @@
     (in_bom no)
     (on_board yes)
     (dnp no)
-    (uuid "9da824de-0884-4b62-add3-baf2343b3e2d")
+    (uuid "84ecb74c-989c-40ce-a0cd-9e326a6b14b5")
     (property "Reference" "#PWR020"
       (at 161.29 54.61 0)
       (effects
@@ -2530,10 +2530,10 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "3308416d-a50c-4c56-aa0e-139fdb79fc1a"))
+      (uuid "8359cef4-be88-49df-8b72-037e93860c22"))
     (instances
       (project "joystick-zusatzplatine"
-        (path "/f04f8dee-3368-4b7b-ab88-73a8dba41fb5"
+        (path "/9fa9b9c5-8fb3-47f4-afba-046f0a7a7572"
           (reference "#PWR020")
           (unit 1)))))
   (symbol
@@ -2543,7 +2543,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "b71a074b-97d0-4d69-b69a-0a0873ac7cf0")
+    (uuid "eddc3b75-26fb-4e0e-a86c-72147f893310")
     (property "Reference" "U8"
       (at 181.61 53.34 0)
       (effects
@@ -2567,36 +2567,36 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "df04f30d-46c6-44ec-8b9d-943605ab9415"))
+      (uuid "240428de-66dc-4e69-82d7-c6655e53ab7a"))
     (pin "2"
-      (uuid "3608b074-1e02-4e5e-a39f-7c6fa1353d0c"))
+      (uuid "99c97a83-d1cb-4432-bf0e-b6724392cefd"))
     (pin "3"
-      (uuid "0eab5d67-2a5d-4af7-9b46-4a3086ee14a1"))
+      (uuid "8cf75283-461e-450b-a50d-5567d7cbc678"))
     (pin "4"
-      (uuid "89f5e53f-a9e7-403a-85af-4d1ce29b2b6c"))
+      (uuid "9d12b637-a163-430a-8f77-7f9a8bc6b9da"))
     (pin "5"
-      (uuid "cacca2d8-c405-4bf3-a92b-21415d9c71a2"))
+      (uuid "754cb9c7-8c6d-40af-ac06-90eec0bfb205"))
     (pin "6"
-      (uuid "dca136cb-93e3-44f4-b0a1-05d6e72b2743"))
+      (uuid "7e0565c1-da3c-4df8-8073-f5de4678f96b"))
     (pin "7"
-      (uuid "68757161-23a0-449f-a5ac-d27a1fc53c53"))
+      (uuid "b70320c6-498c-43c1-bd6d-7c76d3df1cb3"))
     (pin "8"
-      (uuid "e3d40533-00e1-4b59-9e2e-532f5403fc90"))
+      (uuid "cdaedaab-c742-430d-a016-99ea2a76679a"))
     (pin "9"
-      (uuid "bed6dba6-eb0c-4217-8ad3-aa2efb3e69f8"))
+      (uuid "a9cc903f-1093-4933-8504-327957fde67c"))
     (pin "10"
-      (uuid "be4901a2-104f-415b-b23c-de0b11a0686e"))
+      (uuid "7992882e-86b9-457b-b8ce-7de466935411"))
     (pin "11"
-      (uuid "3e8b8259-e9ed-442a-a288-a2080c4634af"))
+      (uuid "287d73bc-4781-4d05-be33-44c18d2471f8"))
     (pin "12"
-      (uuid "d46c03fe-92b2-41a4-bc31-dca47f5c20b8"))
+      (uuid "e49c5ff1-1f0a-4899-8638-fed8429155ca"))
     (pin "13"
-      (uuid "90f7cd8c-b29d-4233-8de4-258402ad07c6"))
+      (uuid "28d7c91e-449c-4060-9c4a-fd566a702c7c"))
     (pin "14"
-      (uuid "1d31ab8d-d2ad-4b2f-9c67-735d58df7be7"))
+      (uuid "08089145-8f08-4976-a335-c935a98634ad"))
     (instances
       (project "joystick-zusatzplatine"
-        (path "/f04f8dee-3368-4b7b-ab88-73a8dba41fb5"
+        (path "/9fa9b9c5-8fb3-47f4-afba-046f0a7a7572"
           (reference "U8")
           (unit 1)))))
   (symbol
@@ -2606,7 +2606,7 @@
     (in_bom no)
     (on_board yes)
     (dnp no)
-    (uuid "d678b0c5-4fdc-47f0-8e24-38d987775638")
+    (uuid "5139d9ad-0519-4be3-924a-7205f267bf47")
     (property "Reference" "#PWR021"
       (at 181.61 62.23 0)
       (effects
@@ -2631,10 +2631,10 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "2542109f-7b2c-427e-9bdc-384be6ed471b"))
+      (uuid "fa2c109a-75f0-4037-bc8c-5982a5d47d2f"))
     (instances
       (project "joystick-zusatzplatine"
-        (path "/f04f8dee-3368-4b7b-ab88-73a8dba41fb5"
+        (path "/9fa9b9c5-8fb3-47f4-afba-046f0a7a7572"
           (reference "#PWR021")
           (unit 1)))))
   (symbol
@@ -2644,7 +2644,7 @@
     (in_bom no)
     (on_board yes)
     (dnp no)
-    (uuid "1cea42c4-8b07-49e1-8f21-7329e426b292")
+    (uuid "27982da9-e9be-430d-a8e8-fc375e203643")
     (property "Reference" "#PWR022"
       (at 181.61 85.09 0)
       (effects
@@ -2669,10 +2669,10 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "ec9ca003-66cf-468c-8e6c-4ac7b8d7f366"))
+      (uuid "b41e3158-368c-44d3-b81c-61077fe358ff"))
     (instances
       (project "joystick-zusatzplatine"
-        (path "/f04f8dee-3368-4b7b-ab88-73a8dba41fb5"
+        (path "/9fa9b9c5-8fb3-47f4-afba-046f0a7a7572"
           (reference "#PWR022")
           (unit 1)))))
   (symbol
@@ -2682,7 +2682,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "a94eae43-290a-4809-afee-354bff4076ba")
+    (uuid "fb79d743-4333-4e45-bcaa-dcaf833a6c55")
     (property "Reference" "C14"
       (at 194.31 49.53 0)
       (effects
@@ -2708,12 +2708,12 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "3c7c5ab9-cd28-4208-80a3-5c308d50b2d8"))
+      (uuid "90069254-10fb-4065-a93d-069118208d0b"))
     (pin "2"
-      (uuid "8e04c7ac-146f-41dc-bd25-04eff2d57a9d"))
+      (uuid "ef2cda7e-e2e2-45a8-81b8-99bd2609b9de"))
     (instances
       (project "joystick-zusatzplatine"
-        (path "/f04f8dee-3368-4b7b-ab88-73a8dba41fb5"
+        (path "/9fa9b9c5-8fb3-47f4-afba-046f0a7a7572"
           (reference "C14")
           (unit 1)))))
   (symbol
@@ -2723,7 +2723,7 @@
     (in_bom no)
     (on_board yes)
     (dnp no)
-    (uuid "83df091a-d9a5-4077-9129-fb4570d71c7a")
+    (uuid "7fd5259a-92d7-49eb-9b31-a7a036905f61")
     (property "Reference" "#PWR023"
       (at 191.77 46.99 0)
       (effects
@@ -2748,10 +2748,10 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "281bc93c-2cd0-4647-b45c-8acd63b02cb0"))
+      (uuid "2cfa397f-d044-4783-870e-b90667beefc9"))
     (instances
       (project "joystick-zusatzplatine"
-        (path "/f04f8dee-3368-4b7b-ab88-73a8dba41fb5"
+        (path "/9fa9b9c5-8fb3-47f4-afba-046f0a7a7572"
           (reference "#PWR023")
           (unit 1)))))
   (symbol
@@ -2761,7 +2761,7 @@
     (in_bom no)
     (on_board yes)
     (dnp no)
-    (uuid "86842906-dd22-48df-a64a-7f857d84fec9")
+    (uuid "50b7a721-6019-4212-89b4-d25285aadde8")
     (property "Reference" "#PWR024"
       (at 191.77 54.61 0)
       (effects
@@ -2786,10 +2786,10 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "09c7f623-b104-4180-ba55-aef4ebd67b09"))
+      (uuid "1987324a-be34-461b-81da-73e2bb875da3"))
     (instances
       (project "joystick-zusatzplatine"
-        (path "/f04f8dee-3368-4b7b-ab88-73a8dba41fb5"
+        (path "/9fa9b9c5-8fb3-47f4-afba-046f0a7a7572"
           (reference "#PWR024")
           (unit 1)))))
   (symbol
@@ -2799,7 +2799,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "b49ee9ef-5c3f-477c-8c8f-cdae9334a3f8")
+    (uuid "3410054f-1675-4987-a510-5b884bbd9ff9")
     (property "Reference" "U9"
       (at 212.09 53.34 0)
       (effects
@@ -2823,44 +2823,44 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "0feacb2a-19e4-40bb-b626-259880518a04"))
+      (uuid "89571cbc-6eca-4dfa-8ea4-35159b53dd09"))
     (pin "2"
-      (uuid "21b411a2-b941-48b1-b8d0-59da4f73ca64"))
+      (uuid "45d46bd2-42e2-493c-a440-dc85efb1bae4"))
     (pin "3"
-      (uuid "0ad72d22-609d-4dc1-8619-5e624664095e"))
+      (uuid "6324dbd5-d21c-46b0-92a9-2a6ac251f1d2"))
     (pin "4"
-      (uuid "55964338-76f4-4dea-866b-06ccb60be3e3"))
+      (uuid "6ef4f845-63ea-4d91-93fb-9ef4d4f517d1"))
     (pin "5"
-      (uuid "7c6c45e0-5ca2-463a-848d-d16f43a2de8b"))
+      (uuid "36f9333b-4069-4d48-b21a-ba41d702e2a9"))
     (pin "6"
-      (uuid "16d27fd0-3509-4a33-8615-a16da33ebe79"))
+      (uuid "f3ed190d-72c2-49f5-8a21-4f7745c80e18"))
     (pin "7"
-      (uuid "13d4e2f8-3e46-441a-937e-983d5b911c45"))
+      (uuid "a584afd7-a217-48b3-9623-246c2e2e22a9"))
     (pin "8"
-      (uuid "3d9655d5-0dd9-4ad2-b592-ec236f013047"))
+      (uuid "e98c1237-94f4-43b0-9a9c-643a0da2c9f6"))
     (pin "9"
-      (uuid "9e828780-637f-454d-9b8b-6d6bdb3a7769"))
+      (uuid "afc43631-1e9c-40bb-a818-99e0d93ccc70"))
     (pin "10"
-      (uuid "5c202c74-28a0-4633-82b7-738762c9b2a5"))
+      (uuid "40362f31-1fea-423a-9c85-25c98b03b8f0"))
     (pin "11"
-      (uuid "39d5456e-48f9-4dd7-bc44-26f403c3af55"))
+      (uuid "de69eac4-861f-434e-aa0f-cdf950e56141"))
     (pin "12"
-      (uuid "231f75ca-df83-4eae-8781-a8f5634edaef"))
+      (uuid "ffa1bf3b-d651-4c79-86ab-a55c2f92b649"))
     (pin "13"
-      (uuid "053bf5bf-4707-4b87-859a-c834b1c0a143"))
+      (uuid "3c3246b5-6ab6-4d15-98ca-a8719ab5b8b4"))
     (pin "14"
-      (uuid "fc662e4d-b9b4-46ed-9dc7-4c1be6d9e906"))
+      (uuid "a840eb2c-268e-46ef-b040-32ae305847dc"))
     (instances
       (project "joystick-zusatzplatine"
-        (path "/f04f8dee-3368-4b7b-ab88-73a8dba41fb5"
+        (path "/9fa9b9c5-8fb3-47f4-afba-046f0a7a7572"
           (reference "U9")
           (unit 1)))))
   (no_connect
     (at 222.25 77.47)
-    (uuid "2b6584b1-2b1d-487c-8a80-0a5d429aac87"))
+    (uuid "462d7208-0fd6-4562-a72b-eb6e68629f77"))
   (no_connect
     (at 222.25 80.01)
-    (uuid "9c4ab963-55a7-46a9-94d6-fcde4993e031"))
+    (uuid "c9f2d6b0-661b-4c77-bec4-b4477eacabae"))
   (symbol
     (lib_id "power:+3V3")
     (at 212.09 62.23 0)
@@ -2868,7 +2868,7 @@
     (in_bom no)
     (on_board yes)
     (dnp no)
-    (uuid "d37025df-c9d0-4a4b-85a3-b3051fc5eedb")
+    (uuid "db74568c-e23b-460e-a468-86de92a3ff27")
     (property "Reference" "#PWR025"
       (at 212.09 62.23 0)
       (effects
@@ -2893,10 +2893,10 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "7994d92d-0534-4020-9cc6-caafdaa3c341"))
+      (uuid "17e09e2a-d90c-4b02-944c-561e70ecf935"))
     (instances
       (project "joystick-zusatzplatine"
-        (path "/f04f8dee-3368-4b7b-ab88-73a8dba41fb5"
+        (path "/9fa9b9c5-8fb3-47f4-afba-046f0a7a7572"
           (reference "#PWR025")
           (unit 1)))))
   (symbol
@@ -2906,7 +2906,7 @@
     (in_bom no)
     (on_board yes)
     (dnp no)
-    (uuid "463ac908-73fc-4b8d-8454-8d1099ec920e")
+    (uuid "af57d8b8-97b9-468f-bd09-d3ee33717ce5")
     (property "Reference" "#PWR026"
       (at 212.09 85.09 0)
       (effects
@@ -2931,10 +2931,10 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "b4d15063-f75e-47e9-a393-242d97f6bfde"))
+      (uuid "4477f815-64df-475e-88e6-d2d29ce4d6b2"))
     (instances
       (project "joystick-zusatzplatine"
-        (path "/f04f8dee-3368-4b7b-ab88-73a8dba41fb5"
+        (path "/9fa9b9c5-8fb3-47f4-afba-046f0a7a7572"
           (reference "#PWR026")
           (unit 1)))))
   (symbol
@@ -2944,7 +2944,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "c36a8966-2e49-4b55-ac89-b3235e61373a")
+    (uuid "49703777-7634-43f9-8feb-08891bebb825")
     (property "Reference" "C15"
       (at 224.79 49.53 0)
       (effects
@@ -2970,12 +2970,12 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "8eb02e76-a902-49a9-af16-92770cd135a5"))
+      (uuid "024bf90a-afc2-463c-9e9d-2bf01878a837"))
     (pin "2"
-      (uuid "e483a9cd-6749-4f82-916f-159bbad9928f"))
+      (uuid "e21669d7-3187-4080-babc-6cfbafa413ad"))
     (instances
       (project "joystick-zusatzplatine"
-        (path "/f04f8dee-3368-4b7b-ab88-73a8dba41fb5"
+        (path "/9fa9b9c5-8fb3-47f4-afba-046f0a7a7572"
           (reference "C15")
           (unit 1)))))
   (symbol
@@ -2985,7 +2985,7 @@
     (in_bom no)
     (on_board yes)
     (dnp no)
-    (uuid "6fb94f35-8a71-48ed-ae56-57037b445f5a")
+    (uuid "5c51fb6e-49a6-49f1-8fa3-0e2cad46da7d")
     (property "Reference" "#PWR027"
       (at 222.25 46.99 0)
       (effects
@@ -3010,10 +3010,10 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "897ab729-7e7e-4665-984d-2a13a93f7bb7"))
+      (uuid "c3659fcd-5856-451a-af1f-7e500bde83c0"))
     (instances
       (project "joystick-zusatzplatine"
-        (path "/f04f8dee-3368-4b7b-ab88-73a8dba41fb5"
+        (path "/9fa9b9c5-8fb3-47f4-afba-046f0a7a7572"
           (reference "#PWR027")
           (unit 1)))))
   (symbol
@@ -3023,7 +3023,7 @@
     (in_bom no)
     (on_board yes)
     (dnp no)
-    (uuid "51ac3073-47a1-4933-9a88-5490b7ad82f1")
+    (uuid "2d541a8d-796a-4037-90bc-daec26a4350d")
     (property "Reference" "#PWR028"
       (at 222.25 54.61 0)
       (effects
@@ -3048,10 +3048,10 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "9dac0c15-4a11-4472-8796-5b988cb67650"))
+      (uuid "a852de96-19e2-407e-8975-01430d79d638"))
     (instances
       (project "joystick-zusatzplatine"
-        (path "/f04f8dee-3368-4b7b-ab88-73a8dba41fb5"
+        (path "/9fa9b9c5-8fb3-47f4-afba-046f0a7a7572"
           (reference "#PWR028")
           (unit 1)))))
   (symbol
@@ -3061,7 +3061,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "5cf3fd50-9811-44b4-954f-ae5a9e97bceb")
+    (uuid "7ac0558e-a1ae-4954-90aa-39fec186fa9d")
     (property "Reference" "J2"
       (at 251.46 62.23 0)
       (effects
@@ -3085,48 +3085,48 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "c44c6b79-5c02-4f2c-81b4-aeaf20f7b695"))
+      (uuid "e6db0c6b-ca7d-406c-aa9f-e7cfaafe40f7"))
     (pin "2"
-      (uuid "47518264-66f7-436a-b97e-b0647329d54b"))
+      (uuid "1ba1a0c5-ea08-4582-91de-821d8af26356"))
     (pin "3"
-      (uuid "26591493-cdd7-40c0-bbc7-fc7b515f802d"))
+      (uuid "bbd09e41-aa56-41b5-95ba-cb52dc2c5f3b"))
     (pin "4"
-      (uuid "7f27998c-78b6-4972-bbf1-77c4b2fd0485"))
+      (uuid "a2164e5b-d886-4cad-bd3d-266c27ebafbf"))
     (pin "5"
-      (uuid "e6627aeb-d98a-4231-8255-ecd2853d06d7"))
+      (uuid "5b630bbd-dc4e-47ab-9933-ec8d7feba898"))
     (pin "6"
-      (uuid "fce396c3-696c-4c20-9417-5a034532c914"))
+      (uuid "f9975f49-6114-4746-89af-704a855d72df"))
     (pin "7"
-      (uuid "877f6cd2-1c11-4a11-bdd7-f23842c56f78"))
+      (uuid "2375e6f2-9d7e-4b3d-999c-e38d6b1511f3"))
     (pin "8"
-      (uuid "dfaf07da-80e6-4d81-b721-a11459950234"))
+      (uuid "1ebe75da-3d08-4bbb-bca6-24d943608cbe"))
     (pin "9"
-      (uuid "6309bfd2-c51d-4df3-8fed-487738ae0508"))
+      (uuid "b4ec8e40-fa31-4ad3-805e-69a1ea8ddfea"))
     (pin "10"
-      (uuid "2ab9c738-79d8-4566-aea7-3c6731f65876"))
+      (uuid "18d7d8bf-9e78-4d9d-b866-3ffbb5484c97"))
     (pin "11"
-      (uuid "fdaa28de-d7d7-4fd7-ad0b-e9df42b3ac48"))
+      (uuid "afbeb28e-77e7-4905-8cb8-5e99246c47a0"))
     (pin "12"
-      (uuid "b7e4ae08-ccec-41c7-abc3-734e029f95af"))
+      (uuid "ce8e0124-6f96-438c-902b-551f798571f2"))
     (pin "13"
-      (uuid "376ad8cd-e8d4-4376-baf8-1641fd8485fc"))
+      (uuid "3affda79-b62b-43ca-a29a-986409794b2b"))
     (pin "14"
-      (uuid "87b1eee2-4070-4f8e-86d6-d441b45f811a"))
+      (uuid "ee36160f-2085-4600-a5ad-b06f787d807c"))
     (pin "15"
-      (uuid "4f0c209e-86c6-4a66-9307-7a104d58a348"))
+      (uuid "057a78ba-341f-424b-bb7f-83acb128c1ea"))
     (pin "16"
-      (uuid "b096e292-1f22-451c-a05d-2cadeaa62d97"))
+      (uuid "b77a0b5b-932a-4bfa-8b46-3954382d0096"))
     (pin "17"
-      (uuid "aba7b88b-e305-4a6d-96a4-2272cbf7d862"))
+      (uuid "e5bf8f2e-8d31-4e1f-af92-963e45f77ffb"))
     (pin "18"
-      (uuid "b1a884bf-8d2e-4fbb-88c0-a28d0d4c7bd4"))
+      (uuid "11e19408-3408-4d56-9f75-9d49df685f32"))
     (pin "19"
-      (uuid "bf0a2b92-f966-4133-b1af-1349ce66d056"))
+      (uuid "77ece58f-60f2-43e2-80d4-d646826174c5"))
     (pin "20"
-      (uuid "3b22cc9f-a0cc-4cd7-99b4-49e6629b29c7"))
+      (uuid "eab300b1-dc41-4371-807a-9b116a149041"))
     (instances
       (project "joystick-zusatzplatine"
-        (path "/f04f8dee-3368-4b7b-ab88-73a8dba41fb5"
+        (path "/9fa9b9c5-8fb3-47f4-afba-046f0a7a7572"
           (reference "J2")
           (unit 1)))))
   (symbol
@@ -3136,7 +3136,7 @@
     (in_bom no)
     (on_board yes)
     (dnp no)
-    (uuid "90dab0ad-a18b-4e67-8583-bc60afa32523")
+    (uuid "3e000a9a-5dc7-4f92-8e5e-28498b3dafd9")
     (property "Reference" "#PWR029"
       (at 246.38 86.36 0)
       (effects
@@ -3161,10 +3161,10 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "06095e7b-39c5-4356-bf5b-3dc5520be765"))
+      (uuid "ed3b332e-b5c4-42b0-8c14-994b469c1eca"))
     (instances
       (project "joystick-zusatzplatine"
-        (path "/f04f8dee-3368-4b7b-ab88-73a8dba41fb5"
+        (path "/9fa9b9c5-8fb3-47f4-afba-046f0a7a7572"
           (reference "#PWR029")
           (unit 1)))))
   (symbol
@@ -3174,7 +3174,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "f78cd38d-45fb-493a-beaa-4b608b487b47")
+    (uuid "1f594ed2-2dcf-4db0-99d0-e02a1d6763fe")
     (property "Reference" "R30"
       (at 262.89 34.29 0)
       (effects
@@ -3200,12 +3200,12 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "a184a0ed-5ef6-425b-9d0f-d48f8584de6f"))
+      (uuid "28abc292-9b60-48cf-bf33-628b643e0fb3"))
     (pin "2"
-      (uuid "7358f77a-dfed-4168-97de-5a989dc27fd1"))
+      (uuid "2c43e110-2fc3-4ee6-ad29-4da2b95a528e"))
     (instances
       (project "joystick-zusatzplatine"
-        (path "/f04f8dee-3368-4b7b-ab88-73a8dba41fb5"
+        (path "/9fa9b9c5-8fb3-47f4-afba-046f0a7a7572"
           (reference "R30")
           (unit 1)))))
   (symbol
@@ -3215,7 +3215,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "8ab3be86-f870-4e85-a327-fd9ef9fa7125")
+    (uuid "c84f9b80-2eab-4230-a2aa-dbd126543506")
     (property "Reference" "R31"
       (at 262.89 49.53 0)
       (effects
@@ -3241,12 +3241,12 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "41cdeb56-fb2f-41ae-bbc1-71d5f1d91d8f"))
+      (uuid "de9c8d11-40a7-4fba-95aa-98225a7ce47a"))
     (pin "2"
-      (uuid "83c9af75-51fb-430f-b411-aa343e69a6d7"))
+      (uuid "f0e80cf5-5143-49a9-a8cd-817256a0bb20"))
     (instances
       (project "joystick-zusatzplatine"
-        (path "/f04f8dee-3368-4b7b-ab88-73a8dba41fb5"
+        (path "/9fa9b9c5-8fb3-47f4-afba-046f0a7a7572"
           (reference "R31")
           (unit 1)))))
   (symbol
@@ -3256,7 +3256,7 @@
     (in_bom no)
     (on_board yes)
     (dnp no)
-    (uuid "50916bf6-dafe-4376-bf62-f38351465065")
+    (uuid "16b7469c-06a7-4083-966d-f8a8e14e8c53")
     (property "Reference" "#PWR030"
       (at 260.35 54.61 0)
       (effects
@@ -3281,10 +3281,10 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "6c1165d8-4c4b-4834-94ae-9286d2ede5c5"))
+      (uuid "9c9b5936-5c0d-4099-af3c-07f813b338c7"))
     (instances
       (project "joystick-zusatzplatine"
-        (path "/f04f8dee-3368-4b7b-ab88-73a8dba41fb5"
+        (path "/9fa9b9c5-8fb3-47f4-afba-046f0a7a7572"
           (reference "#PWR030")
           (unit 1)))))
   (symbol
@@ -3294,7 +3294,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "50919725-1bc2-4256-a9ab-5cc6eac3a472")
+    (uuid "efa17f3b-21e6-412e-a095-57c426129d33")
     (property "Reference" "R32"
       (at 275.59 34.29 0)
       (effects
@@ -3320,12 +3320,12 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "074eda2b-604c-45fa-b51f-13d9a21c3087"))
+      (uuid "d6bf588a-5f1f-4c8d-9161-5defee49c2b7"))
     (pin "2"
-      (uuid "36762016-ec8c-479a-8294-96813873dc62"))
+      (uuid "8583d360-a1a2-4161-9138-928421492559"))
     (instances
       (project "joystick-zusatzplatine"
-        (path "/f04f8dee-3368-4b7b-ab88-73a8dba41fb5"
+        (path "/9fa9b9c5-8fb3-47f4-afba-046f0a7a7572"
           (reference "R32")
           (unit 1)))))
   (symbol
@@ -3335,7 +3335,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "e8a9c54d-2297-45e8-939c-e6db3a4ebae3")
+    (uuid "54162eb9-8614-457f-b9dc-ec863d3abf26")
     (property "Reference" "R33"
       (at 275.59 49.53 0)
       (effects
@@ -3361,12 +3361,12 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "e06c8444-c27a-4a71-8943-fb65c11ef1f4"))
+      (uuid "57b9d7c7-2061-421b-a148-8aecff5425b8"))
     (pin "2"
-      (uuid "fc8d29d9-508f-41f9-9b43-2c715848f928"))
+      (uuid "8de847ee-784e-4c6c-b989-b94ec88c5051"))
     (instances
       (project "joystick-zusatzplatine"
-        (path "/f04f8dee-3368-4b7b-ab88-73a8dba41fb5"
+        (path "/9fa9b9c5-8fb3-47f4-afba-046f0a7a7572"
           (reference "R33")
           (unit 1)))))
   (symbol
@@ -3376,7 +3376,7 @@
     (in_bom no)
     (on_board yes)
     (dnp no)
-    (uuid "4cd1c9e0-a919-4ea3-b9ec-e5d51f1ed7f3")
+    (uuid "f6e90168-9b5b-4130-9860-0a20e0d1d6d9")
     (property "Reference" "#PWR031"
       (at 273.05 54.61 0)
       (effects
@@ -3401,10 +3401,10 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "71b14e8a-8d43-4571-8474-a9c4cdc88858"))
+      (uuid "c3df3b55-ccf9-493b-8a99-fcdf3155fb13"))
     (instances
       (project "joystick-zusatzplatine"
-        (path "/f04f8dee-3368-4b7b-ab88-73a8dba41fb5"
+        (path "/9fa9b9c5-8fb3-47f4-afba-046f0a7a7572"
           (reference "#PWR031")
           (unit 1)))))
   (label "EXT_IO35"
@@ -3413,63 +3413,63 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "1a533fbe-8c12-4ef5-a382-8b9884435a0b"))
+    (uuid "95c40716-bea1-41d4-9eed-62254fc1fe1d"))
   (label "EXT_IO36"
     (at 46.99 93.98 0)
     (effects
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "5683527a-775d-4441-8116-dc4992f89b98"))
+    (uuid "fb314f4c-f6f9-42ea-84e8-b79c728579d9"))
   (label "EXT_IO37"
     (at 34.29 96.52 180)
     (effects
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "36750c7e-1f5e-49eb-b892-76812a1be3c1"))
+    (uuid "23146d31-b8a8-4e6a-82af-ff33ebf94687"))
   (label "EXT_IO38"
     (at 46.99 96.52 0)
     (effects
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "3cc336df-f643-4fd6-ba39-701d7bce744c"))
+    (uuid "23a8660b-d0b5-480c-81f6-6f5040049797"))
   (label "EXT_IO39"
     (at 34.29 99.06 180)
     (effects
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "2d821af2-180d-409a-8a7d-23d12e4aaa5f"))
+    (uuid "c1dc3383-a0be-40d9-9d07-19de357a8a1a"))
   (label "EXT_IO40"
     (at 46.99 99.06 0)
     (effects
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "5a266791-c0de-4d90-9949-65e3167e2f53"))
+    (uuid "156915d2-6b97-4dc5-b24d-563b6eca8861"))
   (label "EXT_IO42"
     (at 34.29 101.6 180)
     (effects
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "ef1cc0b6-223f-45ca-ac2c-ac5506049dd1"))
+    (uuid "5125334c-b86e-41b8-8907-a959049ff5cc"))
   (label "EXT_IO47"
     (at 46.99 101.6 0)
     (effects
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "767ba0a3-0dcf-4e0a-ae92-55c7603c6029"))
+    (uuid "3695ef92-c7e6-4331-9e1c-bbff64769fb5"))
   (label "EXT_IO48"
     (at 34.29 104.14 180)
     (effects
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "980fdab2-003b-4ad2-a475-b5ef348bcf47"))
+    (uuid "ee00d917-4416-42f7-88fb-a9eebd06be15"))
   (symbol
     (lib_id "power:GND")
     (at 201.93 80.01 90)
@@ -3477,7 +3477,7 @@
     (in_bom no)
     (on_board yes)
     (dnp no)
-    (uuid "943bde8f-081a-47a4-ab94-a856fc250763")
+    (uuid "0aab31cf-5033-460b-931f-67e5b65e31a4")
     (property "Reference" "#PWR032"
       (at 201.93 80.01 0)
       (effects
@@ -3502,10 +3502,10 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "7440f577-47ef-4212-b342-40ea5078bc1c"))
+      (uuid "0908f21f-5e99-4840-bb50-7dd247a4837d"))
     (instances
       (project "joystick-zusatzplatine"
-        (path "/f04f8dee-3368-4b7b-ab88-73a8dba41fb5"
+        (path "/9fa9b9c5-8fb3-47f4-afba-046f0a7a7572"
           (reference "#PWR032")
           (unit 1)))))
   (wire
@@ -3515,21 +3515,21 @@
     (stroke
       (width 0)
       (type default))
-    (uuid "1364b28c-e4d7-4d57-b041-42f17becbf9c"))
+    (uuid "df76bdaf-bcba-4079-bd55-0118828270a4"))
   (label "HOST_5V"
     (at 259.08 86.36 0)
     (effects
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "5584693b-bd77-4f7c-be1f-f51499e6ee58"))
+    (uuid "00ea9e62-9dfc-48fc-a7a8-fcedbdf27512"))
   (label "RETRO_CASCADE"
     (at 85.09 106.68 180)
     (effects
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "14f3606f-cd97-46c0-b8e8-0dcb104c7c53"))
+    (uuid "03edda7e-98db-4386-b758-de0c485b8c80"))
   (wire
     (pts
       (xy 85.09 106.68)
@@ -3537,7 +3537,7 @@
     (stroke
       (width 0)
       (type default))
-    (uuid "9a2af420-641a-4f19-88df-891d6827e136"))
+    (uuid "a6f1fc1e-5670-4985-9ab8-6082249ffa6a"))
   (wire
     (pts
       (xy 85.09 81.28)
@@ -3545,35 +3545,35 @@
     (stroke
       (width 0)
       (type default))
-    (uuid "d7a5b2c5-a13f-4ab4-9e56-c7b874c37a9c"))
+    (uuid "61cc46a6-3506-4098-b6c7-7bc70d7855f0"))
   (label "RETRO_DS"
     (at 34.29 86.36 180)
     (effects
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "ec37599a-3dc8-45ba-87ca-73e2e9c8a186"))
+    (uuid "db927c78-fcff-43d5-b140-6d03e98ffb7a"))
   (label "RETRO_DS"
     (at 85.09 60.96 180)
     (effects
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "da9d22e3-7662-4f0a-950b-5e8b77532cdb"))
+    (uuid "6e9d0036-5689-450b-9009-842430a922ae"))
   (label "RETRO_OE"
     (at 46.99 88.9 0)
     (effects
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "03a18952-3aa9-483e-b5d3-719f39a3ab83"))
+    (uuid "4cfe6e5f-ff99-462d-8f7e-68433d6d6dfd"))
   (label "RETRO_OE"
     (at 69.85 52.07 270)
     (effects
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "f8fd0404-a06a-4e8a-93ec-46311f9cd6e4"))
+    (uuid "50f0cc60-963c-40b5-8541-2e551ca84a89"))
   (wire
     (pts
       (xy 69.85 52.07)
@@ -3581,7 +3581,7 @@
     (stroke
       (width 0)
       (type default))
-    (uuid "98c8c0d2-119b-4415-9b20-3bc4a4230b18"))
+    (uuid "01f7e7f7-eb7e-4e43-9e61-188360dacfef"))
   (wire
     (pts
       (xy 69.85 68.58)
@@ -3589,7 +3589,7 @@
     (stroke
       (width 0)
       (type default))
-    (uuid "3ca96d33-c950-46a4-a3fc-66aac1ba81d4"))
+    (uuid "a7e7c6d3-d1ba-4926-be35-2d923d5e6f28"))
   (wire
     (pts
       (xy 85.09 68.58)
@@ -3597,7 +3597,7 @@
     (stroke
       (width 0)
       (type default))
-    (uuid "fa8920c0-1276-4665-ac80-b6269db2aa5a"))
+    (uuid "e2784bd1-449e-4718-b379-48c6147cc922"))
   (wire
     (pts
       (xy 82.55 68.58)
@@ -3605,7 +3605,7 @@
     (stroke
       (width 0)
       (type default))
-    (uuid "79c6c3c3-2846-4df8-91ba-babdae226ba9"))
+    (uuid "c479d218-af43-4215-b593-41c0ad104f77"))
   (wire
     (pts
       (xy 82.55 114.3)
@@ -3613,21 +3613,21 @@
     (stroke
       (width 0)
       (type default))
-    (uuid "5c1d4b83-0577-4bc9-bad6-9d91867ea5b7"))
+    (uuid "35a352af-891e-49f0-943e-522e8e89e119"))
   (label "RETRO_SH"
     (at 46.99 86.36 0)
     (effects
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "d451d742-bb41-4415-a77e-ca02640483a5"))
+    (uuid "9240f461-8972-4da6-9036-79d29c64cb5b"))
   (label "RETRO_SH"
     (at 85.09 63.5 180)
     (effects
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "bd2d9ad4-df96-4859-a4d2-9a5ada11558a"))
+    (uuid "181f05a4-a405-44f0-a4f9-a1871ec6a58d"))
   (wire
     (pts
       (xy 85.09 63.5)
@@ -3635,7 +3635,7 @@
     (stroke
       (width 0)
       (type default))
-    (uuid "361af931-a065-4504-9ac0-394c225aefb8"))
+    (uuid "cbc3c05b-ae71-4635-855e-e10fc2dd44a6"))
   (wire
     (pts
       (xy 87.63 63.5)
@@ -3643,7 +3643,7 @@
     (stroke
       (width 0)
       (type default))
-    (uuid "4720d5b3-8398-4edd-af87-40e004bb786d"))
+    (uuid "4b5f8e50-d9f7-4829-b9cd-bf6310c4801f"))
   (wire
     (pts
       (xy 87.63 109.22)
@@ -3651,21 +3651,21 @@
     (stroke
       (width 0)
       (type default))
-    (uuid "158539e6-3583-453d-b6f7-db68b6b85862"))
+    (uuid "43fc8180-c54f-425f-8d16-9af74805d23f"))
   (label "RETRO_ST"
     (at 34.29 88.9 180)
     (effects
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "46f09719-50c1-4cb7-8ae5-71e4f9ccd754"))
+    (uuid "86688bac-f028-4d9b-9bf4-0e415ba5daae"))
   (label "RETRO_ST"
     (at 85.09 66.04 180)
     (effects
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "9218c753-42fd-4cb6-9cfe-2259f8ee1511"))
+    (uuid "393a2645-f883-489e-bce9-28311c7bc334"))
   (wire
     (pts
       (xy 85.09 66.04)
@@ -3673,7 +3673,7 @@
     (stroke
       (width 0)
       (type default))
-    (uuid "1e9d9bd3-d769-44b4-b44a-2bcd6be1a205"))
+    (uuid "114ba3d8-9cb8-4fae-8e5b-1a9d5a049915"))
   (wire
     (pts
       (xy 80.01 66.04)
@@ -3681,7 +3681,7 @@
     (stroke
       (width 0)
       (type default))
-    (uuid "0d4d6607-f89f-4138-9527-20af7f4547be"))
+    (uuid "5d1c1a8a-9f01-40f5-808d-604f7f84ba53"))
   (wire
     (pts
       (xy 80.01 111.76)
@@ -3689,469 +3689,469 @@
     (stroke
       (width 0)
       (type default))
-    (uuid "35dd800d-a436-4d3b-822a-4fc1e009481b"))
+    (uuid "6126d34a-8d00-4176-b770-805ef93fd7c4"))
   (label "RP1"
     (at 161.29 67.31 0)
     (effects
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "4b64a324-31a1-47e7-835d-e5208f9b56a6"))
+    (uuid "8998a7ea-2c9f-4c3a-a826-e00396cb7767"))
   (label "RP1"
     (at 246.38 66.04 180)
     (effects
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "c89b5755-9667-4296-b18a-920e363539bf"))
+    (uuid "4cccb811-d4ef-44e8-91f9-23b668118167"))
   (label "RP10"
     (at 191.77 74.93 0)
     (effects
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "4b6a5aa2-4dc9-48a0-ad29-fd5d74b1ac7e"))
+    (uuid "260fa63d-253a-400e-b600-4675543b2a88"))
   (label "RP10"
     (at 259.08 76.2 0)
     (effects
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "88ab982f-aff6-4b49-a8ec-166588b6e87a"))
+    (uuid "6342f50c-c45a-4ca0-b6fc-c611b42c8e1a"))
   (label "RP11"
     (at 191.77 77.47 0)
     (effects
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "fdb46faa-7ae4-4ec7-817b-496e73b1853a"))
+    (uuid "26d7b896-d5bc-47a6-bef5-be8faeb37fba"))
   (label "RP11"
     (at 246.38 78.74 180)
     (effects
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "0fd1a635-af7a-4405-b6af-3033792bc910"))
+    (uuid "8b5fe252-9fe9-411b-9a8a-4bf60db25725"))
   (label "RP12"
     (at 191.77 80.01 0)
     (effects
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "5c0a634b-5e92-4bc6-a75a-8b0e5b711d34"))
+    (uuid "141f4927-98ef-49dd-8911-c5b901c7be07"))
   (label "RP12"
     (at 259.08 78.74 0)
     (effects
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "68a0a4e5-a6ae-42e4-a143-c051de8bbf24"))
+    (uuid "ac8c350a-0b14-48e3-bdd0-f780ee7e4ac5"))
   (label "RP13"
     (at 222.25 67.31 0)
     (effects
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "910c5288-64f3-4489-b65e-075e0de35a95"))
+    (uuid "4e7f1e8e-84d2-47fa-9d6d-8f589f0802d4"))
   (label "RP13"
     (at 246.38 81.28 180)
     (effects
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "6b28d81e-f631-4843-8633-1576839458ac"))
+    (uuid "03e581c9-d3e6-4c44-81b2-787ea36953cc"))
   (label "RP14"
     (at 222.25 69.85 0)
     (effects
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "d8c2eb1c-7eb2-43b3-9372-162f6c283195"))
+    (uuid "7442bdf0-cc05-4ea1-bba8-40ee57285787"))
   (label "RP14"
     (at 259.08 81.28 0)
     (effects
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "90924885-bf26-428c-9e31-297feef25922"))
+    (uuid "94cde83b-71a7-44c1-a1c5-691a1f7dafb9"))
   (label "RP15"
     (at 222.25 72.39 0)
     (effects
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "70e33818-10ba-4cd3-8993-7255beac9acf"))
+    (uuid "6abc5751-5184-4246-a09c-e65eaff95187"))
   (label "RP15"
     (at 246.38 83.82 180)
     (effects
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "46a0d21b-85b9-4408-b96c-9ae6282c924c"))
+    (uuid "f555b219-a0ad-4286-a23e-561ea7c8fae1"))
   (label "RP16"
     (at 222.25 74.93 0)
     (effects
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "4e2e42e5-22c6-45d9-b705-494917b06b3c"))
+    (uuid "65c3305e-dbc0-46bd-b3ec-3e1e37ea50df"))
   (label "RP16"
     (at 259.08 83.82 0)
     (effects
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "1190b536-73c9-4649-b5e0-849fecff1411"))
+    (uuid "571b84ba-f125-4c99-ac4d-daa4d7263113"))
   (label "RP2"
     (at 161.29 69.85 0)
     (effects
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "ac911d04-7201-43e0-938c-d052879c020e"))
+    (uuid "3cdbb6f4-315c-4897-ad63-b6e52d63947b"))
   (label "RP2"
     (at 259.08 66.04 0)
     (effects
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "13c89409-40f7-497e-9812-66ac6905c5f5"))
+    (uuid "d2b9cd72-4c46-4ac8-980c-be12b2091d0a"))
   (label "RP3"
     (at 161.29 72.39 0)
     (effects
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "38e86c4a-406b-4dbf-bc39-d20d86b4333a"))
+    (uuid "e7e57403-add3-4a8d-9f98-ba3c627e0e92"))
   (label "RP3"
     (at 246.38 68.58 180)
     (effects
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "c98481d4-e020-46a4-8554-22bae9d1fe90"))
+    (uuid "0d91fcdf-145b-446e-980c-30bb271ae9a7"))
   (label "RP4"
     (at 161.29 74.93 0)
     (effects
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "233adbe4-25b6-4f95-a740-77ad4cb52ae7"))
+    (uuid "5238d785-ea3f-4598-8193-bb018c0c5278"))
   (label "RP4"
     (at 259.08 68.58 0)
     (effects
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "83bef686-797f-4d5a-97e0-15c8a9a0e1f0"))
+    (uuid "e96a3f3c-2b3f-4a6c-87f6-d44fe1f7775c"))
   (label "RP5"
     (at 161.29 77.47 0)
     (effects
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "ff45f630-e43b-41d9-b4bf-a015d1064811"))
+    (uuid "e91ed492-0e57-4e43-b240-51adb60c1cbc"))
   (label "RP5"
     (at 246.38 71.12 180)
     (effects
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "f9ebf918-5bc9-47f7-8ad5-e0a723ab3f29"))
+    (uuid "082e0822-1d1c-43d0-9c1b-137f88e48971"))
   (label "RP6"
     (at 161.29 80.01 0)
     (effects
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "7e1c733e-c8b2-45db-87fe-44018b71816e"))
+    (uuid "19217bd1-e5a3-4058-a489-de67bff461c2"))
   (label "RP6"
     (at 259.08 71.12 0)
     (effects
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "3721a3ee-81f9-4138-8df2-255b986ab0c8"))
+    (uuid "3238fafa-1a0f-4fef-b1b1-9042dbad6b9c"))
   (label "RP7"
     (at 191.77 67.31 0)
     (effects
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "4082757e-55c2-41b0-8f51-280b0551ebe4"))
+    (uuid "37148ad3-0a43-4056-b11d-8fa5a3deb52e"))
   (label "RP7"
     (at 246.38 73.66 180)
     (effects
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "45b2c0ef-6105-47bb-ae0a-a23145164213"))
+    (uuid "b26695a7-9a85-45e3-802b-3df4a2ce7b25"))
   (label "RP8"
     (at 191.77 69.85 0)
     (effects
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "72f12ea7-dd9b-45f0-aedd-43d637a91c3d"))
+    (uuid "38250951-6f80-4857-91f1-5ae3ca9cab23"))
   (label "RP8"
     (at 259.08 73.66 0)
     (effects
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "fa271f70-2a96-4790-a434-f4c43abf7803"))
+    (uuid "bbd49e69-0148-44b5-8e3f-8882e1bd31ec"))
   (label "RP9"
     (at 191.77 72.39 0)
     (effects
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "758efc9a-37e7-4a3c-a579-508acf12aa19"))
+    (uuid "09e88f01-4158-4a00-9b94-a7a25cf2f495"))
   (label "RP9"
     (at 246.38 76.2 180)
     (effects
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "3ca12130-076a-40a2-917d-8a08bbf7eb75"))
+    (uuid "acc3759f-3be7-4ab9-830d-b3d9f3f9e5b9"))
   (label "RQ1"
     (at 115.57 60.96 0)
     (effects
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "75e3657d-c596-41b7-856b-6e0ce7c6e21c"))
+    (uuid "e2a5af14-8bc4-4c25-bda5-5ed654024664"))
   (label "RQ1"
     (at 140.97 67.31 180)
     (effects
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "84cd6291-97ee-4031-b944-f067f00781ce"))
+    (uuid "22b990e9-2572-4fe2-8d29-adbd91e94720"))
   (label "RQ10"
     (at 115.57 109.22 0)
     (effects
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "20a44f4d-5d4d-4476-b699-671b3316a2a0"))
+    (uuid "01496549-114d-4e58-be65-0ef934486113"))
   (label "RQ10"
     (at 171.45 74.93 180)
     (effects
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "8e3c1a2f-5aef-4db5-9aaa-10819bc4c5d1"))
+    (uuid "0f4f5a60-5762-43c7-86d5-5b5ee69fa816"))
   (label "RQ11"
     (at 115.57 111.76 0)
     (effects
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "85b24715-f804-4f25-a9a6-4c12d0242a80"))
+    (uuid "0159ccc4-9249-44d8-84d0-a01570735b7b"))
   (label "RQ11"
     (at 171.45 77.47 180)
     (effects
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "64e9a50f-51bc-46ac-b900-b674bd77b759"))
+    (uuid "6382c872-dda9-4afa-8db3-4231a79d2094"))
   (label "RQ12"
     (at 115.57 114.3 0)
     (effects
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "9b671353-7202-4aed-8ca7-682880f99404"))
+    (uuid "fd9d86c5-3e17-427b-b550-b7d1ac03d187"))
   (label "RQ12"
     (at 171.45 80.01 180)
     (effects
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "19ada535-98b1-4481-a706-227e53c8661f"))
+    (uuid "4b7bcab3-d9d1-4164-a262-bc275463c57e"))
   (label "RQ13"
     (at 115.57 116.84 0)
     (effects
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "b5ada6e0-979a-4d54-b899-dccfe008332d"))
+    (uuid "9898a9fd-121d-4c66-9652-8cbf96cd826d"))
   (label "RQ13"
     (at 201.93 67.31 180)
     (effects
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "09b2f838-befe-4af5-b65f-e50d550226e4"))
+    (uuid "a110c5a7-1364-4aaa-a9e0-9da5f3230159"))
   (label "RQ14"
     (at 115.57 119.38 0)
     (effects
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "39c11eb3-e44a-4cda-92af-715284e784ad"))
+    (uuid "49097e8f-bfa1-4d98-bfb5-b0fb37865404"))
   (label "RQ14"
     (at 201.93 69.85 180)
     (effects
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "61295b13-4bbc-4733-a81a-b0d875997609"))
+    (uuid "7f717795-f066-4bca-b8a7-78f39d48ca8a"))
   (label "RQ15"
     (at 115.57 121.92 0)
     (effects
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "e4a4eaa9-241d-4ff1-9b54-990e5f82f83a"))
+    (uuid "6a83189f-6614-4556-9cbc-b076155035bf"))
   (label "RQ15"
     (at 201.93 72.39 180)
     (effects
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "73dab54a-ade9-40e4-904a-53c5efd2d6d4"))
+    (uuid "ed9acf58-3ae1-4e42-98d0-326298b686e0"))
   (label "RQ16"
     (at 115.57 124.46 0)
     (effects
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "cd8d745a-e249-4794-9e23-0d2063dd55fa"))
+    (uuid "385a0a17-5b2b-425b-a1cc-9d30b9e99016"))
   (label "RQ16"
     (at 201.93 74.93 180)
     (effects
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "088709b5-2935-47f5-af66-3e3a965e0dfa"))
+    (uuid "80c9bb71-ef6c-456c-af0b-aebaa09a6da7"))
   (label "RQ2"
     (at 115.57 63.5 0)
     (effects
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "a8c7ad9e-691c-4f8f-850d-080309b59978"))
+    (uuid "bef3fe6d-e4d7-4bf4-87a9-622ede9a1692"))
   (label "RQ2"
     (at 140.97 69.85 180)
     (effects
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "1cf42c23-993f-443a-8b69-31d2116fbb44"))
+    (uuid "db5b5725-090f-44f5-9d34-17b9089fb22b"))
   (label "RQ3"
     (at 115.57 66.04 0)
     (effects
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "bfff3863-d4a7-4ec3-90b8-06759551d76e"))
+    (uuid "6db82911-1e40-409a-941c-a69f16a3d156"))
   (label "RQ3"
     (at 140.97 72.39 180)
     (effects
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "e053ece0-bafe-408e-979c-2b812637c2e4"))
+    (uuid "d202c73c-26f9-4d6a-a34e-73e5cecd7f9b"))
   (label "RQ4"
     (at 115.57 68.58 0)
     (effects
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "22848d45-6c89-4e60-9494-28d6834aaa9d"))
+    (uuid "7f1eae32-f29b-463f-bec8-74fa99c3cceb"))
   (label "RQ4"
     (at 140.97 74.93 180)
     (effects
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "7f595e98-4891-4b01-977e-5522268f0fcf"))
+    (uuid "6ede94f8-3fed-48e3-b346-5b629cb506de"))
   (label "RQ5"
     (at 115.57 71.12 0)
     (effects
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "a1116622-b90f-4149-ac6e-02c640500f90"))
+    (uuid "f00a4a24-8610-4e3e-b125-59cc7eb7c492"))
   (label "RQ5"
     (at 140.97 77.47 180)
     (effects
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "7d0ff8b3-7176-4cb0-939e-c1c81b9ac63d"))
+    (uuid "16b6303c-fee3-4cde-840e-3eb207c3b103"))
   (label "RQ6"
     (at 115.57 73.66 0)
     (effects
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "99e56494-bdc2-474e-bffd-5d3f79a8f266"))
+    (uuid "d6b32882-bde7-47db-8e9e-632411e7f85b"))
   (label "RQ6"
     (at 140.97 80.01 180)
     (effects
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "8851abca-d6e1-4995-a1d1-16c56028a616"))
+    (uuid "3a4362e9-0d57-4862-977c-215da8c71489"))
   (label "RQ7"
     (at 115.57 76.2 0)
     (effects
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "99f8e86d-fc3e-4a17-bd6d-d3838a09e4c5"))
+    (uuid "0bea2bf0-712c-4074-b15f-6bcb55887449"))
   (label "RQ7"
     (at 171.45 67.31 180)
     (effects
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "ca6d2999-3129-4393-ac67-d54f51fbc5cc"))
+    (uuid "45caa806-f404-4cfe-ad7a-e283a05721bf"))
   (label "RQ8"
     (at 115.57 78.74 0)
     (effects
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "67b34cb4-bac8-4c0a-9ba3-200224f782ad"))
+    (uuid "3c0e3106-f6dd-4dbf-978d-50e7cf7822d8"))
   (label "RQ8"
     (at 171.45 69.85 180)
     (effects
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "a3624930-5b0c-46e3-bb06-7803f8e026fe"))
+    (uuid "f414712b-5d6e-4706-9f68-87cdafcec9e2"))
   (label "RQ9"
     (at 115.57 106.68 0)
     (effects
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "7ed904aa-63ea-43c8-9c6d-258b5447ef01"))
+    (uuid "b92ee33f-3370-4bfe-834d-ff6d06ee3c77"))
   (label "RQ9"
     (at 171.45 72.39 180)
     (effects
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "c39503b4-9f3f-4002-947d-f4dca73e68a8"))
+    (uuid "0e01c096-f6fd-4613-945f-c04609357caa"))
   (label "RX1"
     (at 34.29 91.44 180)
     (effects
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "456bb940-c455-4f0f-863c-ca53d9e635ec"))
+    (uuid "9ffc693e-ed5a-4921-90f1-7b1777d3f7b9"))
   (label "RX1"
     (at 260.35 39.37 270)
     (effects
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "dd4e3ff7-6941-4801-9c59-5067c605342f"))
+    (uuid "0bcfd01c-8977-4557-8b92-0bd95ea1a211"))
   (wire
     (pts
       (xy 260.35 39.37)
@@ -4159,35 +4159,35 @@
     (stroke
       (width 0)
       (type default))
-    (uuid "9f97904b-10fd-44ee-976c-6ee9e854933b"))
+    (uuid "c816d106-4aeb-4642-a779-0da0914a1f45"))
   (label "RX1_5V"
     (at 246.38 88.9 180)
     (effects
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "dab9028b-a9f0-465a-8744-56fa211e4c8c"))
+    (uuid "40eba0f0-6248-44f7-a1f2-2c5a09a116b9"))
   (label "RX1_5V"
     (at 260.35 31.75 90)
     (effects
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "97ae5fdb-bdcc-4d1a-bff7-90f8bd813989"))
+    (uuid "8a41b909-4148-4231-bfed-de3cb8a2207e"))
   (label "RX2"
     (at 46.99 91.44 0)
     (effects
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "fef72db6-5eb7-41ed-8320-c4097e77009b"))
+    (uuid "c3c34a7f-4a54-4229-99bd-c6efe877ecbc"))
   (label "RX2"
     (at 273.05 39.37 270)
     (effects
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "8f594a98-bfda-4744-b275-85bcf7a2986a"))
+    (uuid "70855b49-cbe9-4834-8761-35fbd9c82098"))
   (wire
     (pts
       (xy 273.05 39.37)
@@ -4195,21 +4195,21 @@
     (stroke
       (width 0)
       (type default))
-    (uuid "26592616-e5c6-4702-af14-ffd55ff0bd7f"))
+    (uuid "430b4ef0-4454-40fc-bc31-321398e06d9f"))
   (label "RX2_5V"
     (at 259.08 88.9 0)
     (effects
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "e827ae6e-0c5d-4411-a6c6-763f390e33cf"))
+    (uuid "0e5a3504-9e88-4bb7-ae1e-0ec75271d178"))
   (label "RX2_5V"
     (at 273.05 31.75 90)
     (effects
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "b55038b0-753f-42e1-ae5e-89f64125c856"))
+    (uuid "8b7ff8d7-89e8-4bd8-bdae-f35c9b9f8b37"))
   (symbol
     (lib_id "power:PWR_FLAG")
     (at 25.4 22.86 0)
@@ -4217,7 +4217,7 @@
     (in_bom no)
     (on_board yes)
     (dnp no)
-    (uuid "b90d0d36-c3d4-42ed-aa85-b1ba14074cee")
+    (uuid "19ab57c6-83da-4006-9d52-2015b5b4957a")
     (property "Reference" "#FLG01"
       (at 25.4 19 0)
       (effects
@@ -4242,10 +4242,10 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "77a2f9e0-9a4d-4ae5-98de-9e03e20f714e"))
+      (uuid "b1d992fd-96bd-4cc6-a922-fdf448f62ca0"))
     (instances
       (project "joystick-zusatzplatine"
-        (path "/f04f8dee-3368-4b7b-ab88-73a8dba41fb5"
+        (path "/9fa9b9c5-8fb3-47f4-afba-046f0a7a7572"
           (reference "#FLG01")
           (unit 1)))))
   (symbol
@@ -4255,7 +4255,7 @@
     (in_bom no)
     (on_board yes)
     (dnp no)
-    (uuid "3a3233fc-c951-4bc2-8940-90a2e12bf6f5")
+    (uuid "937cb5e4-85dc-4cb3-a234-cf2718e2d44c")
     (property "Reference" "#PWR034"
       (at 25.4 22.86 0)
       (effects
@@ -4280,10 +4280,10 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "dfa343e3-6aa3-44f7-b3e7-6efbb6e614b3"))
+      (uuid "453637ff-3377-4f09-86b2-b11bf366cc59"))
     (instances
       (project "joystick-zusatzplatine"
-        (path "/f04f8dee-3368-4b7b-ab88-73a8dba41fb5"
+        (path "/9fa9b9c5-8fb3-47f4-afba-046f0a7a7572"
           (reference "#PWR034")
           (unit 1)))))
   (symbol
@@ -4293,7 +4293,7 @@
     (in_bom no)
     (on_board yes)
     (dnp no)
-    (uuid "c9437b6d-46d6-4e30-ad0d-044caa2b8757")
+    (uuid "66f68817-6239-4f08-bf46-f1d6ffbc0b6f")
     (property "Reference" "#FLG02"
       (at 38.1 19 0)
       (effects
@@ -4318,10 +4318,10 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "cf1e9894-e3b8-4d99-a038-dabc93b67f65"))
+      (uuid "d66a3baa-a2f2-4897-8ad0-c761a1818ed2"))
     (instances
       (project "joystick-zusatzplatine"
-        (path "/f04f8dee-3368-4b7b-ab88-73a8dba41fb5"
+        (path "/9fa9b9c5-8fb3-47f4-afba-046f0a7a7572"
           (reference "#FLG02")
           (unit 1)))))
   (symbol
@@ -4331,7 +4331,7 @@
     (in_bom no)
     (on_board yes)
     (dnp no)
-    (uuid "24fed7b7-5daf-49a3-b170-03533a57140f")
+    (uuid "b829be60-ee12-42ff-8f7e-7cf524800abb")
     (property "Reference" "#PWR036"
       (at 38.1 22.86 0)
       (effects
@@ -4356,10 +4356,10 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "2f5603ef-702e-4cc2-935b-4fe3d50b0483"))
+      (uuid "df7e64f8-b701-48cb-b484-06be5c94a7fd"))
     (instances
       (project "joystick-zusatzplatine"
-        (path "/f04f8dee-3368-4b7b-ab88-73a8dba41fb5"
+        (path "/9fa9b9c5-8fb3-47f4-afba-046f0a7a7572"
           (reference "#PWR036")
           (unit 1)))))
   (symbol
@@ -4369,7 +4369,7 @@
     (in_bom no)
     (on_board yes)
     (dnp no)
-    (uuid "1733f00d-f3d3-416d-a917-1a4b955a7eca")
+    (uuid "d630c743-79cd-4ea9-afae-fe387d7a3852")
     (property "Reference" "#FLG03"
       (at 50.8 19 0)
       (effects
@@ -4394,10 +4394,10 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "f291ddaa-3096-44e7-9e01-38fb41abb13e"))
+      (uuid "47250507-92fc-40c9-9d6e-7f8c2676a02f"))
     (instances
       (project "joystick-zusatzplatine"
-        (path "/f04f8dee-3368-4b7b-ab88-73a8dba41fb5"
+        (path "/9fa9b9c5-8fb3-47f4-afba-046f0a7a7572"
           (reference "#FLG03")
           (unit 1)))))
   (symbol
@@ -4407,7 +4407,7 @@
     (in_bom no)
     (on_board yes)
     (dnp no)
-    (uuid "5dd176ce-b9d1-461d-82e4-c0f0a0c5acb7")
+    (uuid "47ed159a-ee8f-4236-8330-5375a78bb0ad")
     (property "Reference" "#PWR038"
       (at 50.8 22.86 0)
       (effects
@@ -4432,10 +4432,10 @@
           (size 1.27 1.27))
         hide))
     (pin "1"
-      (uuid "7f413f82-2353-410f-a6af-a5af54a32844"))
+      (uuid "4a60b237-1f99-4f4c-bd11-cfb1995b5a42"))
     (instances
       (project "joystick-zusatzplatine"
-        (path "/f04f8dee-3368-4b7b-ab88-73a8dba41fb5"
+        (path "/9fa9b9c5-8fb3-47f4-afba-046f0a7a7572"
           (reference "#PWR038")
           (unit 1)))))
   (text "Arcade Joystick - Retro-Zusatzplatine v0.2, steckt an J8 der Hauptplatine (kurze Kante), Kabel nach hinten.\n2x 74HC595 (DIP) -> 3x 74LVC07A (3,3 V, open drain, 5-V-fest) -> J2 Retro-Port.\nJ2: 1-16 Leitungen, 17 GND, 18 Host-5V, 19/20 Rückkanal (Teiler 10k/20k). Projekt: fambach.net/?p=10364"
@@ -4444,7 +4444,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "fb467184-c19a-4b71-a11f-af4738763e7d"))
+    (uuid "08f963e4-dd93-47fb-b415-aff6a46d5ec6"))
   (sheet_instances
     (path "/"
       (page "1"))))
