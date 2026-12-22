@@ -118,7 +118,7 @@ place('R41', 88, 17, 90)
 place('SW2', 85, 23, 0)
 place('SW3', 85, 30.5, 0)
 # --- analog: ADS1115 module flat on a 1x10 socket between RN1 and RN2, body towards the ESP (Stefan 22.12.) ---
-place('U11', 42.13, 37.5, 90)
+place('U11', (14.4 + 5 * 2.54 + 57.2 + 2 * 2.54) / 2, 37.5, 90)   # centred between RN1 and RN2 (Stefan 22.12.)
 place('J11', 94.0, 22.0, 0, at_pad='1')          # pins stick out over the right edge into the add-on board
 # --- middle: pull-ups, debounce, LED buffer ---------------------------------------------
 place('RN1', 14.4, 37.5, 0, at_pad='1')   # RN1, ADS, RN2 evenly spaced (Stefan 22.12.)   # above J2/J3, near the jumpers (Stefan 21.12.)
@@ -159,7 +159,8 @@ place('C31', 33.5, 31.5, 90)
 for i in range(6):
     jx, jy = pin_xy('JP%d' % (i + 1), '1')
     jy2 = pin_xy('JP%d' % (i + 1), '2')[1]
-    place('C%d' % (20 + i), 11 + i * 11 + 5.6, min(jy, jy2) - 5.0, 90)
+    y5 = pin_xy('J%d' % (i + 1), '5')[1]   # level with the button pin 5 (Stefan 22.12.)
+    place('C%d' % (20 + i), 11 + i * 11 + 5.6, y5 - 0.4, 0)
 # --- test points in the free spots, labelled on the silkscreen by their value ---
 for ref, x, y, rot in [('TP2', 49, 18.5, 0), ('TP3', 53.5, 18.5, 0), ('TP4', 4.8, 11.5, 0), ('TP5', 4.8, 16, 0),
                        ('TP6', 96.5, 11.5, 0), ('TP7', 4.8, 20.5, 0), ('TP8', 50, 9.5, 0), ('TP9', 50, 13.5, 0)]:

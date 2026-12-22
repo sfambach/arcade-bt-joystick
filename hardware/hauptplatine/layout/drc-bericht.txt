@@ -1,48 +1,48 @@
 ** Drc report for ../layout/joystick-hauptplatine.kicad_pcb **
-** Created on 2026-12-22 11:16:20 **
+** Created on 2026-12-22 11:20:41 **
 
 ** Found 13 DRC violations **
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; Severity: warning
-    @(147.4600 mm, 111.2000 mm): PCB Text 'GND' on F.Silkscreen
-    @(154.0600 mm, 111.0000 mm): Line on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; Severity: warning
     @(145.3600 mm, 109.5000 mm): PCB Text 'GND' on F.Silkscreen
     @(145.9600 mm, 108.0000 mm): Line on F.Silkscreen
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; Severity: warning
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
     @(147.4600 mm, 111.2000 mm): PCB Text 'GND' on F.Silkscreen
+    @(154.0600 mm, 111.0000 mm): Line on F.Silkscreen
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; Severity: warning
     @(145.3600 mm, 109.5000 mm): PCB Text 'GND' on F.Silkscreen
-[lib_footprint_mismatch]: Footprint 'ESP32-S3-WROOM-1' does not match copy in library 'RF_Module'.
+[silk_over_copper]: Silkscreen clipped by solder mask
     Local override; Severity: warning
-    @(168.0000 mm, 113.1000 mm): Footprint U1
-[lib_footprint_mismatch]: Footprint 'USB_C_Receptacle_HRO_TYPE-C-31-M-12' does not match copy in library 'Connector_USB'.
-    Local override; Severity: warning
-    @(138.0000 mm, 103.5750 mm): Footprint J12
-[lib_footprint_issues]: The current configuration does not include the library ''.
-    Local override; Severity: warning
-    @(166.5000 mm, 115.5600 mm): Footprint LOCH_U1
-[lib_footprint_issues]: The current configuration does not include the library ''.
-    Local override; Severity: warning
-    @(104.0000 mm, 104.0000 mm): Footprint H1
+    @(147.4600 mm, 111.2000 mm): PCB Text 'GND' on F.Silkscreen
 [lib_footprint_issues]: The current configuration does not include the library ''.
     Local override; Severity: warning
     @(104.0000 mm, 156.0000 mm): Footprint H3
+[lib_footprint_mismatch]: Footprint 'USB_C_Receptacle_HRO_TYPE-C-31-M-12' does not match copy in library 'Connector_USB'.
+    Local override; Severity: warning
+    @(138.0000 mm, 103.5750 mm): Footprint J12
+[lib_footprint_mismatch]: Footprint 'PinHeader_2x10_P2.54mm_Horizontal' does not match copy in library 'Connector_PinHeader_2.54mm'.
+    Local override; Severity: warning
+    @(194.0000 mm, 122.0000 mm): Footprint J11
 [lib_footprint_issues]: The current configuration does not include the library ''.
     Local override; Severity: warning
     @(196.0000 mm, 156.0000 mm): Footprint H4
+[lib_footprint_mismatch]: Footprint 'ESP32-S3-WROOM-1' does not match copy in library 'RF_Module'.
+    Local override; Severity: warning
+    @(168.0000 mm, 113.1000 mm): Footprint U1
 [lib_footprint_issues]: The current configuration does not include the library ''.
     Local override; Severity: warning
     @(112.0000 mm, 117.0650 mm): Footprint LOCH_U3
 [lib_footprint_issues]: The current configuration does not include the library ''.
     Local override; Severity: warning
     @(196.0000 mm, 104.0000 mm): Footprint H2
-[lib_footprint_mismatch]: Footprint 'PinHeader_2x10_P2.54mm_Horizontal' does not match copy in library 'Connector_PinHeader_2.54mm'.
+[lib_footprint_issues]: The current configuration does not include the library ''.
     Local override; Severity: warning
-    @(194.0000 mm, 122.0000 mm): Footprint J11
+    @(104.0000 mm, 104.0000 mm): Footprint H1
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(166.5000 mm, 115.5600 mm): Footprint LOCH_U1
 
 ** Found 0 unconnected pads **
 
