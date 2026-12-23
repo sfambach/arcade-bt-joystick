@@ -1,12 +1,12 @@
 %TF.GenerationSoftware,KiCad,Pcbnew,7.0.11+dfsg-1build4*%
-%TF.CreationDate,2026-12-22T11:20:45+00:00*%
+%TF.CreationDate,2026-12-23T12:14:49+00:00*%
 %TF.ProjectId,joystick-hauptplatine,6a6f7973-7469-4636-9b2d-686175707470,rev?*%
 %TF.SameCoordinates,Original*%
 %TF.FileFunction,Legend,Bot*%
 %TF.FilePolarity,Positive*%
 %FSLAX46Y46*%
 G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
-G04 Created by KiCad (PCBNEW 7.0.11+dfsg-1build4) date 2026-12-22 11:20:45*
+G04 Created by KiCad (PCBNEW 7.0.11+dfsg-1build4) date 2026-12-23 12:14:49*
 %MOMM*%
 %LPD*%
 G01*
@@ -7365,6 +7365,16 @@ X148050002Y-104974497D02*
 X148050002Y-105065925D01*
 X148050002Y-105065925D02*
 X148383335Y-105157354D01*
+%TO.C,SERIAL*%
+G36*
+X117950000Y-116450000D02*
+G01*
+X122950000Y-116450000D01*
+X122950000Y-111450000D01*
+X117950000Y-111450000D01*
+X117950000Y-116450000D01*
+G37*
+%TD*%
 %LPC*%
 D11*
 %TO.C,SW1*%
