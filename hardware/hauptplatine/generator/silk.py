@@ -186,7 +186,7 @@ for f in sorted(b.GetFootprints(), key=lambda f: f.GetReference()):
     fb = box(f)
     cx, cy = (fb[0] + fb[2]) / 2, (fb[1] + fb[3]) / 2
     best = None
-    for size, rot in ((0.8, 0), (0.8, 90)):
+    for size, rot in ((0.8, 0), (0.8, 90), (0.65, 0), (0.65, 90)):
         if best is not None and size < 0.8:
             break
         style(t, size)

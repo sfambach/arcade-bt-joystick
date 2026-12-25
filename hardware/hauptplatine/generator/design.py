@@ -165,9 +165,9 @@ BLOCKS = {
 
 PROJECT = 'joystick-hauptplatine'
 TITLE = 'Arcade Joystick (BLE + USB) - Hauptplatine'
-REV = '0.3'
+REV = '0.4'
 FLAGS = ['+5V', 'GND', '+3V3', 'VBUS', '+BATT']
-NOTE = ('Arcade Joystick (BLE + USB) - Hauptplatine v0.3, 100 x 60 mm. Konzept: hauptplatine-skizze.png (16.12.2026).\n'
+NOTE = ('Arcade Joystick (BLE + USB) - Hauptplatine v0.4, 100 x 60 mm. Konzept: hauptplatine-skizze.png (16.12.2026).\n'
         'Innerhalb eines Blocks sind Leitungen gezogen, zwischen den Blöcken verbinden gleichnamige Netze.\n'
         'Taster-Buchsen J1-J6: 1 GND, 2 +5V, 3 DIN, 4 DOUT, 5 Taster. JPn brücken, wenn Buchse n leer ist.\n'
         'J11 an der kurzen Kante: Stecker zur Retro-Zusatzplatine (595 + 7407), optional. Projekt: fambach.net/?p=10364')

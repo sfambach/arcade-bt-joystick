@@ -6,6 +6,19 @@ T=${TMPDIR:-/tmp}/main-pcb
 mkdir -p $T ../layout
 python3 mkpcb.py $T/unrouted.kicad_pcb
 python3 -c "import pcbnew;b=pcbnew.LoadBoard('$T/unrouted.kicad_pcb');pcbnew.ExportSpecctraDSN(b,'$T/route.dsn')"
+# Back copper is the ground plane: tracks there cost more, so the router keeps them short (Stefan 25.12.)
+python3 - $T/route.dsn ${BACK_COST:-0} <<'PY'
+import sys
+p, c = sys.argv[1], float(sys.argv[2])
+if c <= 0:
+    sys.exit()
+s = open(p).read()
+rules = ('    (autoroute_settings (fanout off) (autoroute on) (postroute on) (vias on) (via_costs 50)\n'
+         '      (layer_rule F.Cu (active on) (preferred_direction horizontal) (preferred_direction_trace_costs 1.0) (against_preferred_direction_trace_costs 1.2))\n'
+         '      (layer_rule B.Cu (active on) (preferred_direction vertical) (preferred_direction_trace_costs %.1f) (against_preferred_direction_trace_costs %.1f)))\n' % (c, c * 1.5))
+s = s.replace('    (boundary', rules + '    (boundary', 1)
+open(p, 'w').write(s)
+PY
 rm -f $T/route.ses
 (cd $T && timeout 1500 xvfb-run -a java -jar ${FREEROUTING:-/opt/tools/freerouting.jar} -de $T/route.dsn -do $T/route.ses -mp ${PASSES:-60} -mt ${OPT_THREADS:-0} 2>&1 | grep -E "completed|unrouted|incomplete" | tail -3)
 python3 finish.py $T/unrouted.kicad_pcb $T/route.ses ../layout/joystick-hauptplatine.kicad_pcb

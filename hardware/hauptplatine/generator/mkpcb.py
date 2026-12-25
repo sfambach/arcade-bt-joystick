@@ -108,14 +108,15 @@ for i, ref in enumerate(['R6', 'R7', 'C9']):
     place(ref, 20 + i * 3.5, 30.5, 90)
 place('J13', 4.5, 29.4, 90)   # left edge, room for the ADC above J1/J2 (Stefan 21.12.)
 # --- ESP support, right of the module -------------------------------------------------
-place('U10', 85, 9, 0)
-place('C40', 82, 13, 90)
-place('C41', 85, 13, 90)
-place('C42', 88, 13, 90)
-place('R40', 82, 17, 90)
-place('C43', 85, 17, 90)
-place('R41', 88, 17, 90)
-place('SW2', 85, 23, 0)
+place('U10', 85, 8.2, 0)
+# 3.5 mm grid, >= 1.5 mm between pads for hand soldering (Stefan 25.12.)
+place('C40', 81.5, 12.8, 90)
+place('C41', 85, 12.8, 90)
+place('C42', 88.5, 12.8, 90)
+place('R40', 81.5, 17.3, 90)
+place('C43', 85, 17.3, 90)
+place('R41', 88.5, 17.3, 90)
+place('SW2', 85, 23.2, 0)
 place('SW3', 85, 30.5, 0)
 # --- analog: ADS1115 module flat on a 1x10 socket between RN1 and RN2, body towards the ESP (Stefan 22.12.) ---
 place('U11', (14.4 + 5 * 2.54 + 57.2 + 2 * 2.54) / 2, 37.5, 90)   # centred between RN1 and RN2 (Stefan 22.12.)
@@ -125,10 +126,10 @@ place('RN1', 14.4, 37.5, 0, at_pad='1')   # RN1, ADS, RN2 evenly spaced (Stefan 
 place('RN2', 57.2 + 2 * 2.54, 37.5, 0, at_pad='1')   # above J6 (Stefan 21.12.)
 for i in range(6, 10):   # joystick debounce caps under RN2; button caps sit at their sockets (below)
     x, _ = pin_xy('RN%d' % (i // 5 + 1), str(i % 5 + 2))
-    place('C%d' % (20 + i), x, 34.0, 90)
-place('U4', 67, 29.6, 0)
-place('C10', 63, 29.6, 0)
-place('R8', 71.5, 29.6, 0)
+    place('C%d' % (20 + i), 65.9 + (i - 6) * 3.2, 33.6, 90)   # 3.2 mm grid, >= 1.5 mm between pads
+place('U4', 64.6, 29.0, 0)
+place('C10', 59.6, 29.0, 0)
+place('R8', 69.6, 29.0, 0)
 # --- sockets, front: pin 1 (GND) towards the front edge, all pins of one kind on one line ---
 SY = 48.5   # XH bodies (12.4 mm) clear of U4
 for i in range(7):
@@ -151,8 +152,8 @@ if pin_xy('J8', '1')[1] < pin_xy('J8', '5')[1]:
     place('J8', 88, SY + 0.5, 270)
 place('J9', 7.2, 37.0, 0)
 place('J10', 86.5, 37.6, 0)
-place('R9', 78.5, 30, 90)
-place('C30', 75.5, 29.6, 0)
+place('R9', 78.0, 29.0, 90)
+place('C30', 74.4, 29.0, 0)
 place('R10', 30, 31.5, 90)
 place('C31', 33.5, 31.5, 90)
 # Button debounce caps in the gap above each jumper, next to pin 5 (Stefan 21.12.)
@@ -160,10 +161,10 @@ for i in range(6):
     jx, jy = pin_xy('JP%d' % (i + 1), '1')
     jy2 = pin_xy('JP%d' % (i + 1), '2')[1]
     y5 = pin_xy('J%d' % (i + 1), '5')[1]   # level with the button pin 5 (Stefan 22.12.)
-    place('C%d' % (20 + i), 11 + i * 11 + 5.6, y5 - 0.4, 0)
+    place('C%d' % (20 + i), 11 + i * 11 + 5.6, y5 - 0.6, 0)
 # --- test points in the free spots, labelled on the silkscreen by their value ---
 for ref, x, y, rot in [('TP2', 49, 18.5, 0), ('TP3', 53.5, 18.5, 0), ('TP4', 4.8, 11.5, 0), ('TP5', 4.8, 16, 0),
-                       ('TP6', 96.5, 11.5, 0), ('TP7', 4.8, 20.5, 0), ('TP8', 50, 9.5, 0), ('TP9', 50, 13.5, 0)]:
+                       ('TP6', 96.5, 11.5, 0), ('TP7', 4.8, 20.5, 0), ('TP8', 50, 9.5, 0), ('TP9', 51, 14.2, 0)]:
     place(ref, x, y, rot)
 
 missing = set(P) - set(FPS)
