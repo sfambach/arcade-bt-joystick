@@ -82,7 +82,7 @@ part('U4', '74xGxx:74AHCT1G125', '74AHCT1G125', 'Package_TO_SOT_SMD:SOT-23-5', 2
 cap('C10', '100n', 210.82, 124.46, '+5V', 'GND')
 res('R8', '330R', 254.0, 134.62, 'LED_BUF', 'LED_D1', rot=90)
 
-# --- Button sockets J1..J6 (Tasterplatine v0.2: 1 +5V, 2 GND, 3 Taster, 4 DIN, 5 DOUT) ---
+# --- Button sockets J1..J6 (button board 0.4: 1 GND, 2 +5V, 3 DIN, 4 DOUT, 5 button) ---
 SX, SY = 241.3, 40.64
 for i in range(6):
     n = i + 1

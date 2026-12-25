@@ -8,7 +8,7 @@ Project page (German): https://www.fambach.net/?p=10364
 
 | Board | Folder | Revision | Size | Manufacturing data |
 |---|---|---|---|---|
-| Main board (ESP32-S3, IP5306 charger/boost, USB-C, 7 button sockets, test points) | `hardware/hauptplatine/` | 0.3 | 100 × 60 mm | `hardware/hauptplatine/fertigung/` |
+| Main board (ESP32-S3, IP5306 charger/boost, USB-C, 7 button sockets, optional ADS1115 analog inputs, test points) | `hardware/hauptplatine/` | 0.4 | 100 × 60 mm | `hardware/hauptplatine/fertigung/` |
 | Retro add-on board (2× 74HC595 → 3× 74LVC07A, 2×10 retro port) | `hardware/zusatzplatine/` | 0.2 | 35 × 60 mm | `hardware/zusatzplatine/fertigung/` |
 | Retro add-on board with CPLD (EPM3064A, or XC9572XL on the back), same connectors | `hardware/zusatzplatine-cpld/` | 0.3 | 35 × 60 mm | `hardware/zusatzplatine-cpld/fertigung/` |
 | RGB button board for "SJ@JX" arcade buttons (2× SK6812MINI) | `hardware/smd/` | 0.4 | round | `hardware/smd/fertigung/` |
