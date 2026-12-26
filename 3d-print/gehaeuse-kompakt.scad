@@ -1,0 +1,128 @@
+// Compact desk case for the arcade joystick (#10364), variant C "Kompakt-Pult".
+// Stick on the right, 6 buttons on the left in a finger arc, panel tilted about 10 deg,
+// large round front edge. Electronics (battery tray + main board + add-on board) at the rear left.
+// Two parts: top shell and bottom plate, joined with 4 M3 self-tapping screws.
+// Render one part with:  openscad -D 'part="top"' -o top.stl gehaeuse-kompakt.scad   (or "bottom")
+//
+// !!! ESTIMATED, check against your parts before printing:
+//     button_hole_d (button thread), stick_screw_dx / stick_screw_dy / stick_screw_d (stick mounting plate).
+
+part = "assembly";            // "top", "bottom" or "assembly"
+
+// ---- case ----
+w        = 215;               // width (X)
+d        = 130;               // depth (Y, +Y = rear)
+h_rear   = 82;                // height at the rear
+h_front  = 60;                // height at the front edge of the panel
+wall     = 3;
+r_rear   = 6;                 // rear top edge
+r_front  = 25;                // front top edge (wrist rest)
+r_ends   = 8;                 // all edges around the left and right ends
+
+// ---- controls (ESTIMATED values marked) ----
+button_hole_d  = 28;          // ESTIMATED: 30 mm arcade buttons, 28 mm hole. 24 mm buttons: 24
+// buttons in a finger arc for the left hand; middle column furthest back
+buttons = [[-18, 14], [-53, 22], [-87, 18], [-18, -22], [-53, -17], [-87, -18]];
+stick_x        = 52;
+stick_y        = 5;
+stick_hole_d   = 24;          // shaft + dust washer
+stick_screw_dx = 82;          // ESTIMATED: screw pattern of the stick mounting plate, X
+stick_screw_dy = 40;          // ESTIMATED: screw pattern of the stick mounting plate, Y
+stick_screw_d  = 5.5;         // ESTIMATED: M5 carriage/countersunk bolts from the top
+stick_csk_d    = 11;
+
+// ---- rear wall openings, from layout/joystick-hauptplatine.kicad_pcb v0.4 ----
+// board stack: tray 12.6 mm + 1.6 mm board on the 3 mm floor plate; main board left, add-on right
+tray_x    = -23;              // centre of the battery tray (139 x 66) in X
+tray_y    = d / 2 - wall - 1 - 33;
+usb_x     = tray_x - 29.5;    // J12, 38 mm from the left board edge
+power_x   = tray_x - 54.8;    // SW1, 12.7 mm from the left board edge
+retro_x   = tray_x + 50;      // add-on board, retro cable
+// ---- screws ----
+post_leg  = 15;               // triangular corner posts (print without supports)
+post_h    = 22;
+screw_in  = wall + 4.5;       // screw axis from the outer wall
+pilot_d   = 2.6;              // M3 self-tapping into PETG
+clear_d   = 3.4;
+csk_d     = 6.5;
+plate_t   = 3;
+gap       = 0.3;              // bottom plate play all round
+foot_d    = 12.5;
+
+$fn = 64;
+s   = (h_rear - h_front) / d;          // panel slope
+ang = atan(s);
+function z_at(y) = h_front + (y + d / 2) * s;
+
+// side profile in (y, z), drops 20 mm below the floor so the ends stay square at the bottom
+module profile(inset) {
+    k = sqrt(1 + s * s);
+    rr = max(r_rear - inset, 0.01);
+    rf = max(r_front - inset, 0.01);
+    y0 = -d / 2 + inset; y1 = d / 2 - inset;
+    hull() {
+        translate([y0, -20]) square([y1 - y0, 1]);
+        translate([y1 - rr, h_front + (y1 - rr + d / 2) * s - inset * k - rr * k]) circle(r = rr);
+        translate([y0 + rf, h_front + (y0 + rf + d / 2) * s - inset * k - rf * k]) circle(r = rf);
+    }
+}
+module rounded_body(off) {          // off = how far the surface lies inside the outer skin
+    core = r_ends;
+    minkowski() {
+        rotate([90, 0, 90]) linear_extrude(w - 2 * core, center = true) profile(core);
+        sphere(r = core - off, $fn = 24);
+    }
+}
+module top() {
+    difference() {
+        union() {
+            difference() {
+                intersection() { rounded_body(0); translate([-w, -d, 0]) cube([2 * w, 2 * d, 200]); }
+                rounded_body(wall);
+                translate([-w, -d, -50]) cube([2 * w, 2 * d, 50 + 0.01]);
+            }
+            // corner posts for the bottom plate screws, 45 deg face so they print standing on the rear wall
+            intersection() {
+                for (sx = [-1, 1], sy = [-1, 1])
+                    translate([sx * (w / 2 - wall), sy * (d / 2 - wall), wall])
+                        linear_extrude(post_h) polygon([[0, 0], [-sx * post_leg, 0], [0, -sy * post_leg]]);
+                rounded_body(0.5);
+            }
+        }
+        for (sx = [-1, 1], sy = [-1, 1])
+            translate([sx * (w / 2 - screw_in), sy * (d / 2 - screw_in), wall - 1]) cylinder(h = post_h, d = pilot_d);
+        // panel holes square to the panel
+        for (b = buttons) on_panel(b[0], b[1]) cylinder(h = 20, d = button_hole_d, center = true);
+        on_panel(stick_x, stick_y) cylinder(h = 20, d = stick_hole_d, center = true);
+        for (sx = [-1, 1], sy = [-1, 1]) on_panel(stick_x + sx * stick_screw_dx / 2, stick_y + sy * stick_screw_dy / 2) {
+            cylinder(h = 20, d = stick_screw_d, center = true);
+            translate([0, 0, -(stick_csk_d - stick_screw_d) / 2 + 0.01]) cylinder(h = (stick_csk_d - stick_screw_d) / 2 + 5, d1 = stick_screw_d, d2 = stick_csk_d + 10);
+        }
+        // rear wall: USB-C, on/off button SW1, retro cable
+        rear_cut(-usb_x, 19, 13, 7.5, 3);
+        rear_cut(-power_x, 21, 7, 7, 1.5);
+        rear_cut(-retro_x, 22, 26, 12, 6);
+    }
+}
+module on_panel(x, y) translate([x, y, z_at(y)]) rotate([ang, 0, 0]) children();
+module rear_cut(xr, z, cw, ch, r)   // xr as seen from behind
+    translate([-xr, d / 2, z]) rotate([90, 0, 0])
+        linear_extrude(4 * wall, center = true)
+            hull() for (i = [-1, 1], j = [-1, 1]) translate([i * (cw / 2 - r), j * (ch / 2 - r)]) circle(r = r - 0.001);
+module bottom() {
+    difference() {
+        linear_extrude(plate_t) offset(r = r_ends - wall - gap) square([w - 2 * (r_ends - gap), d - 2 * (r_ends - gap)], center = true);
+        for (sx = [-1, 1], sy = [-1, 1]) translate([sx * (w / 2 - screw_in), sy * (d / 2 - screw_in), 0]) countersink();
+        // battery tray (akkurahmen.scad, not mirrored): 2 screws under the add-on board end
+        for (dy = [-18, 18]) translate([tray_x + 69.5 - 2 - 17.5, tray_y + dy, 0]) countersink();
+        for (sx = [-1, 1], sy = [-1, 1]) translate([sx * (w / 2 - 25), sy * (d / 2 - 18), -0.01]) cylinder(h = 1, d = foot_d);
+    }
+}
+module countersink() {
+    translate([0, 0, -1]) cylinder(h = plate_t + 2, d = clear_d);
+    translate([0, 0, -0.01]) cylinder(h = (csk_d - clear_d) / 2, d1 = csk_d, d2 = clear_d);
+}
+
+if (part == "top") top();
+else if (part == "bottom") bottom();
+else { color("#4a7c59") top(); color("#5c6166") bottom(); }

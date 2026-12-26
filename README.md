@@ -42,7 +42,7 @@ The design notes in the sub-folder READMEs are kept in German.
 ## Folders
 
 - `hardware/` – schematics, layouts, generators, manufacturing data
-- `3d-print/` – battery tray / board mount (OpenSCAD + STL)
+- `3d-print/` – printable case "Kompakt-Pult" (top shell + bottom plate) and battery tray / board mount (OpenSCAD + STL/3MF)
 - `firmware/` – ESP32-S3 firmware: USB + Bluetooth LE gamepad, RGB button lights, retro port, Wi-Fi OTA (PlatformIO)
 - `test/` – step-by-step bring-up tests for the main and add-on board
 - `cpld/` – logic for the CPLD add-on board (EPM3064A or XC9572XL)
