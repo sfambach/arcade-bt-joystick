@@ -1,6 +1,6 @@
 // Compact desk case for the arcade joystick (#10364), variant C "Kompakt-Pult".
-// Stick on the right, 6 buttons on the left in a finger arc, panel tilted about 10 deg,
-// large round front edge. Electronics (battery tray + main board + add-on board) at the rear left.
+// Stick on the right, 6 buttons on the left in a finger arc. Flat top printed upside down
+// (default) or a panel tilted about 10 deg with a large round front edge (top_style = "slope"). Electronics (battery tray + main board + add-on board) at the rear left.
 // Two parts: top shell and bottom plate, joined with 4 M3 self-tapping screws.
 // Render one part with:  openscad -D 'part="top"' -o top.stl gehaeuse-kompakt.scad   (or "bottom")
 //
@@ -11,8 +11,12 @@ part = "assembly";            // "top", "bottom" or "assembly"
 // ---- case ----
 w        = 190;               // width (X)
 d        = 130;               // depth (Y, +Y = rear)
-h_rear   = 87;                // height at the rear
-h_front  = 65;                // height at the front edge of the panel
+top_style = "flat";          // "flat" (Stefan 28.12.: easier to print, upside down on the panel) or "slope"
+h_flat   = 80;                // flat top: height everywhere (deepest button 50 + electronics 27 + panel)
+h_rear   = top_style == "flat" ? h_flat : 87;   // sloped top: height at the rear
+h_front  = top_style == "flat" ? h_flat : 65;   // sloped top: height at the front edge of the panel
+chamfer  = 2;                 // flat top: 45 deg chamfer on all top edges (prints on the bed without droop)
+front_chamfer = 12;           // flat top: 45 deg wrist chamfer along the front top edge
 // why: the longest button reaches button_depth below the panel top; the back row sits over the
 // electronics (top about 27 mm above the case bottom), so the case is this high
 wall     = 3;
@@ -85,7 +89,21 @@ module profile(inset) {
         translate([y0 + rf, h_front + (y0 + rf + d / 2) * s - inset * k - rf * k]) circle(r = rf);
     }
 }
+module plan(off) offset(r = r_ends - off) square([w - 2 * r_ends, d - 2 * r_ends], center = true);
+module flat_body(off) {
+    hh = h_flat - off;
+    difference() {
+        hull() {
+            translate([0, 0, -1]) linear_extrude(hh - chamfer + 1) plan(off);
+            linear_extrude(hh) offset(delta = -chamfer) plan(off);
+        }
+        translate([0, -d / 2 + off, hh - front_chamfer]) rotate([45, 0, 0]) translate([-w, -100, 0]) cube([2 * w, 200, 100]);
+    }
+}
 module rounded_body(off) {          // off = how far the surface lies inside the outer skin
+    if (top_style == "flat") flat_body(off); else sloped_body(off);
+}
+module sloped_body(off) {
     core = r_ends;
     minkowski() {
         rotate([90, 0, 90]) linear_extrude(w - 2 * core, center = true) profile(core);
@@ -106,7 +124,7 @@ module top() {
                     cube([stick_plate[0] + 4, stick_plate[1] + 4, stick_pad_t + 0.5]);
                 rounded_body(0.5);
             }
-            // corner posts for the bottom plate screws, 45 deg face so they print standing on the rear wall
+            // corner posts for the bottom plate screws, 45 deg face so they also print standing on the rear wall
             intersection() {
                 for (sx = [-1, 1], sy = [-1, 1])
                     translate([sx * (w / 2 - wall), sy * (d / 2 - wall), wall])
