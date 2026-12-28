@@ -58,7 +58,8 @@ power_x   = tray_x - 54.8;    // SW1, 12.7 mm from the left board edge
 retro_x   = tray_x + 50;      // add-on board, retro cable
 // ---- screws ----
 post_leg  = 15;               // triangular corner posts (print without supports)
-post_h    = 22;
+post_h    = h_rear;          // corner posts filled up to the panel (Stefan)
+screw_len = 20;               // pilot hole depth
 screw_in  = wall + 4.5;       // screw axis from the outer wall
 pilot_d   = 2.6;              // M3 self-tapping into PETG
 clear_d   = 3.4;
@@ -114,7 +115,7 @@ module top() {
             }
         }
         for (sx = [-1, 1], sy = [-1, 1])
-            translate([sx * (w / 2 - screw_in), sy * (d / 2 - screw_in), wall - 1]) cylinder(h = post_h, d = pilot_d);
+            translate([sx * (w / 2 - screw_in), sy * (d / 2 - screw_in), wall - 1]) cylinder(h = screw_len + 1, d = pilot_d);
         // panel holes square to the panel
         for (b = buttons) on_panel(b[0], b[1]) cylinder(h = 20, d = button_hole_d, center = true);
         on_panel(stick_x, stick_y) cylinder(h = 20, d = stick_hole_d, center = true);
