@@ -9,7 +9,7 @@
 part = "assembly";            // "top", "bottom" or "assembly"
 
 // ---- case ----
-w        = 215;               // width (X)
+w        = 190;               // width (X)
 d        = 130;               // depth (Y, +Y = rear)
 h_rear   = 87;                // height at the rear
 h_front  = 65;                // height at the front edge of the panel
@@ -31,8 +31,8 @@ button_depth   = 50;          // "mittel": 37 mm (Stefan) + RGB board, XH plug a
                               // "gross" (60 mm) only fits with h_rear = 95, h_front = 73
 // buttons in a finger arc for the left hand; middle column furthest back
 // (front row a little forward so the deepest buttons clear the front edge of the electronics)
-buttons = [[-18, 14], [-53, 22], [-87, 18], [-18, -27], [-53, -22], [-87, -25]];
-stick_x        = 52;
+buttons = [[-4, 14], [-39, 22], [-73, 18], [-4, -27], [-39, -22], [-73, -25]];   // 15 mm wall room for the button nuts
+stick_x        = 48.5;          // plate (65 wide) right next to the buttons
 stick_y        = 5;
 stick_hole_d   = 24;          // shaft + dust washer
 // stick mounting plate 65 x 97 mm, turned upright (long side front to back), screwed from below.
@@ -51,7 +51,7 @@ stick_depth    = 43;
 
 // ---- rear wall openings, from layout/joystick-hauptplatine.kicad_pcb v0.4 ----
 // board stack: tray 12.6 mm + 1.6 mm board on the 3 mm floor plate; main board left, add-on right
-tray_x    = -23;              // centre of the battery tray (139 x 66) in X
+tray_x    = 0;                // centre of the battery tray (139 x 66) in X, clear of the corner posts
 tray_y    = d / 2 - wall - 1 - 33;
 usb_x     = tray_x - 29.5;    // J12, 38 mm from the left board edge
 power_x   = tray_x - 54.8;    // SW1, 12.7 mm from the left board edge
