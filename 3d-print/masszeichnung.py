@@ -109,7 +109,7 @@ for x,w,h,t in ((-29.5,10,4,'USB-C'),(-54.8,7,4,'Ein/Aus'),(50,22,7,'Retro-Kabel
 dim((-W/2,0),(W/2,0),-10,'190',BX,BY); dim((W/2,0),(W/2,H),10,'72',BX,BY,True)
 title('Ansicht von hinten',BX,BY+H+12)
 # ---- Schriftfeld rechts unten (an DIN EN ISO 7200 angelehnt)
-SX0,SY0=W/2+40+D+40+W-230,-D-95
+BW=290; SX0,SY0=W/2+40+D+40+W-BW,-D-55
 SF=[('Benennung','Gehäuse C «Kompakt-Pult», Variante Akku vorn'),
     ('Projekt','Arcade Bluetooth Joystick (#10364) · fambach.net'),
     ('Teile','Oberteil + Bodenplatte 3 mm'),
@@ -122,14 +122,20 @@ SF=[('Benennung','Gehäuse C «Kompakt-Pult», Variante Akku vorn'),
     ('Lizenz','CERN-OHL-S-2.0'),
     ('Zeichner','S. Fambach / Claude')]
 RH=8.5
-rect(0,0,230,RH*len(SF),SX0,SY0,color='k',lw=1.4)
+rect(0,0,BW,RH*len(SF),SX0,SY0,color='k',lw=1.4)
 for i,(k,v) in enumerate(SF):
     y=SY0+RH*len(SF)-RH*(i+1)
-    ax.plot([SX0,SX0+230],[y,y],color='k',lw=0.6)
+    ax.plot([SX0,SX0+BW],[y,y],color='k',lw=0.6)
     ax.text(SX0+2,y+RH/2,k,fontsize=7,va='center',color='0.3'); ax.text(SX0+42,y+RH/2,v,fontsize=8,va='center',weight='bold' if i==0 else 'normal')
 ax.plot([SX0+40,SX0+40],[SY0,SY0+RH*len(SF)],color='k',lw=0.6)
-ax.text(-W/2-40-D,-D-65,'Hinweise: Platinen unter den Tastern (wie im Holzgehäuse), Akku 606090 hochkant an der Vorderwand, Buchsen hinten.\n'
- 'Höhe 72 = Platinen 19 + Luft 3 + Taster 50. Joystick-Platte hochkant, oben aufliegend, reicht vorn über den Akku;\n'
- 'Schrauben von unten (Raster 39,5 × 84,5). Gestrichelt = innen.',fontsize=9,va='top')
-ax.set_xlim(-W/2-60-D,W/2+40+D+40+W+20); ax.set_ylim(-D-100,H+40+D+30)
+NOTE=('Platinen unter den Tastern (wie im Holzgehäuse), Akku 606090 hochkant an\n'
+ 'der Vorderwand, Buchsen hinten. Höhe 72 = Platinen 19 + Luft 3 + Taster 50.\n'
+ 'Joystick-Platte hochkant, liegt oben auf und reicht vorn über den Akku;\n'
+ 'Schrauben von unten (Raster 39,5 × 84,5). Gestrichelt = innen.')
+NH=40; ny=SY0+RH*len(SF)
+rect(0,0,BW,NH,SX0,ny,color='k',lw=1.4)
+ax.text(SX0+2,ny+NH-4,'Hinweise',fontsize=7,va='top',color='0.3')
+ax.text(SX0+42,ny+NH-3,NOTE,fontsize=7,va='top',linespacing=1.3)
+ax.plot([SX0+40,SX0+40],[ny,ny+NH],color='k',lw=0.6)
+ax.set_xlim(-W/2-60-D,W/2+40+D+40+W+20); ax.set_ylim(-D-60,H+40+D+30)
 plt.savefig(__import__('sys').argv[1] if len(__import__('sys').argv)>1 else 'masszeichnung-gehaeuse-kompakt.png',dpi=110,bbox_inches='tight')
