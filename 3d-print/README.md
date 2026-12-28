@@ -7,7 +7,7 @@
 - Elektronik hinten links: Akkurahmen (unten) **nicht gespiegelt**, Hauptplatine links, Zusatzplatine rechts zum Joystick hin.
 - Rückwand nach Platine v0.4: USB-C J12 (38 mm vom linken Platinenrand), Ein/Aus SW1 (12,7 mm), Langloch für das Retro-Kabel hinter der Zusatzplatine.
 - Maße von Stefan (28.12.2026), Parameter oben im Skript:
-  - Joystick-Platte 65 × 97 mm **hochkant**, von unten geschraubt: 4× M4-Blechschraube in Sacklöcher Ø 3,3 (Raster 44 × 84,5 mm, Mitte der Langlöcher). Das Bedienfeld ist unter der Platte auf 5 mm verstärkt, oben bleibt es geschlossen. Unter der Platte sind 43 mm Platz für den Joystick und sein Kabel.
+  - Joystick-Platte 65 × 97 mm **hochkant**, von unten geschraubt: 4× M4-Blechschraube in Sacklöcher Ø 3,3, Raster 39,5 × 84,5 mm wie bei Standard-Arcadegehäusen (die Langlöcher passen). Alternativ `stick_mount = "carriage"`: quadratische Löcher 4,2 mm für M4-Schlossschrauben von oben, Mutter unten. Das Bedienfeld ist unter der Platte auf 5 mm verstärkt, oben bleibt es geschlossen. Unter der Platte sind 43 mm Platz für den Joystick und sein Kabel.
   - Taster `button_type`: `"mittel"` (klarer Schraubtaster mit RGB-Platine, Standard) und `"gross"` (Mikroschalter) Loch 28 mm; `"klein"` (Snap-in) Loch 30 mm, das Bedienfeld wird dann von innen auf 2 mm ausgedünnt.
 - Verschraubung: 4× M3-Blechschraube (bzw. Spanplattenschraube 3 × 12) von unten durch die Bodenplatte in dreieckige Eckpfosten. Akkurahmen mit 2× M3-Senkkopf von unten durch die Bodenplatte, Mutter oben. Vier Mulden Ø 12,5 mm für Gummifüße.
 - Druck (PETG oder PLA, 0,2 mm, 3 Wände, 20 % Infill):

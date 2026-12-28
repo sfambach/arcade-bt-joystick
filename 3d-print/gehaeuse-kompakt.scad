@@ -35,11 +35,16 @@ stick_x        = 52;
 stick_y        = 5;
 stick_hole_d   = 24;          // shaft + dust washer
 // stick mounting plate 65 x 97 mm, turned upright (long side front to back), screwed from below.
-// Slotted holes, centres 44 x 84.5 mm. The stick needs 43 mm below the plate to move.
+// Slotted holes; screw centres 39.5 x 84.5 mm as in standard arcade cases (square holes for
+// M4 carriage bolts, 80.5/88.5 x 35/44 inside/outside), the slots of Stefan's stick cover it.
+// The stick needs 43 mm below the plate to move.
 stick_plate    = [65, 97];
-stick_screw_dx = 44;
+stick_screw_dx = 39.5;
 stick_screw_dy = 84.5;
-stick_pilot_d  = 3.3;         // M4 self-tapping from below, blind (top stays closed)
+stick_mount    = "below";     // "below": M4 self-tapping from below into blind holes, top stays closed
+                              // "carriage": square 4.2 mm holes through, M4 carriage bolts from the top, nuts below
+stick_pilot_d  = 3.3;
+stick_square   = 4.2;
 stick_pad_t    = 2;           // panel thickened to wall + stick_pad_t under the plate for the screws
 stick_depth    = 43;
 
@@ -113,7 +118,8 @@ module top() {
         for (b = buttons) on_panel(b[0], b[1]) cylinder(h = 20, d = button_hole_d, center = true);
         on_panel(stick_x, stick_y) cylinder(h = 20, d = stick_hole_d, center = true);
         for (sx = [-1, 1], sy = [-1, 1]) on_panel(stick_x + sx * stick_screw_dx / 2, stick_y + sy * stick_screw_dy / 2)
-            translate([0, 0, -wall - stick_pad_t - 1]) cylinder(h = wall + stick_pad_t, d = stick_pilot_d);
+            if (stick_mount == "carriage") cube([stick_square, stick_square, 30], center = true);
+            else translate([0, 0, -wall - stick_pad_t - 1]) cylinder(h = wall + stick_pad_t, d = stick_pilot_d);
         // snap-in buttons need a panel of at most 2 mm
         if (button_type == "klein" && wall > 2)
             for (b = buttons) on_panel(b[0], b[1]) translate([0, 0, -wall - 1]) cylinder(h = wall - 2 + 1, d = 36);
