@@ -11,8 +11,8 @@ part = "assembly";            // "top", "bottom" or "assembly"
 // ---- case ----
 w        = 215;               // width (X)
 d        = 130;               // depth (Y, +Y = rear)
-h_rear   = 95;                // height at the rear
-h_front  = 73;                // height at the front edge of the panel
+h_rear   = 87;                // height at the rear
+h_front  = 65;                // height at the front edge of the panel
 // why: the longest button reaches button_depth below the panel top; the back row sits over the
 // electronics (top about 27 mm above the case bottom), so the case is this high
 wall     = 3;
@@ -27,7 +27,8 @@ r_ends   = 8;                 // all edges around the left and right ends
 //   "klein"  snap-in button without thread: hole 30, panel at most 2 mm (thinned from inside)
 button_type    = "mittel";
 button_hole_d  = button_type == "klein" ? 30 : 28;
-button_depth   = 60;          // deepest button (gross), panel top to the bottom of its contacts
+button_depth   = 50;          // "mittel": 37 mm (Stefan) + RGB board, XH plug and cable bend.
+                              // "gross" (60 mm) only fits with h_rear = 95, h_front = 73
 // buttons in a finger arc for the left hand; middle column furthest back
 // (front row a little forward so the deepest buttons clear the front edge of the electronics)
 buttons = [[-18, 14], [-53, 22], [-87, 18], [-18, -27], [-53, -22], [-87, -25]];
