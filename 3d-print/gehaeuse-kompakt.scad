@@ -10,9 +10,11 @@ part = "assembly";            // "top", "bottom" or "assembly"
 
 // ---- case ----
 w        = 190;               // width (X)
-d        = 130;               // depth (Y, +Y = rear)
+layout   = "behind";          // "behind": electronics behind the controls, 190 x 190 x 55 (Stefan 28.12.)
+                              // "stacked": electronics under the buttons, 190 x 130 x 80 (kept as a variation)
+d        = layout == "stacked" ? 130 : 190;               // depth (Y, +Y = rear): controls in front, electronics behind them (Stefan 28.12.)
 top_style = "flat";          // "flat" (Stefan 28.12.: easier to print, upside down on the panel) or "slope"
-h_flat   = 80;                // flat top: height everywhere (deepest button 50 + electronics 27 + panel)
+h_flat   = layout == "stacked" ? 80 : 55;                // flat top: 50 mm inside like Stefan's case (button 50, stick 43 + pad), nothing under the controls
 h_rear   = top_style == "flat" ? h_flat : 87;   // sloped top: height at the rear
 h_front  = top_style == "flat" ? h_flat : 65;   // sloped top: height at the front edge of the panel
 chamfer  = 2;                 // flat top: 45 deg chamfer on all top edges (prints on the bed without droop)
@@ -35,9 +37,10 @@ button_depth   = 50;          // "mittel": 37 mm (Stefan) + RGB board, XH plug a
                               // "gross" (60 mm) only fits with h_rear = 95, h_front = 73
 // buttons in a finger arc for the left hand; middle column furthest back
 // (front row a little forward so the deepest buttons clear the front edge of the electronics)
-buttons = [[-4, 14], [-39, 22], [-73, 18], [-4, -27], [-39, -22], [-73, -25]];   // 15 mm wall room for the button nuts
+ctrl_dy = layout == "stacked" ? 0 : -30;               // controls moved to the front, electronics tray behind them
+buttons = [for (b = [[-4, 14], [-39, 22], [-73, 18], [-4, -27], [-39, -22], [-73, -25]]) [b[0], b[1] + ctrl_dy]];   // 15 mm wall room for the button nuts
 stick_x        = 48.5;          // plate (65 wide) right next to the buttons
-stick_y        = 5;
+stick_y        = 5 + ctrl_dy;
 stick_hole_d   = 24;          // shaft + dust washer
 // stick mounting plate 65 x 97 mm, turned upright (long side front to back), screwed from below.
 // Slotted holes; screw centres 39.5 x 84.5 mm as in standard arcade cases (square holes for

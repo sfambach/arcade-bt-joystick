@@ -2,7 +2,7 @@
 
 ## Gehäuse Variante C «Kompakt-Pult» (Entwurf, ungedruckt)
 - `gehaeuse-kompakt.scad` → `gehaeuse-kompakt-oberteil.stl/.3mf` + `gehaeuse-kompakt-boden.stl/.3mf`. Bild: `gehaeuse-kompakt.png`.
-- 190 × 130 × 80 mm mit **flacher Oberseite** (Stefan 28.12.: leichter zu drucken), 45°-Fase 12 mm vorn als Handballenkante, 2-mm-Fase an allen oberen Kanten. Die Höhe ergibt sich aus dem mittleren Taster (37 mm ab Auflage + RGB-Platine, Stecker, Kabel ≈ 50 mm) über der Elektronik (≈ 27 mm) und dem Joystick (43 mm). Die schräge Variante (87/65 mm, 10°, Rundung R25) gibt es weiter mit `top_style = "slope"`.
+- 190 × 190 × 55 mm mit **flacher Oberseite** (Stefan 28.12.): innen 50 mm wie Stefans Fertig- und Holzgehäuse. Taster (50 mm) und Joystick (43 mm + Polster) vorn, Akkurahmen mit Platinen dahinter, nichts liegt unter den Bedienelementen. 45°-Fase 12 mm vorn als Handballenkante, 2-mm-Fasen oben. Variation `layout = "stacked"`: Elektronik unter den Tastern, 190 × 130 × 80 mm. Schräge Oberseite (87/65 mm) mit `top_style = "slope"`.
 - Rechtshänder-Anordnung: Joystick rechts, 6 Taster links im Fingerbogen (mittlere Spalte am weitesten hinten).
 - Elektronik hinten mittig: Akkurahmen (unten) **nicht gespiegelt**, Hauptplatine links, Zusatzplatine rechts zum Joystick hin.
 - Rückwand nach Platine v0.4: USB-C J12 (38 mm vom linken Platinenrand), Ein/Aus SW1 (12,7 mm), Langloch für das Retro-Kabel hinter der Zusatzplatine.
