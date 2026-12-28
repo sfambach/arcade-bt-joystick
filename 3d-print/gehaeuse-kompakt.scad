@@ -10,15 +10,17 @@ part = "assembly";            // "top", "bottom" or "assembly"
 
 // ---- case ----
 w        = 190;               // width (X)
-layout   = "behind";          // "behind": electronics behind the controls, 190 x 190 x 55 (Stefan 28.12.)
+layout   = "battery_front";   // "battery_front": boards under the buttons, battery 606090 upright at the front wall,
+                              //   190 x 110 x 72 (Stefan 28.12., drawing masszeichnung-gehaeuse-kompakt.png)
+                              // "behind": electronics behind the controls, 190 x 190 x 55
                               // "stacked": electronics under the buttons, 190 x 130 x 80 (kept as a variation)
-d        = layout == "stacked" ? 130 : 190;               // depth (Y, +Y = rear): controls in front, electronics behind them (Stefan 28.12.)
+d        = layout == "stacked" ? 130 : layout == "battery_front" ? 110 : 190;               // depth (Y, +Y = rear): controls in front, electronics behind them (Stefan 28.12.)
 top_style = "flat";          // "flat" (Stefan 28.12.: easier to print, upside down on the panel) or "slope"
-h_flat   = layout == "stacked" ? 80 : 55;                // flat top: 50 mm inside like Stefan's case (button 50, stick 43 + pad), nothing under the controls
+h_flat   = layout == "stacked" ? 80 : layout == "battery_front" ? 72 : 55;                // flat top: 50 mm inside like Stefan's case (button 50, stick 43 + pad), nothing under the controls
 h_rear   = top_style == "flat" ? h_flat : 87;   // sloped top: height at the rear
 h_front  = top_style == "flat" ? h_flat : 65;   // sloped top: height at the front edge of the panel
 chamfer  = 2;                 // flat top: 45 deg chamfer on all top edges (prints on the bed without droop)
-front_chamfer = 12;           // flat top: 45 deg wrist chamfer along the front top edge
+front_chamfer = layout == "battery_front" ? 8 : 12;           // flat top: 45 deg wrist chamfer along the front top edge
 // why: the longest button reaches button_depth below the panel top; the back row sits over the
 // electronics (top about 27 mm above the case bottom), so the case is this high
 wall     = 3;
@@ -37,8 +39,9 @@ button_depth   = 50;          // "mittel": 37 mm (Stefan) + RGB board, XH plug a
                               // "gross" (60 mm) only fits with h_rear = 95, h_front = 73
 // buttons in a finger arc for the left hand; middle column furthest back
 // (front row a little forward so the deepest buttons clear the front edge of the electronics)
-ctrl_dy = layout == "stacked" ? 0 : -30;               // controls moved to the front, electronics tray behind them
-buttons = [for (b = [[-4, 14], [-39, 22], [-73, 18], [-4, -27], [-39, -22], [-73, -25]]) [b[0], b[1] + ctrl_dy]];   // 15 mm wall room for the button nuts
+ctrl_dy = layout == "stacked" ? 0 : layout == "battery_front" ? -3.5 : -30;
+btn_dy  = layout == "battery_front" ? 4 : 0;   // buttons a bit further back: clear of the battery rail               // controls moved to the front, electronics tray behind them
+buttons = [for (b = [[-4, 14], [-39, 22], [-73, 18], [-4, -27], [-39, -22], [-73, -25]]) [b[0], b[1] + ctrl_dy + btn_dy]];   // 15 mm wall room for the button nuts
 stick_x        = 48.5;          // plate (65 wide) right next to the buttons
 stick_y        = 5 + ctrl_dy;
 stick_hole_d   = 24;          // shaft + dust washer
@@ -63,6 +66,8 @@ tray_y    = d / 2 - wall - 1 - 33;
 usb_x     = tray_x - 29.5;    // J12, 38 mm from the left board edge
 power_x   = tray_x - 54.8;    // SW1, 12.7 mm from the left board edge
 retro_x   = tray_x + 50;      // add-on board, retro cable
+elec_dz   = layout == "battery_front" ? -8 : 0;   // no battery under the boards: board frame 8 mm lower
+bat       = [90, 6.5, 60];    // battery 606090 standing at the front wall (battery_front)
 // ---- screws ----
 post_leg  = 15;               // triangular corner posts (print without supports)
 post_h    = h_rear;          // corner posts filled up to the panel (Stefan)
@@ -147,9 +152,9 @@ module top() {
         if (button_type == "klein" && wall > 2)
             for (b = buttons) on_panel(b[0], b[1]) translate([0, 0, -wall - 1]) cylinder(h = wall - 2 + 1, d = 36);
         // rear wall: USB-C, on/off button SW1, retro cable
-        rear_cut(-usb_x, 19, 13, 7.5, 3);
-        rear_cut(-power_x, 21, 7, 7, 1.5);
-        rear_cut(-retro_x, 22, 26, 12, 6);
+        rear_cut(-usb_x, 19 + elec_dz, 13, 7.5, 3);
+        rear_cut(-power_x, 21 + elec_dz, 7, 7, 1.5);
+        rear_cut(-retro_x, 22 + elec_dz, 26, 12, 6);
     }
 }
 module on_panel(x, y) translate([x, y, z_at(y)]) rotate([ang, 0, 0]) children();
@@ -158,6 +163,7 @@ module rear_cut(xr, z, cw, ch, r)   // xr as seen from behind
         linear_extrude(4 * wall, center = true)
             hull() for (i = [-1, 1], j = [-1, 1]) translate([i * (cw / 2 - r), j * (ch / 2 - r)]) circle(r = r - 0.001);
 module bottom() {
+    if (layout == "battery_front") battery_holder();
     difference() {
         linear_extrude(plate_t) offset(r = r_ends - wall - gap) square([w - 2 * (r_ends - gap), d - 2 * (r_ends - gap)], center = true);
         for (sx = [-1, 1], sy = [-1, 1]) translate([sx * (w / 2 - screw_in), sy * (d / 2 - screw_in), 0]) countersink();
@@ -165,6 +171,11 @@ module bottom() {
         for (dy = [-18, 18]) translate([tray_x + 69.5 - 2 - 17.5, tray_y + dy, 0]) countersink();
         for (sx = [-1, 1], sy = [-1, 1]) translate([sx * (w / 2 - 25), sy * (d / 2 - 18), -0.01]) cylinder(h = 1, d = foot_d);
     }
+}
+module battery_holder() {           // rail + end stops, battery between rail and front wall
+    y0 = -d / 2 + wall + gap;
+    translate([-bat[0] / 2 - 1, y0 + bat[1], plate_t]) cube([bat[0] + 2, 2, 12]);
+    for (sx = [-1, 1]) translate([sx * (bat[0] / 2 + 1) - 1, y0, plate_t]) cube([2, bat[1] + 2, 12]);
 }
 module countersink() {
     translate([0, 0, -1]) cylinder(h = plate_t + 2, d = clear_d);
