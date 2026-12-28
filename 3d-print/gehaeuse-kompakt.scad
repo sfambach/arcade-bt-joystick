@@ -4,32 +4,44 @@
 // Two parts: top shell and bottom plate, joined with 4 M3 self-tapping screws.
 // Render one part with:  openscad -D 'part="top"' -o top.stl gehaeuse-kompakt.scad   (or "bottom")
 //
-// !!! ESTIMATED, check against your parts before printing:
-//     button_hole_d (button thread), stick_screw_dx / stick_screw_dy / stick_screw_d (stick mounting plate).
+// Sizes measured by Stefan on 2026-12-28 (stick plate, three button types).
 
 part = "assembly";            // "top", "bottom" or "assembly"
 
 // ---- case ----
 w        = 215;               // width (X)
 d        = 130;               // depth (Y, +Y = rear)
-h_rear   = 82;                // height at the rear
-h_front  = 60;                // height at the front edge of the panel
+h_rear   = 95;                // height at the rear
+h_front  = 73;                // height at the front edge of the panel
+// why: the longest button reaches button_depth below the panel top; the back row sits over the
+// electronics (top about 27 mm above the case bottom), so the case is this high
 wall     = 3;
 r_rear   = 6;                 // rear top edge
 r_front  = 25;                // front top edge (wrist rest)
 r_ends   = 8;                 // all edges around the left and right ends
 
-// ---- controls (ESTIMATED values marked) ----
-button_hole_d  = 28;          // ESTIMATED: 30 mm arcade buttons, 28 mm hole. 24 mm buttons: 24
+// ---- controls ----
+// button types (Stefan 2026-12-28):
+//   "mittel" clear screw button with the RGB board (start with this one): hole 28, panel up to 26 mm
+//   "gross"  screw button with microswitch: hole 28, 60 mm deep from the panel top, panel up to 26 mm
+//   "klein"  snap-in button without thread: hole 30, panel at most 2 mm (thinned from inside)
+button_type    = "mittel";
+button_hole_d  = button_type == "klein" ? 30 : 28;
+button_depth   = 60;          // deepest button (gross), panel top to the bottom of its contacts
 // buttons in a finger arc for the left hand; middle column furthest back
-buttons = [[-18, 14], [-53, 22], [-87, 18], [-18, -22], [-53, -17], [-87, -18]];
+// (front row a little forward so the deepest buttons clear the front edge of the electronics)
+buttons = [[-18, 14], [-53, 22], [-87, 18], [-18, -27], [-53, -22], [-87, -25]];
 stick_x        = 52;
 stick_y        = 5;
 stick_hole_d   = 24;          // shaft + dust washer
-stick_screw_dx = 82;          // ESTIMATED: screw pattern of the stick mounting plate, X
-stick_screw_dy = 40;          // ESTIMATED: screw pattern of the stick mounting plate, Y
-stick_screw_d  = 5.5;         // ESTIMATED: M5 carriage/countersunk bolts from the top
-stick_csk_d    = 11;
+// stick mounting plate 65 x 97 mm, turned upright (long side front to back), screwed from below.
+// Slotted holes, centres 44 x 84.5 mm. The stick needs 43 mm below the plate to move.
+stick_plate    = [65, 97];
+stick_screw_dx = 44;
+stick_screw_dy = 84.5;
+stick_pilot_d  = 3.3;         // M4 self-tapping from below, blind (top stays closed)
+stick_pad_t    = 2;           // panel thickened to wall + stick_pad_t under the plate for the screws
+stick_depth    = 43;
 
 // ---- rear wall openings, from layout/joystick-hauptplatine.kicad_pcb v0.4 ----
 // board stack: tray 12.6 mm + 1.6 mm board on the 3 mm floor plate; main board left, add-on right
@@ -81,6 +93,12 @@ module top() {
                 rounded_body(wall);
                 translate([-w, -d, -50]) cube([2 * w, 2 * d, 50 + 0.01]);
             }
+            // pad under the stick plate, so the screws from below have 5 mm to bite
+            intersection() {
+                on_panel(stick_x, stick_y) translate([-(stick_plate[0] + 4) / 2, -(stick_plate[1] + 4) / 2, -wall - stick_pad_t])
+                    cube([stick_plate[0] + 4, stick_plate[1] + 4, stick_pad_t + 0.5]);
+                rounded_body(0.5);
+            }
             // corner posts for the bottom plate screws, 45 deg face so they print standing on the rear wall
             intersection() {
                 for (sx = [-1, 1], sy = [-1, 1])
@@ -94,10 +112,11 @@ module top() {
         // panel holes square to the panel
         for (b = buttons) on_panel(b[0], b[1]) cylinder(h = 20, d = button_hole_d, center = true);
         on_panel(stick_x, stick_y) cylinder(h = 20, d = stick_hole_d, center = true);
-        for (sx = [-1, 1], sy = [-1, 1]) on_panel(stick_x + sx * stick_screw_dx / 2, stick_y + sy * stick_screw_dy / 2) {
-            cylinder(h = 20, d = stick_screw_d, center = true);
-            translate([0, 0, -(stick_csk_d - stick_screw_d) / 2 + 0.01]) cylinder(h = (stick_csk_d - stick_screw_d) / 2 + 5, d1 = stick_screw_d, d2 = stick_csk_d + 10);
-        }
+        for (sx = [-1, 1], sy = [-1, 1]) on_panel(stick_x + sx * stick_screw_dx / 2, stick_y + sy * stick_screw_dy / 2)
+            translate([0, 0, -wall - stick_pad_t - 1]) cylinder(h = wall + stick_pad_t, d = stick_pilot_d);
+        // snap-in buttons need a panel of at most 2 mm
+        if (button_type == "klein" && wall > 2)
+            for (b = buttons) on_panel(b[0], b[1]) translate([0, 0, -wall - 1]) cylinder(h = wall - 2 + 1, d = 36);
         // rear wall: USB-C, on/off button SW1, retro cable
         rear_cut(-usb_x, 19, 13, 7.5, 3);
         rear_cut(-power_x, 21, 7, 7, 1.5);
