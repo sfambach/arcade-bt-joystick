@@ -56,11 +56,24 @@ rect(-BATW/2,-BAT[1],BATW/2,-BAT[0],TX,TY,**HID)
 for cx,cy in ((-1,-1),(1,-1),(-1,1),(1,1)):
     x0,y0=cx*(W/2-WALL),cy*(D/2-WALL); L=15
     poly([(x0,y0),(x0-cx*L,y0),(x0,y0-cy*L)],TX,-y0*2*0+TY if False else TY,**K) if False else poly([(x0,-y0),(x0-cx*L,-y0),(x0,-y0+cy*L)],TX,TY,color='k',lw=0.8)
-dim((-W/2,-D/2),(W/2,-D/2),-10,'190',TX,TY); dim((W/2,-D/2),(W/2,D/2),10,'110',TX,TY,True)
+dim((-W/2,-D/2),(W/2,-D/2),-10,'190',TX,TY)
+# Lochtabelle (Lagemaße ab linker Kante x und Vorderkante y, Draufsicht)
+HOLES=[(f'T{i+1}',x,y,'Ø28') for i,(x,y) in enumerate(BTN)]+[('J',STX,STY,'Ø24')]+\
+ [(f'S{i+1}',STX+sx,STY+sy,'Ø3,3 Sackl.') for i,(sx,sy) in enumerate([(-19.75,-42.25),(19.75,-42.25),(-19.75,42.25),(19.75,42.25)])]
+for n,x,y,_ in HOLES:
+    ax.text(TX+x+(9 if n[0]!='S' else 3),TY-y+(9 if n[0]!='S' else 3),n,fontsize=6.5,color='b')
+HX,HY=-W/2-40-D,-38; CW=[18,28,28,46]; RH2=7
+hdr=('Loch','x','y','Durchm.')
+for r,row in enumerate([hdr]+[(n,f'{x+W/2:g}',f'{y+D/2:g}',dd) for n,x,y,dd in HOLES]):
+    yy=HY-r*RH2; cx=HX
+    for c,v in enumerate(row):
+        rect(0,0,CW[c],RH2,cx,yy-RH2,color='k',lw=0.6)
+        ax.text(cx+2,yy-RH2/2,v,fontsize=7,va='center',weight='bold' if r==0 else 'normal'); cx+=CW[c]
+ax.text(HX,HY+3,'Lochtabelle (mm, x ab links, y ab vorn)',fontsize=8,weight='bold'); dim((W/2,-D/2),(W/2,D/2),10,'110',TX,TY,True)
 dim((STX-SP[0]/2,-STY-SP[1]/2),(STX+SP[0]/2,-STY-SP[1]/2),-4,'Platte 65',TX,TY)
 dim((STX+SP[0]/2,-STY-SP[1]/2),(STX+SP[0]/2,-STY+SP[1]/2),4,'97',TX,TY,True)
 ax.text(TX-75,TY+D/2+3,'vorn',fontsize=8,color='0.3'); ax.text(TX-75,TY-D/2-6,'hinten',fontsize=8,color='0.3')
-title('Draufsicht',TX,TY-D/2-26)
+title('Draufsicht',TX,TY-D/2-28)
 # ---- Seite: von links (rechts neben vorn), y horizontal, vorn links
 LX,LY=W/2+40+D/2,0
 def side(ox,oy,flip):
