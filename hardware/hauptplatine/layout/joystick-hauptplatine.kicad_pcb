@@ -5573,7 +5573,7 @@
   (gr_text "L1 1u / 4 A 7.3x7.3" (at 130.6 127.1) (layer "B.SilkS") (tstamp 59a43e71-174d-4e6b-8ac1-2321a6756541)
     (effects (font (size 0.8 0.6) (thickness 0.13)) (justify left mirror))
   )
-  (gr_text "Rev 0.4" (at 160 106.384) (layer "B.SilkS") (tstamp 6b0cc5f5-3f53-4c5f-9341-f8b4fccb877e)
+  (gr_text "Rev 1.0" (at 160 106.384) (layer "B.SilkS") (tstamp 6b0cc5f5-3f53-4c5f-9341-f8b4fccb877e)
     (effects (font (size 0.96 0.7) (thickness 0.13)) (justify mirror))
   )
   (gr_text "R5-R7 100k 0805" (at 158.1 123.6) (layer "B.SilkS") (tstamp 7aba56f7-ade2-451e-af52-fc3e1f230bb3)

@@ -6,7 +6,7 @@
   (title_block
     (title "Arcade Joystick (BLE + USB) - Hauptplatine")
     (date "2026-12-16")
-    (rev "0.4")
+    (rev "1.0")
     (company "fambach.net"))
   (lib_symbols
     (symbol "Connector:USB_C_Receptacle_USB2.0_16P"

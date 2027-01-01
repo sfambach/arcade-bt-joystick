@@ -62,5 +62,5 @@ def design(variant):
              'wenn D2 nicht bestueckt ist. J1: GND, 5V, DIN, DOUT, Taster (gegen GND) - DIN/DOUT in der Mitte nebeneinander - Kette wird auf der Hauptplatine geschlossen.\n'
              'Projekt: fambach.net/?p=10364',
         btexts=[('1 GND 2 5V 3 DIN', 0, -8.2, 0.8, 0), ('4 DOUT  5 SW', 0, -7.0, 0.8, 0),
-                ('SJ@JX RGB v0.4', 0, -9.4, 0.8, 0)],
+                ('SJ@JX RGB v1.0', 0, -9.4, 0.8, 0)],
         parts=parts, place=place)

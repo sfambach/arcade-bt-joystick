@@ -9,7 +9,9 @@ O=../../zusatzplatine/fertigung
 rm -rf $O/gerber; mkdir -p $O/gerber ../../zusatzplatine/bilder
 kicad-cli pcb export gerbers -o $O/gerber/ -l F.Cu,B.Cu,F.Paste,B.Paste,F.SilkS,B.SilkS,F.Mask,B.Mask,Edge.Cuts --subtract-soldermask $PCB >/dev/null
 kicad-cli pcb export drill -o $O/gerber/ --excellon-separate-th $PCB >/dev/null
-rm -f $O/$N-gerber.zip; (cd $O/gerber && zip -q ../$N-gerber.zip *)
+# ZIP name = board name + version: the logistics assigns a JLCPCB order by the Gerber file name (Stefan 01.01.2027)
+Z=Arcade-Joystick-Retro-Zusatzplatine-v$(python3 -c "import design_zusatz; print(design_zusatz.REV)" 2>/dev/null).zip
+rm -f $O/*.zip; (cd $O/gerber && zip -q ../$Z *)
 DESIGN=design_zusatz python3 bom.py $O/$N-stueckliste.csv
 T=${TMPDIR:-/tmp}/zusatz-render; mkdir -p $T
 python3 ../../generator/render.py $PCB $T/p >/dev/null

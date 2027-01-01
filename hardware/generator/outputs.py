@@ -13,7 +13,11 @@ run = lambda *a: subprocess.run(a, check=True, capture_output=True)
 run('kicad-cli', 'pcb', 'export', 'gerbers', '-o', out + '/gerber/', '-l',
     'F.Cu,B.Cu,F.Paste,B.Paste,F.SilkS,B.SilkS,F.Mask,B.Mask,Edge.Cuts', '--subtract-soldermask', pcb)
 run('kicad-cli', 'pcb', 'export', 'drill', '-o', out + '/gerber/', '--excellon-separate-th', pcb)
-with zipfile.ZipFile('%s/%s-gerber.zip' % (out, N), 'w', zipfile.ZIP_DEFLATED) as z:
+# ZIP name = board name + version: the logistics assigns a JLCPCB order by the Gerber file name (Stefan 01.01.2027)
+REV = '1.0'
+for old in [f for f in os.listdir(out) if f.endswith('.zip')]:
+    os.remove(os.path.join(out, old))
+with zipfile.ZipFile('%s/Arcade-Joystick-RGB-Taster-Platine-v%s.zip' % (out, REV), 'w', zipfile.ZIP_DEFLATED) as z:
     for f in sorted(os.listdir(out + '/gerber')):
         z.write(out + '/gerber/' + f, f)
 run('kicad-cli', 'sch', 'export', 'pdf', '-o', '%s/%s-schaltplan.pdf' % (H, N), sch)

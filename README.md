@@ -8,12 +8,12 @@ Project page (German): https://www.fambach.net/?p=10364
 
 | Board | Folder | Revision | Size | Manufacturing data |
 |---|---|---|---|---|
-| Main board (ESP32-S3, IP5306 charger/boost, USB-C, 7 button sockets, optional ADS1115 analog inputs, test points) | `hardware/hauptplatine/` | 0.4 | 100 × 60 mm | `hardware/hauptplatine/fertigung/` |
-| Retro add-on board (2× 74HC595 → 3× 74LVC07A, 2×10 retro port) | `hardware/zusatzplatine/` | 0.2 | 35 × 60 mm | `hardware/zusatzplatine/fertigung/` |
-| Retro add-on board with CPLD (EPM3064A, or XC9572XL on the back), same connectors | `hardware/zusatzplatine-cpld/` | 0.3 | 35 × 60 mm | `hardware/zusatzplatine-cpld/fertigung/` |
-| RGB button board for "SJ@JX" arcade buttons (2× SK6812MINI) | `hardware/smd/` | 0.4 | round | `hardware/smd/fertigung/` |
+| Main board (ESP32-S3, IP5306 charger/boost, USB-C, 7 button sockets, optional ADS1115 analog inputs, test points) | `hardware/hauptplatine/` | 1.0 | 100 × 60 mm | `hardware/hauptplatine/fertigung/` |
+| Retro add-on board (2× 74HC595 → 3× 74LVC07A, 2×10 retro port) | `hardware/zusatzplatine/` | 1.0 | 35 × 60 mm | `hardware/zusatzplatine/fertigung/` |
+| Retro add-on board with CPLD (EPM3064A, or XC9572XL on the back), same connectors | `hardware/zusatzplatine-cpld/` | 1.0 | 35 × 60 mm | `hardware/zusatzplatine-cpld/fertigung/` |
+| RGB button board for "SJ@JX" arcade buttons (2× SK6812MINI) | `hardware/smd/` | 1.0 | round | `hardware/smd/fertigung/` |
 
-Each `fertigung/` folder holds the Gerber/drill ZIP for JLCPCB and the bill of materials. The main board and the add-on board are assembled by hand in v1, so they have no pick-and-place file; the button board has BOM and CPL for JLCPCB assembly.
+Each `fertigung/` folder holds the Gerber/drill ZIP for JLCPCB (named `Arcade-Joystick-<board>-v<version>.zip`, so the logistics can match a JLCPCB order to its revision) and the bill of materials. The main board and the add-on board are assembled by hand in v1, so they have no pick-and-place file; the button board has BOM and CPL for JLCPCB assembly.
 
 All boards are untested.
 

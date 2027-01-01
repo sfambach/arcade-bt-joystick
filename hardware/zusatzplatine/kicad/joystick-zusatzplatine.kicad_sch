@@ -6,7 +6,7 @@
   (title_block
     (title "Arcade Joystick - Retro-Zusatzplatine")
     (date "2026-12-16")
-    (rev "0.2")
+    (rev "1.0")
     (company "fambach.net"))
   (lib_symbols
     (symbol "Connector_Generic:Conn_02x10_Odd_Even"
