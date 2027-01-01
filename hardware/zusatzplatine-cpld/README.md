@@ -15,3 +15,4 @@ Hauptplatine, J2 2×10 Retro-Port), gleiche Firmware.
 - Rückkanal: RX1/RX2 vom Host direkt in den CPLD, der gibt sie mit 3,3 V an den ESP (kein Teiler).
 - Logik und Pin-Dateien: `cpld/` im Repo (retro_port.v, epm3064a.qsf, xc9572xl.ucf).
 - Erzeugen: `sh hauptplatine/generator/route_cpld.sh`, `sh hauptplatine/generator/fertigung_cpld.sh`.
+- 01.01.2027 (Stefan): Version 1.0 = erste bestellte Fassung. Gerber-ZIP heißt jetzt nach Platine + Version (z. B. `Arcade-Joystick-…-v1.0.zip`), damit die Logistik eine JLCPCB-Bestellung der Revision zuordnen kann. Sonst keine Änderung.

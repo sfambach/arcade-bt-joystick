@@ -43,3 +43,4 @@ Retro-Port mit CPLD (XC9572XL, 3,3 V, 5-V-tolerant, Open-Drain) statt 2× 74HC59
 - Offen: LCSC-Nummern; Platine (Antenne am Rand, Kupfer-Sperrfläche; Massepad mit Lötloch).
 - 18.12. 23:15 (Stefan): v0.4 – J1 JST XH 2,5 mm THT (B5B-XH-A, stehend, unten) statt JST GH SMD; Pinbelegung unverändert (1 GND, 2 +5V, 3 DIN, 4 DOUT, 5 Taster).
 - 19.12. (Stefan): Platinendicke 1,2 mm fest im Layout (BoardThickness, steht in der Gerber-Job-Datei); bei JLCPCB im Formular «PCB Thickness 1.2» wählen.
+- 01.01.2027 (Stefan): Version 1.0 = erste bestellte Fassung (Druck «SJ@JX RGB v1.0»), Gerber-ZIP `Arcade-Joystick-RGB-Taster-Platine-v1.0.zip`.

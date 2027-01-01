@@ -6,6 +6,9 @@ T=${TMPDIR:-/tmp}/main-pcb
 mkdir -p $T ../layout
 python3 mkpcb.py $T/unrouted.kicad_pcb
 python3 -c "import pcbnew;b=pcbnew.LoadBoard('$T/unrouted.kicad_pcb');pcbnew.ExportSpecctraDSN(b,'$T/route.dsn')"
+# Power nets (Stefan 01.01.2027): KiCad 7 does not write the netclass of a net into the DSN, so the power nets
+# are moved into their classes here. IP5306 charges/boosts up to 2 A: +BATT, SW, +5V 1.0 mm, VBUS 0.5 mm (USB-C pads 0.6 mm at 0.8 mm pitch), +3V3 0.5 mm.
+python3 power_classes.py $T/route.dsn
 # Back copper is the ground plane: tracks there cost more, so the router keeps them short (Stefan 25.12.)
 python3 - $T/route.dsn ${BACK_COST:-0} <<'PY'
 import sys

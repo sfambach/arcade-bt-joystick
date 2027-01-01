@@ -72,7 +72,7 @@ NO_LABEL = set()
 LABEL_ONLY = {'RQ%d' % i for i in range(1, 17)} | {'RP%d' % i for i in range(1, 17)} | {'HOST_5V', 'RX1_5V', 'RX2_5V'}
 PROJECT = 'joystick-zusatzplatine'
 TITLE = 'Arcade Joystick - Retro-Zusatzplatine'
-REV = '0.2'
+REV = '1.0'
 FLAGS = ['+5V', 'GND', '+3V3']
 NOTE = ('Arcade Joystick - Retro-Zusatzplatine v0.2, steckt an J11 der Hauptplatine (kurze Kante), Kabel nach hinten.\n'
         '2x 74HC595 (DIP) -> 3x 74LVC07A (3,3 V, open drain, 5-V-fest) -> J2 Retro-Port.\n'

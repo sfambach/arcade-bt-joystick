@@ -72,7 +72,7 @@ NO_LABEL = set()
 LABEL_ONLY = set(SIG) | {'TCK', 'TMS', 'TDI', 'TDO', 'HOST_5V', 'RETRO_DS', 'RETRO_SH', 'RETRO_ST', 'RETRO_OE'}
 PROJECT = 'joystick-zusatzplatine-cpld'
 TITLE = 'Arcade Joystick - Retro-Zusatzplatine CPLD'
-REV = '0.3'
+REV = '1.0'
 FLAGS = ['+5V', 'GND', '+3V3']
 NOTE = ('Arcade Joystick - Retro-Zusatzplatine CPLD v0.3, steckt an J11 der Hauptplatine. EPM3064ATC44 (Lager) ODER XC9572XL (U2, Rückseite) - nur einen bestücken.\n'
         'RP1-16 open drain, Host zieht hoch. JTAG vom ESP (IO35 TCK, IO36 TMS, IO37 TDI, IO38 TDO) oder J3 USB-Blaster.\n'

@@ -26,13 +26,13 @@ jobs:
           make_latest: true
           body_path: .github/release-notes.md
           files: |
-            hardware/hauptplatine/fertigung/joystick-hauptplatine-gerber.zip
+            hardware/hauptplatine/fertigung/Arcade-Joystick-Hauptplatine-v*.zip
             hardware/hauptplatine/fertigung/joystick-hauptplatine-stueckliste.csv
-            hardware/zusatzplatine/fertigung/joystick-zusatzplatine-gerber.zip
+            hardware/zusatzplatine/fertigung/Arcade-Joystick-Retro-Zusatzplatine-v*.zip
             hardware/zusatzplatine/fertigung/joystick-zusatzplatine-stueckliste.csv
-            hardware/zusatzplatine-cpld/fertigung/joystick-zusatzplatine-cpld-gerber.zip
+            hardware/zusatzplatine-cpld/fertigung/Arcade-Joystick-CPLD-Zusatzplatine-v*.zip
             hardware/zusatzplatine-cpld/fertigung/joystick-zusatzplatine-cpld-stueckliste.csv
-            hardware/smd/fertigung/taster-rgb-sjjx-smd-gerber.zip
+            hardware/smd/fertigung/Arcade-Joystick-RGB-Taster-Platine-v*.zip
             hardware/smd/fertigung/taster-rgb-sjjx-smd-bom.csv
             hardware/smd/fertigung/taster-rgb-sjjx-smd-cpl.csv
             3d-print/akkurahmen-606090.stl
